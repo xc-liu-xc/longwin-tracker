@@ -1,0 +1,24 @@
+{
+  "postId": "94411",
+  "fetchedAt": "2026-12-05T15:52:58+08:00",
+  "totalCommentNum": 1,
+  "totalScanned": 1,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2529037,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "",
+      "images": [
+        "https://cdn-community.qieman.com/92D64808-3210-40D1-A0DF-BA953DC91FCE.png?x-oss-process=image/watermark,text_5LiU5oWiLUVURuaLr-aVkeS4lueVjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_30,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-01T16:17:42",
+      "ipLocation": "中国",
+      "likeNum": 111
+    }
+  ]
+}

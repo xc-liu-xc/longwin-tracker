@@ -1,0 +1,25 @@
+{
+  "postId": "97339",
+  "fetchedAt": "2026-12-05T15:31:46+08:00",
+  "totalCommentNum": 367,
+  "totalScanned": 253,
+  "expandedTopLevel": 6,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2661367,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大周末好，\n谢谢分享，就回归一下下，上线学习一会儿。尝试给文字配个示意图\n① 均值回归：长期存在向价值中枢回归的倾向，但不是万物必然回归，中枢本身也会变化。\n② 动量延续：短中期趋势可能继续，高估 / 低估的持续时间可能远超想象。\n只看动量、不看估值，容易追高；\n只看估值、不管趋势与仓位，容易抄底过早或做空过早。\n价值提供参照，动量影响路径，仓位管理决定能否承受过程。",
+      "images": [
+        "https://cdn-community.qieman.com/14E88803-60E2-40A3-9792-8378AA641A90.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_29,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/07F6E2C1-A31B-4E9B-9292-5DBD71E4BF23.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_29,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-22T13:10:19",
+      "ipLocation": "上海市",
+      "likeNum": 285
+    }
+  ]
+}

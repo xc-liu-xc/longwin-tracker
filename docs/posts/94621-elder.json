@@ -1,0 +1,33 @@
+{
+  "postId": "94621",
+  "fetchedAt": "2026-12-05T15:52:53+08:00",
+  "totalCommentNum": 2,
+  "totalScanned": 2,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2534809,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "而且我不明白怎么老有人说服务业态度不好。怎么我接触的90%的服务业人员都特别客气态度特别好呢。麻了。",
+      "images": [],
+      "createdAt": "2026-11-02T15:04:59",
+      "ipLocation": "中国",
+      "likeNum": 271
+    },
+    {
+      "type": "top",
+      "id": 2534827,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "0.84的汇率让它变得更香了……",
+      "images": [],
+      "createdAt": "2026-11-02T15:09:02",
+      "ipLocation": "中国",
+      "likeNum": 255
+    }
+  ]
+}

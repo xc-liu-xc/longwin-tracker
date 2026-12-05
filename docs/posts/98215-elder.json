@@ -1,0 +1,72 @@
+{
+  "postId": "98215",
+  "fetchedAt": "2026-12-05T15:28:08+08:00",
+  "totalCommentNum": 272,
+  "totalScanned": 185,
+  "expandedTopLevel": 6,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2674717,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大中午好，\n更新一下红利情况的示意图",
+      "images": [
+        "https://cdn-community.qieman.com/ADFA3947-9729-4DA2-BA6B-72372C0C7ADE.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_39,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/CB12C03E-0C57-4CA3-B224-23A58580F60C.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_60,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/88FF3FB2-2681-4356-BEAF-0B9758351FAF.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_60,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-27T11:45:30",
+      "ipLocation": "上海市",
+      "likeNum": 50
+    },
+    {
+      "type": "reply",
+      "id": 2675005,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "个人一些额外想法，借帖子写写，只是个人观察和想法。\n昨晚有说到300，500，嗯，其实1000和创业板也挺好的，也有机会的话，也希望能排队加入宽基家族，神秘资金也有买，虽然他们可能是有“托而不举”的任务在身，但这两个也是弹性比较大、低买高卖、有性价比、能赚钱的好指数。\n",
+      "images": [],
+      "createdAt": "2026-11-27T12:01:50",
+      "ipLocation": "上海市",
+      "likeNum": 73,
+      "parent": {
+        "id": 2674717,
+        "userName": "新米练习菌",
+        "content": "E大中午好，\n更新一下红利情况的示意图",
+        "images": [
+          "https://cdn-community.qieman.com/ADFA3947-9729-4DA2-BA6B-72372C0C7ADE.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_39,g_se,x_10,y_10,t_50,shadow_50",
+          "https://cdn-community.qieman.com/CB12C03E-0C57-4CA3-B224-23A58580F60C.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_60,g_se,x_10,y_10,t_50,shadow_50",
+          "https://cdn-community.qieman.com/88FF3FB2-2681-4356-BEAF-0B9758351FAF.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_60,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-11-27T11:45:30",
+        "ipLocation": "上海市",
+        "likeNum": 50
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2675245,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "因为我考虑的首先是估值。估值到位的情况下，才有技术考虑",
+      "images": [],
+      "createdAt": "2026-11-27T12:54:40",
+      "ipLocation": "中国",
+      "likeNum": 177,
+      "parent": {
+        "id": 2674537,
+        "userName": "认真抄作业",
+        "content": "老大，好奇问一下，为什么还是没有买弹性更大的创业板，最终选择了沪深300ETF。我跟车了，创业板ETF我自己是买了点，抄底后涨的还可以",
+        "images": [],
+        "createdAt": "2026-11-27T11:38:54",
+        "ipLocation": "北京市",
+        "likeNum": 21
+      },
+      "replyTo": null
+    }
+  ]
+}

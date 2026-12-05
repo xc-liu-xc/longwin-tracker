@@ -1,0 +1,54 @@
+{
+  "postId": "98557",
+  "fetchedAt": "2026-12-05T15:27:49+08:00",
+  "totalCommentNum": 49,
+  "totalScanned": 32,
+  "expandedTopLevel": 2,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2686399,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "希望交流还是能友善、有趣、有益、友好的内容，启发和学习；而不是攻击、埋怨、厌恶、恶意。合不来的、看不惯的，就不要有接触了。",
+      "images": [],
+      "createdAt": "2026-11-29T18:40:26",
+      "ipLocation": "上海市",
+      "likeNum": 48
+    },
+    {
+      "type": "top",
+      "id": 2686429,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "做的一些东西，有事没事发发看看\n《数据有话要说》\n其实，每次看到很多数据和图形，知道现在哪，就不迷茫了。",
+      "images": [],
+      "createdAt": "2026-11-29T19:10:19",
+      "ipLocation": "上海市",
+      "likeNum": 28
+    },
+    {
+      "type": "reply",
+      "id": 2698843,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "谢谢分享，学习了~",
+      "images": [],
+      "createdAt": "2026-12-02T12:22:30",
+      "ipLocation": "上海市",
+      "likeNum": 0,
+      "parent": {
+        "id": 2696887,
+        "userName": "Fi-7",
+        "content": "用类似的思路想一下红利，红利ERP（股息率减10年国债）的历史分位做择时线，ERP分位升到80%以上，说明红利相对债券便宜到极端，是波段买点；回落到40%以下，性价比不高，减仓。这样既不违背红利长期持有吃息的主基调，又能在极端低估时抓一把波段。目前中证红利股息率4.38%、分位69.5%，ERP约2.78。",
+        "images": [],
+        "createdAt": "2026-12-02T10:44:50",
+        "ipLocation": "江苏省",
+        "likeNum": 4
+      },
+      "replyTo": null
+    }
+  ]
+}

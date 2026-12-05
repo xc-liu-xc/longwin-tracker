@@ -1,0 +1,64 @@
+{
+  "postId": "98815",
+  "fetchedAt": "2026-12-05T15:27:42+08:00",
+  "totalCommentNum": 3,
+  "totalScanned": 1,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2687497,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "现在有2983人在玩模拟游戏\n我在阿根廷，一个我并不熟悉的国家",
+      "images": [],
+      "createdAt": "2026-11-30T18:21:51",
+      "ipLocation": "上海市",
+      "likeNum": 17
+    },
+    {
+      "type": "reply",
+      "id": 2687521,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "第一世，过完了，过程中，都是偏向希望「和家人在一起」人际关系类的选项。\n投资，基本选的都是延迟消费&股市。\n一有是否需要养宠物，都养，选的就是小狗。",
+      "images": [],
+      "createdAt": "2026-11-30T18:50:02",
+      "ipLocation": "上海市",
+      "likeNum": 25,
+      "parent": {
+        "id": 2687497,
+        "userName": "新米练习菌",
+        "content": "现在有2983人在玩模拟游戏\n我在阿根廷，一个我并不熟悉的国家",
+        "images": [],
+        "createdAt": "2026-11-30T18:21:51",
+        "ipLocation": "上海市",
+        "likeNum": 17
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2687539,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "第二世，在印度，嗯，即便不同的人生，也是和第一世一样的倾向去选。\n其中有一个“生病了就选择治疗，而不是自己吃药硬扛”\n这个我估计玩几遍都是选这个。\n因为刚刚生过病，真的知道生病非常的难受。",
+      "images": [],
+      "createdAt": "2026-11-30T19:12:32",
+      "ipLocation": "上海市",
+      "likeNum": 25,
+      "parent": {
+        "id": 2687497,
+        "userName": "新米练习菌",
+        "content": "现在有2983人在玩模拟游戏\n我在阿根廷，一个我并不熟悉的国家",
+        "images": [],
+        "createdAt": "2026-11-30T18:21:51",
+        "ipLocation": "上海市",
+        "likeNum": 17
+      },
+      "replyTo": null
+    }
+  ]
+}

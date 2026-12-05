@@ -1,0 +1,66 @@
+{
+  "postId": "99133",
+  "fetchedAt": "2026-12-05T15:26:47+08:00",
+  "totalCommentNum": 555,
+  "totalScanned": 477,
+  "expandedTopLevel": 3,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2690905,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大早上好，\n巴爷爷96岁，刚才看了官网的原文（PDF已翻成中文搬过来一下）\n其中有段话——\n【在他最后一份感恩节寄语中，沃伦只着重强调了一个理念：善意\n——一种不带亏欠、也不求回报的给予。他写道，善意“会产生复利，而且其回报率比查理和我买过的任何资产都要高。”他写的是他自己的老师们，以及那些从未向他索取过分文回报却倾心相助的恩情。他寄语读者，去感谢生命中这样的人，更愿大家能成为别人生命中那样的人。】\n一个人活到96岁，投资封神的人物，最后留下的话，不是什么投资秘诀，而是：——善意。\n看到这里，哭了。\n其实很难过，但明明其实离我很遥远的人。是读了很多相关的内容，但也谈不上是偶像，因为感觉太远了。\n对我影响力最大的人，要近很多，还在眼前。只觉得再怎么珍惜都不为过。\n无语泪凝咽，好像说不出其他的话来了。\n\n",
+      "images": [
+        "https://cdn-community.qieman.com/F5D21D01-0309-438E-913E-14D893E46487.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_33,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/E9F6B234-6D4E-4577-810E-ED9BE3114577.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_33,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/77306D4A-5B99-4A32-8437-2903DB62F2F9.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_33,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-02T09:14:10",
+      "ipLocation": "上海市",
+      "likeNum": 228
+    },
+    {
+      "type": "top",
+      "id": 2692285,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "一定要听巴菲特的：买标普500",
+      "images": [],
+      "createdAt": "2026-12-02T09:53:27",
+      "ipLocation": "中国",
+      "likeNum": 471
+    },
+    {
+      "type": "reply",
+      "id": 2692459,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "【留言2】之前看E大博客和雪球的时候，手搓过的一张图，今天更新一下。\n《巴菲特 历年收益率（1957-2026）示意图》\n（70年的数据没有完整整段获取途径，上面有备注分段来源，仅供参考，理念）\n主要因为这两篇原文\n",
+      "images": [
+        "https://cdn-community.qieman.com/EDA8B738-066F-4DE2-8FE7-01EC69B625EE.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_42,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/16B98EFA-C3F6-4085-8F76-F7504134FE6F.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_29,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/905039DE-FEE1-4659-BC3D-6B031BCAFA01.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_40,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-02T10:03:17",
+      "ipLocation": "上海市",
+      "likeNum": 66,
+      "parent": {
+        "id": 2690905,
+        "userName": "新米练习菌",
+        "content": "E大早上好，\n巴爷爷96岁，刚才看了官网的原文（PDF已翻成中文搬过来一下）\n其中有段话——\n【在他最后一份感恩节寄语中，沃伦只着重强调了一个理念：善意\n——一种不带亏欠、也不求回报的给予。他写道，善意“会产生复利，而且其回报率比查理和我买过的任何资产都要高。”他写的是他自己的老师们，以及那些从未向他索取过分文回报却倾心相助的恩情。他寄语读者，去感谢生命中这样的人，更愿大家能成为别人生命中那样的人。】\n一个人活到96岁，投资封神的人物，最后留下的话，不是什么投资秘诀，而是：——善意。\n看到这里，哭了。\n其实很难过，但明明其实离我很遥远的人。是读了很多相关的内容，但也谈不上是偶像，因为感觉太远了。\n对我影响力最大的人，要近很多，还在眼前。只觉得再怎么珍惜都不为过。\n无语泪凝咽，好像说不出其他的话来了。\n\n",
+        "images": [
+          "https://cdn-community.qieman.com/F5D21D01-0309-438E-913E-14D893E46487.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_33,g_se,x_10,y_10,t_50,shadow_50",
+          "https://cdn-community.qieman.com/E9F6B234-6D4E-4577-810E-ED9BE3114577.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_33,g_se,x_10,y_10,t_50,shadow_50",
+          "https://cdn-community.qieman.com/77306D4A-5B99-4A32-8437-2903DB62F2F9.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_33,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-12-02T09:14:10",
+        "ipLocation": "上海市",
+        "likeNum": 228
+      },
+      "replyTo": null
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "postId": "97399",
+  "fetchedAt": "2026-12-05T15:31:21+08:00",
+  "totalCommentNum": 386,
+  "totalScanned": 273,
+  "expandedTopLevel": 10,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2663533,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大早上好~\n嗯，JSL上可以看，我帖一下目前的，按IOPV溢价率排序（大→小）\n第一个居然快溢价40%了，觉得挺夸张的…\nfrom：https://www.jisilu.cn/data/qdii/#qdiie\n",
+      "images": [
+        "https://cdn-community.qieman.com/8ED0CA72-FC79-4C45-84AD-7EDB6BFC17D7.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_56,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-23T11:01:37",
+      "ipLocation": "广东省",
+      "likeNum": 234
+    },
+    {
+      "type": "reply",
+      "id": 2664073,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "单个的，各个券商APP上都有直接可以看到的\n（举例几个，都在最上面，很直白的）\n（IOPV：全称是 Indicative Optimized Portfolio Value。实时净值，全称“ETF参考单位基金净值”）\n老大之前都讲过，JSL也是\n",
+      "images": [
+        "https://cdn-community.qieman.com/8DF14433-F621-4AEE-9B5C-2008EE568E4E.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_60,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/42090445-DDA0-49BA-8DEC-E49447013B74.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_24,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-23T11:43:14",
+      "ipLocation": "广东省",
+      "likeNum": 138,
+      "parent": {
+        "id": 2663533,
+        "userName": "新米练习菌",
+        "content": "E大早上好~\n嗯，JSL上可以看，我帖一下目前的，按IOPV溢价率排序（大→小）\n第一个居然快溢价40%了，觉得挺夸张的…\nfrom：https://www.jisilu.cn/data/qdii/#qdiie\n",
+        "images": [
+          "https://cdn-community.qieman.com/8ED0CA72-FC79-4C45-84AD-7EDB6BFC17D7.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_56,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-11-23T11:01:37",
+        "ipLocation": "广东省",
+        "likeNum": 234
+      },
+      "replyTo": null
+    }
+  ]
+}

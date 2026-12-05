@@ -1,0 +1,122 @@
+{
+  "postId": "95407",
+  "fetchedAt": "2026-12-05T15:47:41+08:00",
+  "totalCommentNum": 462,
+  "totalScanned": 357,
+  "expandedTopLevel": 6,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2560279,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大早上好~\n看了一眼，但凡沾点边的都📉超过-10%…\n（随便看了一些，JJ上面的是硬科技，JJ下面的是七姐妹）",
+      "images": [
+        "https://cdn-community.qieman.com/434624F8-0660-4CEF-83C1-B155425D2CD5.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/4B7E544D-5F8A-41E6-B868-CB057B6D307E.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_21,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-06T07:47:07",
+      "ipLocation": "上海市",
+      "likeNum": 59
+    },
+    {
+      "type": "reply",
+      "id": 2560369,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "如果纳指曾经4000多天后才新高也算快速的话",
+      "images": [],
+      "createdAt": "2026-11-06T07:48:47",
+      "ipLocation": "中国",
+      "likeNum": 275,
+      "parent": {
+        "id": 2560081,
+        "userName": "世界被etf拯救",
+        "content": "下跌没有问题，问题在于下跌后总能快速恢复并续创新高",
+        "images": [],
+        "createdAt": "2026-11-06T07:43:07",
+        "ipLocation": "广东省",
+        "likeNum": 29
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2560405,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "看看能不能找到额度",
+      "images": [],
+      "createdAt": "2026-11-06T07:49:20",
+      "ipLocation": "中国",
+      "likeNum": 234,
+      "parent": {
+        "id": 2560021,
+        "userName": "认真抄作业",
+        "content": "抄底吧，老大，美股机会又来了",
+        "images": [],
+        "createdAt": "2026-11-06T07:42:32",
+        "ipLocation": "华盛顿州",
+        "likeNum": 33
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2561425,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "【留言2】前面到工位了，更新一下美股估值和回撤图📊\n【图1】目前PE：38.76\n【图2 图3】目前回撤：-5.95% 和 - 14.72%（距最高日收盘价）\n（启发源于老大的QQQ回撤“瀑布式”画法，可以看到深度、速度、长度、久度，运用在两大指上，然后把之前老大做的回撤超过-10%周期统计表也投映到图上了。\n原贴是这两篇：\n【20260328】《QQQ（纳指基金）1999年至今从最高点回撤幅度》\nhttps://qieman.com/content/content-detail?postId=72001\n【20251214】《1980年至今，标普500跌幅超过10%的最大回撤》\nhttps://qieman.com/content/content-detail?postId=57829）",
+      "images": [
+        "https://cdn-community.qieman.com/B68E0383-F1E7-4843-A9FD-77B4010F503A.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_34,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/0209879F-1018-406A-AE8B-685992721711.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_47,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/DD0FFF66-D4DE-4B13-A666-0CFFF6E2CA31.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_47,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-06T08:45:10",
+      "ipLocation": "上海市",
+      "likeNum": 74,
+      "parent": {
+        "id": 2560279,
+        "userName": "新米练习菌",
+        "content": "E大早上好~\n看了一眼，但凡沾点边的都📉超过-10%…\n（随便看了一些，JJ上面的是硬科技，JJ下面的是七姐妹）",
+        "images": [
+          "https://cdn-community.qieman.com/434624F8-0660-4CEF-83C1-B155425D2CD5.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50",
+          "https://cdn-community.qieman.com/4B7E544D-5F8A-41E6-B868-CB057B6D307E.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_21,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-11-06T07:47:07",
+        "ipLocation": "上海市",
+        "likeNum": 59
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2561497,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "【留言3】更新一下标普500 & 纳斯达克100的回撤超过-10%周期统计表格\n这（也许的）“新一轮”先从2026/10/06（新高日）开始观察。",
+      "images": [
+        "https://cdn-community.qieman.com/B64191FA-0141-44D8-9035-E0B5F2865A10.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_29,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/BAF67D5C-4C8B-403A-942F-14B74D731E8A.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_44,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-06T08:51:34",
+      "ipLocation": "上海市",
+      "likeNum": 57,
+      "parent": {
+        "id": 2560279,
+        "userName": "新米练习菌",
+        "content": "E大早上好~\n看了一眼，但凡沾点边的都📉超过-10%…\n（随便看了一些，JJ上面的是硬科技，JJ下面的是七姐妹）",
+        "images": [
+          "https://cdn-community.qieman.com/434624F8-0660-4CEF-83C1-B155425D2CD5.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50",
+          "https://cdn-community.qieman.com/4B7E544D-5F8A-41E6-B868-CB057B6D307E.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_21,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-11-06T07:47:07",
+        "ipLocation": "上海市",
+        "likeNum": 59
+      },
+      "replyTo": null
+    }
+  ]
+}

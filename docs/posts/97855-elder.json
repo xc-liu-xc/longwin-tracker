@@ -1,0 +1,58 @@
+{
+  "postId": "97855",
+  "fetchedAt": "2026-12-05T15:30:52+08:00",
+  "totalCommentNum": 291,
+  "totalScanned": 223,
+  "expandedTopLevel": 5,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2668147,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "看你怎么看美股“十几倍”估值了。前瞻十几倍，席勒PE是40倍。2000年网络泡沫以来最高。",
+      "images": [],
+      "createdAt": "2026-11-25T11:28:38",
+      "ipLocation": "中国",
+      "likeNum": 133,
+      "parent": {
+        "id": 2667613,
+        "userName": "同路人_oZ7s2l",
+        "content": "所以当前美股十几倍的估值是高估是吗？",
+        "images": [],
+        "createdAt": "2026-11-25T11:16:02",
+        "ipLocation": "广东省",
+        "likeNum": 6
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2668159,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "另外，voo、SPY股息率历史最低附近。历史平均2%左右，目前不到1%。",
+      "images": [],
+      "createdAt": "2026-11-25T11:30:09",
+      "ipLocation": "中国",
+      "likeNum": 111,
+      "parent": {
+        "id": 2667613,
+        "userName": "同路人_oZ7s2l",
+        "content": "所以当前美股十几倍的估值是高估是吗？",
+        "images": [],
+        "createdAt": "2026-11-25T11:16:02",
+        "ipLocation": "广东省",
+        "likeNum": 6
+      },
+      "replyTo": {
+        "id": 2668147,
+        "userName": "ETF拯救世界",
+        "content": "看你怎么看美股“十几倍”估值了。前瞻十几倍，席勒PE是40倍。2000年网络泡沫以来最高。",
+        "images": []
+      }
+    }
+  ]
+}

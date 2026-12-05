@@ -1,0 +1,22 @@
+{
+  "postId": "96751",
+  "fetchedAt": "2026-12-05T15:35:42+08:00",
+  "totalCommentNum": 1,
+  "totalScanned": 1,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2637517,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "🙂",
+      "images": [],
+      "createdAt": "2026-11-18T13:32:20",
+      "ipLocation": "中国",
+      "likeNum": 129
+    }
+  ]
+}

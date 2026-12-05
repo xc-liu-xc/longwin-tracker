@@ -1,0 +1,22 @@
+{
+  "postId": "97303",
+  "fetchedAt": "2026-12-05T15:31:47+08:00",
+  "totalCommentNum": 1,
+  "totalScanned": 1,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2660071,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "病中尚未恢复，继续去休息了",
+      "images": [],
+      "createdAt": "2026-11-21T09:57:50",
+      "ipLocation": "上海市",
+      "likeNum": 97
+    }
+  ]
+}

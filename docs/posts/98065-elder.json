@@ -1,0 +1,22 @@
+{
+  "postId": "98065",
+  "fetchedAt": "2026-12-05T15:30:14+08:00",
+  "totalCommentNum": 1,
+  "totalScanned": 1,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2673583,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "我的某些文字，是写给能看得懂的朋友看的。看不懂的说明你还不需要懂。某一天你可能会懂。也有可能一辈子不懂，全都没关系。一辈子不懂的，应该是幸福的人生。",
+      "images": [],
+      "createdAt": "2026-11-26T14:37:55",
+      "ipLocation": "中国",
+      "likeNum": 467
+    }
+  ]
+}

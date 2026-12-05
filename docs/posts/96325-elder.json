@@ -1,0 +1,33 @@
+{
+  "postId": "96325",
+  "fetchedAt": "2026-12-05T15:37:49+08:00",
+  "totalCommentNum": 2,
+  "totalScanned": 2,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2620603,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "再次感谢且慢这里可以上传超大高清原图🌹",
+      "images": [],
+      "createdAt": "2026-11-13T18:35:47",
+      "ipLocation": "中国",
+      "likeNum": 21
+    },
+    {
+      "type": "top",
+      "id": 2620621,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "A I 真的太牛逼了。\n我只是提了一个需求，虽然「一键做好」还是会有些问题，但看到了很多可能性。\n\n",
+      "images": [],
+      "createdAt": "2026-11-13T18:48:24",
+      "ipLocation": "中国",
+      "likeNum": 14
+    }
+  ]
+}

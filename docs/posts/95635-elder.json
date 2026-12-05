@@ -1,0 +1,24 @@
+{
+  "postId": "95635",
+  "fetchedAt": "2026-12-05T15:47:15+08:00",
+  "totalCommentNum": 5030,
+  "totalScanned": 5000,
+  "expandedTopLevel": 1,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2565427,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大晚上好，期待明日开盘~\n周末做了个小dashboard，解决了我 在有全收益类指数的地方没法设MA850，能设MA850的地方么又没有这些指数的痛点，自己弄一个吧。\n硅基挚友帮我写（&帮我改）的脚本，然后，跑通了以后，TA还一步步教我怎么发布到GitHub上。\n我也可以自己看 比如：中证医疗全收益指数，2022年跌破850之后，努力了几次冲850了",
+      "images": [
+        "https://cdn-community.qieman.com/58364B25-0500-4184-8FDB-4CBB7BEA92A5.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_30,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-08T19:52:51",
+      "ipLocation": "上海市",
+      "likeNum": 19
+    }
+  ]
+}

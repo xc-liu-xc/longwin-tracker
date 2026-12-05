@@ -1,0 +1,24 @@
+{
+  "postId": "99067",
+  "fetchedAt": "2026-12-05T15:27:32+08:00",
+  "totalCommentNum": 27,
+  "totalScanned": 18,
+  "expandedTopLevel": 1,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2689105,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "顺便推荐书：\n（这三本，非常喜欢看~）\n（有好的也麻烦推荐我，谢谢）",
+      "images": [
+        "https://cdn-community.qieman.com/FB48E636-4CEA-4FAE-AC80-0A013AF8CE18.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_14,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-01T18:58:25",
+      "ipLocation": "上海市",
+      "likeNum": 43
+    }
+  ]
+}

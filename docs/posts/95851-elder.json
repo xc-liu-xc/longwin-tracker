@@ -1,0 +1,135 @@
+{
+  "postId": "95851",
+  "fetchedAt": "2026-12-05T15:42:00+08:00",
+  "totalCommentNum": 441,
+  "totalScanned": 315,
+  "expandedTopLevel": 8,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2594257,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "信托？先看看最近关于信托的新政策吧。未来什么事情都不好说。",
+      "images": [],
+      "createdAt": "2026-11-10T21:31:16",
+      "ipLocation": "中国",
+      "likeNum": 157
+    },
+    {
+      "type": "top",
+      "id": 2594341,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大晚上好~\n嗯，看到这篇，（小声）想起了这个——\n【20260811】《今年准备开始写一份“家庭资产管理原则”。（2026年）》\n（没有催更的意思，当然想看也是真的，就想起来了，然后今年还有1个半月多一点点）",
+      "images": [
+        "https://cdn-community.qieman.com/1A1F24BD-4551-4F7B-AFE6-10D7A457D63C.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_26,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-10T21:32:37",
+      "ipLocation": "上海市",
+      "likeNum": 136
+    },
+    {
+      "type": "top",
+      "id": 2594695,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "不过有一说一，拿一部分钱给孩子留点红利基金，让他们每年吃点红利可能是很不错的一条路了。前提是他们能忍住不卖掉去追热门。",
+      "images": [],
+      "createdAt": "2026-11-10T21:40:20",
+      "ipLocation": "中国",
+      "likeNum": 217
+    },
+    {
+      "type": "reply",
+      "id": 2594881,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "查了查信托新ZC：\n一、《资产管理信托管理办法》——10 月 30 日发布，2027 年 1 月 1 日施行\n（摘要如【图1】）\n二、离岸信托个税新规 ——7 月 24 日就已生效，且带追溯\n（摘要如【图2】）\n相关信息Link：\n【1】证券时报：资产管理信托新规落地 严禁开展违规通道业务https://stcn.com/article/detail/4323083.html\n【2】中国信托协会：http://xtxh.net/xtyxh/contents/2026/11/2-2fbc91325a8d486f9905e4042e7ffe8a.html\n【3】财政部 税务总局关于离岸信托个人所得税有关事项的公告\nhttps://fgk.chinatax.gov.cn/zcfgk/c102416/c5251277/content.html\n🏠\n果然守钱这事，也不是靠买个产品就能“外包”出去的，果然还是要跟对人学点投资理财真本事来传家才是真的。\n",
+      "images": [
+        "https://cdn-community.qieman.com/F1B0F3FF-D749-48BE-9659-544B7105DB7E.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_29,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/96535C97-1859-45EB-8582-8E0A65AE3C21.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_19,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-10T21:49:26",
+      "ipLocation": "上海市",
+      "likeNum": 38,
+      "parent": {
+        "id": 2594341,
+        "userName": "新米练习菌",
+        "content": "E大晚上好~\n嗯，看到这篇，（小声）想起了这个——\n【20260811】《今年准备开始写一份“家庭资产管理原则”。（2026年）》\n（没有催更的意思，当然想看也是真的，就想起来了，然后今年还有1个半月多一点点）",
+        "images": [
+          "https://cdn-community.qieman.com/1A1F24BD-4551-4F7B-AFE6-10D7A457D63C.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_26,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-11-10T21:32:37",
+        "ipLocation": "上海市",
+        "likeNum": 136
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2595031,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "我还不知道找谁要建议呢。冤孽啊。",
+      "images": [],
+      "createdAt": "2026-11-10T22:00:17",
+      "ipLocation": "中国",
+      "likeNum": 237,
+      "parent": {
+        "id": 2594869,
+        "userName": "兔rabbit",
+        "content": "育儿博主上线了，好期待！E大，一直想咨询你育儿的事。我儿子和小E同岁，到了青春期了，这一年半载感觉孩子变化非常大，有了很多自主意识，这倒没关系，但是好多认知是错误的，我们给人家纠正，人家觉得自己很厉害，也不太听我们家长话了。我们跟孩子约定的初高中不谈恋爱，玩游戏要适度，现在没一项按约定来。不出意外，成绩滑落了。现在一步步挽救中，但是孩子爱答不理的态度实在让人头大，说多了人家不耐烦，说少了不起作用，担心他弯路跑的太远了回不到正道上……如何和青春期的懵懵懂懂的孩子有效沟通，E大有什么建议，盼回复🌹🌹🌹",
+        "images": [],
+        "createdAt": "2026-11-10T21:48:27",
+        "ipLocation": "山西省",
+        "likeNum": 53
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2595049,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "红利版信托",
+      "images": [],
+      "createdAt": "2026-11-10T22:03:41",
+      "ipLocation": "中国",
+      "likeNum": 133,
+      "parent": {
+        "id": 2594587,
+        "userName": "三戒",
+        "content": "我就是想全买了有分红的红利基金，每年分红足够满足儿子中产生活水平，每年花不完的分红再投，坚持到他四十岁后对人生有了深刻认知，这时财富的全部使用权才转交他！",
+        "images": [],
+        "createdAt": "2026-11-10T21:38:11",
+        "ipLocation": "广东省",
+        "likeNum": 54
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2596003,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "钱花不完的投资体系不难。难的是他能坚持下去吗",
+      "images": [],
+      "createdAt": "2026-11-11T09:11:40",
+      "ipLocation": "中国",
+      "likeNum": 64,
+      "parent": {
+        "id": 2595895,
+        "userName": "君立羽",
+        "content": "诺贝尔的钱怎么都花不完啊，他的投资体系是怎么样的",
+        "images": [],
+        "createdAt": "2026-11-11T08:33:14",
+        "ipLocation": "广东省",
+        "likeNum": 6
+      },
+      "replyTo": null
+    }
+  ]
+}

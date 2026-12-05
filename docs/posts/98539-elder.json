@@ -1,0 +1,112 @@
+{
+  "postId": "98539",
+  "fetchedAt": "2026-12-05T15:27:46+08:00",
+  "totalCommentNum": 55,
+  "totalScanned": 46,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2686087,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "这个已经分开了，核心宽基会单独看",
+      "images": [],
+      "createdAt": "2026-11-29T11:48:22",
+      "ipLocation": "上海市",
+      "likeNum": 11,
+      "parent": {
+        "id": 2686057,
+        "userName": "FZz",
+        "content": "也许统计维度可以多一种，300/500核心、科创创业、1000小盘，有可能目的和节奏不一样",
+        "images": [],
+        "createdAt": "2026-11-29T11:36:00",
+        "ipLocation": "浙江省",
+        "likeNum": 0
+      },
+      "replyTo": null
+    },
+    {
+      "type": "top",
+      "id": 2686117,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "很有意思的是：\nTop的流出都在2026年，\nTop的流入24年、25年、26年都有。\n然后上周五的新闻，做个记录。",
+      "images": [
+        "https://cdn-community.qieman.com/77EA1F1F-1B5D-4E4A-8757-4E84CA0728D2.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_21,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-29T12:08:54",
+      "ipLocation": "上海市",
+      "likeNum": 25
+    },
+    {
+      "type": "reply",
+      "id": 2686129,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "不是只是观察宽基，是A股ETF，行业、主题都在里面了，宽基会单独分一模块看看。\n发生巨量的话，红利会在排行里面的~\n当然巨量不等同于GJD，只是一种痕迹的可能性，如果一单个ETF当日交易量超百亿或者分时图某一个刻超几十亿的，会视为他们下场了的可能性信号。",
+      "images": [],
+      "createdAt": "2026-11-29T12:19:13",
+      "ipLocation": "上海市",
+      "likeNum": 25,
+      "parent": {
+        "id": 2686093,
+        "userName": "bella的贝岛",
+        "content": "米米思考的维度真的太高阶了，想要尽力提供些点子，也感觉像幼儿园对大学生。试图去搜了一些内容，说的不知道外行不，就是，观测的宽基里，是否可以加入红利，感觉也是某队会买的类型。",
+        "images": [],
+        "createdAt": "2026-11-29T11:51:32",
+        "ipLocation": "河南省",
+        "likeNum": 9
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2686375,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "感觉是可以的，所以现在还在看看有什么需要，一起搭建进去的，以后让TA有事没事跑跑",
+      "images": [],
+      "createdAt": "2026-11-29T17:53:41",
+      "ipLocation": "上海市",
+      "likeNum": 9,
+      "parent": {
+        "id": 2686339,
+        "userName": "走起",
+        "content": "框架搭好以后会做成定时任务，让硅基好友自己完成吗？(AI的定期任务，还没有做过真正生产力级别的尝试。)",
+        "images": [],
+        "createdAt": "2026-11-29T16:45:00",
+        "ipLocation": "北京市",
+        "likeNum": 2
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2686381,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "我发现300的S没做完居然就发出来了，真的是病糊涂了…\n谢谢提醒，已经都改好，重发了",
+      "images": [
+        "https://cdn-community.qieman.com/03F6BCA5-62BF-4BB6-A48C-902A0E886EB5.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_50,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-29T18:03:26",
+      "ipLocation": "上海市",
+      "likeNum": 5,
+      "parent": {
+        "id": 2686267,
+        "userName": "同路人_小卡拉米",
+        "content": "新米厉害👍👍歪个楼，\n【S】沪深300目前 共6份 = 富国300 x 3 + 易方达 300 x 1 + 华夏300 A x 1 + 华夏 300 C x 1\n图中好像混淆了150且没有2025.12.04那份易方达300\n",
+        "images": [
+          "https://cdn-community.qieman.com/579BEE58-9835-4B54-BBAC-0591FE5934A8.png?x-oss-process=image/watermark,text_5LiU5oWiLeWQjOi3r-S6ul_lsI_ljaHmi4nnsbM,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_50,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-11-29T14:44:33",
+        "ipLocation": "广东省",
+        "likeNum": 4
+      },
+      "replyTo": null
+    }
+  ]
+}

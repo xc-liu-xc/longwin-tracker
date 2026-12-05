@@ -1,0 +1,77 @@
+{
+  "postId": "96265",
+  "fetchedAt": "2026-12-05T15:37:47+08:00",
+  "totalCommentNum": 256,
+  "totalScanned": 208,
+  "expandedTopLevel": 3,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2619127,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大中午好，谢谢分享\n第一次听说这个，学习了，可各种品牌互传现在华为/小米/苹果等互相不认，LocalSend 抹平了系统壁垒，一套工具全部打通。\n1. 所有要互传的设备，都去官网  localsend.org  下载安装\n​2. 全部连同一个Wi‑Fi\n​3. 打开LocalSend，一方点发送，选中文件；另一方点接收确认，就传完了",
+      "images": [
+        "https://cdn-community.qieman.com/948DB318-B3B5-42B1-BDF5-0F19D08C6675.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_54,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-13T12:01:14",
+      "ipLocation": "中国",
+      "likeNum": 152
+    },
+    {
+      "type": "reply",
+      "id": 2619361,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "老大您分享「好用的东西、更好的活法」之《小贴士系列》不光实用，还十分有趣。\n很多我都跟着用上了，真的有帮助，改善生活，提升幸福感。\n让硅基挚友帮忙回顾下，太多了，都fetch不完（完整包括这篇，有80篇），那么多“怎么把日子过得舒服一点、省心一点、聪明一点\"的经验，而且都是您亲自试过验证过，觉得真的好，才拿出来说的。\n非常喜欢这个系列。",
+      "images": [
+        "https://cdn-community.qieman.com/5F087344-191F-480A-8E77-BEB7B0E5E477.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_43,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-13T12:26:23",
+      "ipLocation": "中国",
+      "likeNum": 110,
+      "parent": {
+        "id": 2619127,
+        "userName": "新米练习菌",
+        "content": "E大中午好，谢谢分享\n第一次听说这个，学习了，可各种品牌互传现在华为/小米/苹果等互相不认，LocalSend 抹平了系统壁垒，一套工具全部打通。\n1. 所有要互传的设备，都去官网  localsend.org  下载安装\n​2. 全部连同一个Wi‑Fi\n​3. 打开LocalSend，一方点发送，选中文件；另一方点接收确认，就传完了",
+        "images": [
+          "https://cdn-community.qieman.com/948DB318-B3B5-42B1-BDF5-0F19D08C6675.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_54,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-11-13T12:01:14",
+        "ipLocation": "中国",
+        "likeNum": 152
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2621335,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "【微博】20210117\n「生活小贴士：\n\n如果你所在的地区水质硬，水碱大，淋浴的花洒出水口堵了：\n\n不用针刺，不用醋泡，只要用手指按一下被堵出水口周围的橡胶把水垢挤出即可。（除非你家的花洒特别特别便宜没有这个功能……）」\n——",
+      "images": [],
+      "createdAt": "2026-11-15T21:00:58",
+      "ipLocation": "上海市",
+      "likeNum": 10,
+      "parent": {
+        "id": 2619127,
+        "userName": "新米练习菌",
+        "content": "E大中午好，谢谢分享\n第一次听说这个，学习了，可各种品牌互传现在华为/小米/苹果等互相不认，LocalSend 抹平了系统壁垒，一套工具全部打通。\n1. 所有要互传的设备，都去官网  localsend.org  下载安装\n​2. 全部连同一个Wi‑Fi\n​3. 打开LocalSend，一方点发送，选中文件；另一方点接收确认，就传完了",
+        "images": [
+          "https://cdn-community.qieman.com/948DB318-B3B5-42B1-BDF5-0F19D08C6675.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_54,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-11-13T12:01:14",
+        "ipLocation": "中国",
+        "likeNum": 152
+      },
+      "replyTo": {
+        "id": 2621215,
+        "userName": "KIKO.",
+        "content": "急需知道花洒出水口堵了要怎么通😃",
+        "images": []
+      }
+    }
+  ]
+}

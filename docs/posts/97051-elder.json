@@ -1,0 +1,53 @@
+{
+  "postId": "97051",
+  "fetchedAt": "2026-12-05T15:33:03+08:00",
+  "totalCommentNum": 420,
+  "totalScanned": 306,
+  "expandedTopLevel": 6,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2653081,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "是接近19%。",
+      "images": [],
+      "createdAt": "2026-11-20T14:59:43",
+      "ipLocation": "中国",
+      "likeNum": 49,
+      "parent": {
+        "id": 2652541,
+        "userName": "嗖嗖漫步",
+        "content": "卖了红利，几个月大概17%",
+        "images": [],
+        "createdAt": "2026-11-20T14:32:36",
+        "ipLocation": "福建省",
+        "likeNum": 11
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2653213,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "？？？？？",
+      "images": [],
+      "createdAt": "2026-11-20T15:09:06",
+      "ipLocation": "中国",
+      "likeNum": 12,
+      "parent": {
+        "id": 2653033,
+        "userName": "ZQqqqq",
+        "content": "通达信上可以看到s/150计划持仓呢",
+        "images": [],
+        "createdAt": "2026-11-20T14:57:14",
+        "ipLocation": "上海市",
+        "likeNum": 5
+      },
+      "replyTo": null
+    }
+  ]
+}

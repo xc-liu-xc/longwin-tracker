@@ -1,0 +1,22 @@
+{
+  "postId": "98083",
+  "fetchedAt": "2026-12-05T15:30:18+08:00",
+  "totalCommentNum": 1,
+  "totalScanned": 1,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2673727,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "参数是从过去估的，过去也许有规律，但过去未必是未来的分布。\n一切终究都是概率…能做的只有：把赔率算好，然后接受结果。",
+      "images": [],
+      "createdAt": "2026-11-26T15:58:07",
+      "ipLocation": "上海市",
+      "likeNum": 58
+    }
+  ]
+}

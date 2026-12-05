@@ -1,0 +1,43 @@
+{
+  "postId": "96079",
+  "fetchedAt": "2026-12-05T15:41:29+08:00",
+  "totalCommentNum": 2631,
+  "totalScanned": 2489,
+  "expandedTopLevel": 7,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2604325,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "但是我感觉，如果有中奖的，但是以后没有提供收货信息的，还会把名额拿来再抽。可能还有机会……",
+      "images": [],
+      "createdAt": "2026-11-12T14:17:35",
+      "ipLocation": "中国",
+      "likeNum": 169
+    },
+    {
+      "type": "reply",
+      "id": 2610325,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "你应该是凭实力的。是那部分跟车时长中奖的",
+      "images": [],
+      "createdAt": "2026-11-12T14:58:19",
+      "ipLocation": "中国",
+      "likeNum": 73,
+      "parent": {
+        "id": 2609629,
+        "userName": "赢米",
+        "content": "天呐，好激动。跟随E大这么多年，头一次中奖，完全没想到能抽到我。\n本来还在烦恼单位的垃圾人和垃圾事，忽然收到且慢的中奖提示信息，一下子冲淡了不好的情绪。",
+        "images": [],
+        "createdAt": "2026-11-12T14:52:54",
+        "ipLocation": "山东省",
+        "likeNum": 46
+      },
+      "replyTo": null
+    }
+  ]
+}

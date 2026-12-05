@@ -1,0 +1,68 @@
+{
+  "postId": "96457",
+  "fetchedAt": "2026-12-05T15:37:03+08:00",
+  "totalCommentNum": 373,
+  "totalScanned": 320,
+  "expandedTopLevel": 5,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2622259,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大早上好\n绿利高波？发音还不太顺口的。\n红利低波。想到内什么“红鲤鱼绿鲤鱼与驴”，我贴过来，念也念不清。\n“绰号”也有看（阶段性）顶底的功效…\n\n",
+      "images": [
+        "https://cdn-community.qieman.com/44410EC3-FA9C-4E1D-AA23-3A67B44BB508.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/3BC08AB6-DC59-4FA1-9CDB-9BEAECDD6A3D.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/43EE4AED-9642-4658-9455-F333C63FCED9.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-16T10:18:20",
+      "ipLocation": "上海市",
+      "likeNum": 56
+    },
+    {
+      "type": "reply",
+      "id": 2625175,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "没有吧。去年十月开始没有再发言吧……",
+      "images": [],
+      "createdAt": "2026-11-16T17:33:44",
+      "ipLocation": "中国",
+      "likeNum": 23,
+      "parent": {
+        "id": 2623603,
+        "userName": "同路人_NZcQWy",
+        "content": "老大，失联两年了，我终于找到你了，微博都快让我刷烂了",
+        "images": [],
+        "createdAt": "2026-11-16T14:35:17",
+        "ipLocation": "陕西省",
+        "likeNum": 14
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2625181,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "必须的",
+      "images": [],
+      "createdAt": "2026-11-16T17:33:53",
+      "ipLocation": "中国",
+      "likeNum": 36,
+      "parent": {
+        "id": 2623585,
+        "userName": "捡垃圾指数星辰粉",
+        "content": "下次抽杯子能不能把之前中过的剔除啊，我的个人想法😅",
+        "images": [],
+        "createdAt": "2026-11-16T14:33:46",
+        "ipLocation": "江苏省",
+        "likeNum": 22
+      },
+      "replyTo": null
+    }
+  ]
+}

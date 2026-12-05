@@ -1,0 +1,90 @@
+{
+  "postId": "97171",
+  "fetchedAt": "2026-12-05T15:33:36+08:00",
+  "totalCommentNum": 565,
+  "totalScanned": 491,
+  "expandedTopLevel": 5,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2654863,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "再说一次，不要失去信心。这个时候！",
+      "images": [],
+      "createdAt": "2026-11-20T15:55:33",
+      "ipLocation": "中国",
+      "likeNum": 408
+    },
+    {
+      "type": "reply",
+      "id": 2654917,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "刚算出估值。每天要收盘后才能算出估值。",
+      "images": [],
+      "createdAt": "2026-11-20T15:56:48",
+      "ipLocation": "中国",
+      "likeNum": 204,
+      "parent": {
+        "id": 2654593,
+        "userName": "静心居士",
+        "content": "老大，为什么今天不直接出手，而是等周一？不明望赐教",
+        "images": [],
+        "createdAt": "2026-11-20T15:51:01",
+        "ipLocation": "中国",
+        "likeNum": 22
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2654983,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "破了。1.8都破了。太NB了。A股效率太高了。",
+      "images": [],
+      "createdAt": "2026-11-20T15:58:47",
+      "ipLocation": "中国",
+      "likeNum": 274,
+      "parent": {
+        "id": 2653879,
+        "userName": "China",
+        "content": "急需估值信息😅，到底BP跌破1.9了没",
+        "images": [],
+        "createdAt": "2026-11-20T15:45:36",
+        "ipLocation": "北京市",
+        "likeNum": 31
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2657161,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "软件上有的，我不信。我自己算了十几年。我的钱，我心里必须有谱。",
+      "images": [],
+      "createdAt": "2026-11-20T16:54:58",
+      "ipLocation": "中国",
+      "likeNum": 174,
+      "parent": {
+        "id": 2653879,
+        "userName": "China",
+        "content": "急需估值信息😅，到底BP跌破1.9了没",
+        "images": [],
+        "createdAt": "2026-11-20T15:45:36",
+        "ipLocation": "北京市",
+        "likeNum": 31
+      },
+      "replyTo": {
+        "id": 2655991,
+        "userName": "QT123",
+        "content": "你说的是PB吧？这个值还总算吗？软件上不都有吗",
+        "images": []
+      }
+    }
+  ]
+}

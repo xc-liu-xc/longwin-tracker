@@ -1,0 +1,43 @@
+{
+  "postId": "98263",
+  "fetchedAt": "2026-12-05T15:28:34+08:00",
+  "totalCommentNum": 424,
+  "totalScanned": 285,
+  "expandedTopLevel": 5,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2675785,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "没觉得买少，觉得正好，很舒服。\n每次下蹲都捡起一些些筹码。下蹲是为了更好的起跳。\n场内的小网格也一直开着，前几天其实也没看盘子，可能市场恐慌过吧，我也不知道。\n但小网格策略TA“知道”，自动触发进了一批，今天一下子出了8个网格。\n现金回来一丢丢，短线提款，长线盈利，感觉真的很好。",
+      "images": [],
+      "createdAt": "2026-11-27T13:43:02",
+      "ipLocation": "上海市",
+      "likeNum": 173
+    },
+    {
+      "type": "reply",
+      "id": 2676775,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "我的意思是，跌的时候不要害怕。该买就买，最终一定会有好结果。你理解成什么了？",
+      "images": [],
+      "createdAt": "2026-11-27T14:06:21",
+      "ipLocation": "中国",
+      "likeNum": 300,
+      "parent": {
+        "id": 2675779,
+        "userName": "WillinMao",
+        "content": "你长期的，看这个有啥意义，那要不要看看中概总体呢？（三笔都跟车者留言）",
+        "images": [],
+        "createdAt": "2026-11-27T13:42:57",
+        "ipLocation": "湖北省",
+        "likeNum": 81
+      },
+      "replyTo": null
+    }
+  ]
+}

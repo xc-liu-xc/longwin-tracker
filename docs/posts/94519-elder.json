@@ -1,0 +1,25 @@
+{
+  "postId": "94519",
+  "fetchedAt": "2026-12-05T15:52:10+08:00",
+  "totalCommentNum": 349,
+  "totalScanned": 329,
+  "expandedTopLevel": 1,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2530105,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大早上好~\n目前看…已经、正在📈中了…",
+      "images": [
+        "https://cdn-community.qieman.com/47F9C1C7-BFC9-44BF-B4B3-4F5B5439C356.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/9578AD2A-3444-40F9-A1A7-5D7550EC0F61.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-02T10:14:30",
+      "ipLocation": "上海市",
+      "likeNum": 36
+    }
+  ]
+}

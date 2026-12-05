@@ -1,0 +1,53 @@
+{
+  "postId": "99493",
+  "fetchedAt": "2026-12-05T15:26:16+08:00",
+  "totalCommentNum": 50,
+  "totalScanned": 45,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2702065,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "以前有规律，22年10月之后，“底”崩坏了，目前没发现了",
+      "images": [],
+      "createdAt": "2026-12-04T11:07:02",
+      "ipLocation": "上海市",
+      "likeNum": 5,
+      "parent": {
+        "id": 2701987,
+        "userName": "E..",
+        "content": "港股有类似的规律吗？",
+        "images": [],
+        "createdAt": "2026-12-04T10:47:50",
+        "ipLocation": "广东省",
+        "likeNum": 2
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2702197,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "只有300全收益",
+      "images": [],
+      "createdAt": "2026-12-04T12:14:50",
+      "ipLocation": "上海市",
+      "likeNum": 1,
+      "parent": {
+        "id": 2701933,
+        "userName": "乐天-2012",
+        "content": "只有300是这样，还是其他宽基也有。\n\n我打算看看",
+        "images": [],
+        "createdAt": "2026-12-04T10:34:31",
+        "ipLocation": "内蒙古自治区",
+        "likeNum": 0
+      },
+      "replyTo": null
+    }
+  ]
+}

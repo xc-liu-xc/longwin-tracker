@@ -1,0 +1,53 @@
+{
+  "postId": "99085",
+  "fetchedAt": "2026-12-05T15:27:34+08:00",
+  "totalCommentNum": 46,
+  "totalScanned": 36,
+  "expandedTopLevel": 1,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2690437,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "啊…",
+      "images": [],
+      "createdAt": "2026-12-02T08:30:26",
+      "ipLocation": "上海市",
+      "likeNum": 4,
+      "parent": {
+        "id": 2690335,
+        "userName": "初心不变",
+        "content": "巴菲特走了",
+        "images": [],
+        "createdAt": "2026-12-02T07:59:10",
+        "ipLocation": "天津市",
+        "likeNum": 2
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2698837,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "是的，Excel为主",
+      "images": [],
+      "createdAt": "2026-12-02T12:21:26",
+      "ipLocation": "上海市",
+      "likeNum": 4,
+      "parent": {
+        "id": 2696905,
+        "userName": "邵顺兴镇江锅盖面丰利店",
+        "content": "我想请问新米，做表是用excel画的吗？如果做一个指数走势图，是从东方财富网或者同花顺下载数据，然后导入excel，画的折线图吗？",
+        "images": [],
+        "createdAt": "2026-12-02T10:45:09",
+        "ipLocation": "江苏省",
+        "likeNum": 1
+      },
+      "replyTo": null
+    }
+  ]
+}

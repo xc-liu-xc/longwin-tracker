@@ -1,0 +1,22 @@
+{
+  "postId": "94717",
+  "fetchedAt": "2026-12-05T15:51:16+08:00",
+  "totalCommentNum": 1,
+  "totalScanned": 1,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2535745,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "识别混在群众中的坏人太难了！",
+      "images": [],
+      "createdAt": "2026-11-03T07:51:14",
+      "ipLocation": "中国",
+      "likeNum": 1073
+    }
+  ]
+}

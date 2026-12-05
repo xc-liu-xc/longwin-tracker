@@ -1,0 +1,139 @@
+{
+  "postId": "94573",
+  "fetchedAt": "2026-12-05T15:52:52+08:00",
+  "totalCommentNum": 707,
+  "totalScanned": 509,
+  "expandedTopLevel": 8,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2531779,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "生日快乐。老朋友",
+      "images": [],
+      "createdAt": "2026-11-02T11:47:32",
+      "ipLocation": "中国",
+      "likeNum": 326,
+      "parent": {
+        "id": 2531353,
+        "userName": "周周的小跟班啊",
+        "content": "E大，今天我生日能给朋友来一句生日快乐嘛？",
+        "images": [],
+        "createdAt": "2026-11-02T11:41:15",
+        "ipLocation": "浙江省",
+        "likeNum": 317
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2532241,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "生日快乐！第三年拿到~",
+      "images": [
+        "https://cdn-community.qieman.com/2828CA58-A419-4A52-950E-80324CC2D3EC.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_43,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-11-02T11:58:07",
+      "ipLocation": "上海市",
+      "likeNum": 179,
+      "parent": {
+        "id": 2531353,
+        "userName": "周周的小跟班啊",
+        "content": "E大，今天我生日能给朋友来一句生日快乐嘛？",
+        "images": [],
+        "createdAt": "2026-11-02T11:41:15",
+        "ipLocation": "浙江省",
+        "likeNum": 317
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2533093,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "谢谢。与我同在广东的朋友",
+      "images": [],
+      "createdAt": "2026-11-02T12:33:37",
+      "ipLocation": "中国",
+      "likeNum": 195,
+      "parent": {
+        "id": 2532643,
+        "userName": "Duringg",
+        "content": "我一直都开心，我很多时候担心你不开心",
+        "images": [],
+        "createdAt": "2026-11-02T12:08:38",
+        "ipLocation": "广东省",
+        "likeNum": 180
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2533117,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "周五收盘才能算出数据",
+      "images": [],
+      "createdAt": "2026-11-02T12:34:54",
+      "ipLocation": "中国",
+      "likeNum": 133,
+      "parent": {
+        "id": 2532061,
+        "userName": "一半situ",
+        "content": "有一个问题哈，既然上周五已经决定周一不涨就加仓，为什么不上周五就买入呢",
+        "images": [],
+        "createdAt": "2026-11-02T11:52:55",
+        "ipLocation": "江苏省",
+        "likeNum": 11
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2535241,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "真有可能这方面挺重要。没有电动自行车和摩托车的城市都让人感到舒服很多。",
+      "images": [],
+      "createdAt": "2026-11-02T16:55:02",
+      "ipLocation": "中国",
+      "likeNum": 40,
+      "parent": {
+        "id": 2535145,
+        "userName": "老电",
+        "content": "老大 我觉得香港好就是因为它没那么多电鸡和自行车",
+        "images": [],
+        "createdAt": "2026-11-02T16:27:56",
+        "ipLocation": "上海市",
+        "likeNum": 5
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2535271,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "我说的不包括就业和读书什么的。我只是每年在香港一共呆20多30天的过客……以及会有一些事情需要在香港办。是从这个角度说的。肯定跟在当地生活感受不同。",
+      "images": [],
+      "createdAt": "2026-11-02T16:57:03",
+      "ipLocation": "中国",
+      "likeNum": 34,
+      "parent": {
+        "id": 2534833,
+        "userName": "幸运翡翠",
+        "content": "请教E大，你说香港排在前五，能分享一下详情吗？我总感觉它是一个快没落的城市，如果条件允许，请问去那边读大学如何？建议吗？谢谢很希望您能看到这条评论并回复我，对于香港读书，就业，很想听听您的高见，谢谢",
+        "images": [],
+        "createdAt": "2026-11-02T15:09:56",
+        "ipLocation": "广东省",
+        "likeNum": 3
+      },
+      "replyTo": null
+    }
+  ]
+}

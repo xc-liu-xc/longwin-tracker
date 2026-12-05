@@ -1,0 +1,32 @@
+{
+  "postId": "97843",
+  "fetchedAt": "2026-12-05T15:30:35+08:00",
+  "totalCommentNum": 270,
+  "totalScanned": 211,
+  "expandedTopLevel": 5,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2666725,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "投资当然要看估值。但如果只看估值，恐怕有点问题。没有那么简单。",
+      "images": [],
+      "createdAt": "2026-11-25T10:16:39",
+      "ipLocation": "中国",
+      "likeNum": 193,
+      "parent": {
+        "id": 2666611,
+        "userName": "花傲天yu",
+        "content": "e大看估值真的有用吗？我每次黑车买估值低的都被套我都怀疑了😭",
+        "images": [],
+        "createdAt": "2026-11-25T10:12:47",
+        "ipLocation": "江西省",
+        "likeNum": 15
+      },
+      "replyTo": null
+    }
+  ]
+}
