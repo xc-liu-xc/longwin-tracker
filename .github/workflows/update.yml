@@ -19,7 +19,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install requests tushare pandas
+        run: pip install requests tushare pandas six==1.17.0
 
       - name: Fetch signals
         env:
