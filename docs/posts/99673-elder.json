@@ -1,0 +1,32 @@
+{
+  "postId": "99673",
+  "fetchedAt": "2026-12-06T17:50:50+08:00",
+  "totalCommentNum": 12,
+  "totalScanned": 11,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2704417,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "会啊，应该会作为一项补充，发发，看看。",
+      "images": [],
+      "createdAt": "2026-12-06T15:43:30",
+      "ipLocation": "上海市",
+      "likeNum": 4,
+      "parent": {
+        "id": 2704387,
+        "userName": "一路长赢",
+        "content": "米米真棒！如果搭建出来了，能够和大家分享吗？",
+        "images": [],
+        "createdAt": "2026-12-06T15:14:31",
+        "ipLocation": "四川省",
+        "likeNum": 0
+      },
+      "replyTo": null
+    }
+  ]
+}

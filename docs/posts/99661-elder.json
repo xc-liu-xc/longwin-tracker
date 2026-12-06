@@ -1,0 +1,74 @@
+{
+  "postId": "99661",
+  "fetchedAt": "2026-12-06T17:50:49+08:00",
+  "totalCommentNum": 247,
+  "totalScanned": 195,
+  "expandedTopLevel": 3,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2702881,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "7788了~",
+      "images": [
+        "https://cdn-community.qieman.com/A2CB511E-9EC9-48EA-B54F-D857AB18CC59.png?x-oss-process=image/watermark,text_5LiU5oWiLUVURuaLr-aVkeS4lueVjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_38,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-05T18:48:11",
+      "ipLocation": "中国",
+      "likeNum": 132,
+      "parent": {
+        "id": 2702671,
+        "userName": "ashley223",
+        "content": "老大，感冒好点了吗？",
+        "images": [],
+        "createdAt": "2026-12-05T18:38:42",
+        "ipLocation": "辽宁省",
+        "likeNum": 39
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2703517,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "谢谢打了这么多字。这次病我也弄不清是前一天去一个人群嘈杂的地方办事传染了，还是前前一天去健身出来身上有汗吹大风着凉了。确实以后要多休息。至于其它的，我现在心态算是越来越好了吧。",
+      "images": [],
+      "createdAt": "2026-12-05T19:54:38",
+      "ipLocation": "中国",
+      "likeNum": 140,
+      "parent": {
+        "id": 2702671,
+        "userName": "ashley223",
+        "content": "老大，感冒好点了吗？",
+        "images": [],
+        "createdAt": "2026-12-05T18:38:42",
+        "ipLocation": "辽宁省",
+        "likeNum": 39
+      },
+      "replyTo": {
+        "id": 2703235,
+        "userName": "ashley223",
+        "content": "太好了！老大，这是您第一次回复我的帖子🥰开心🥳趁此机会还想多说一句。老大，健身会让人强身健体！但是不要对健身有执念。连续工作或者没有休息好的时候千万别去健身！最近看到不少年轻人连续熬夜后去健身，出事的。既然病了，好好在家养着。完全好了再去健身。还有，看到负面评论也不要太影响情绪，情绪很影响健康😭各种腺体还有胃都会受影响的呢！老大这么优秀怎么能让别人不嫉妒呢？所以说开心滴带着踏踏实实跟着老大的朋友们实现财富的增值，让这些人安心工作，傻傻跟车～老大对这个世界的贡献不止带大家财富增值那么简单。老大影响到了各行各业😊因为踏踏实实跟着老大的这帮有眼光的人可是分布在各行各业的呢😊我的信念：别人眼中的我并不重要，只要我做好自己，没有去特地坏别人，我坦坦荡荡活的开心🥳不喜欢我的人让他们自己玩儿吧～真正喜欢我的人不会被别人的一言两语蒙了心滴😊所以还是希望老大不管是身体和心理都是健健康康快快乐乐的～🌹🌹🌹",
+        "images": []
+      }
+    },
+    {
+      "type": "top",
+      "id": 2703775,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "前面回溯了一下两个结论的相关文章\n（又都读了一遍，加深印象。）\n市场里没有最优解，只有适配自己的解。\n然后，最后回到：\n\"能够及时收手的梭哈赌徒，以及做好荤素搭配的远行者，是仅有的两种可能长赢的投资人群。不可能再有第三种了。\"\n闭环了~",
+      "images": [
+        "https://cdn-community.qieman.com/FBAF4FC0-3304-47C1-AFDF-B4252610A36B.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/00EBCA97-EA17-46C2-B919-BB8FE25A9695.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-05T21:11:47",
+      "ipLocation": "上海市",
+      "likeNum": 38
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "postId": "99133",
-  "fetchedAt": "2026-12-05T18:07:27+08:00",
+  "fetchedAt": "2026-12-06T17:51:23+08:00",
   "totalCommentNum": 555,
-  "totalScanned": 477,
+  "totalScanned": 478,
   "expandedTopLevel": 3,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -20,7 +20,7 @@
       ],
       "createdAt": "2026-12-02T09:14:10",
       "ipLocation": "上海市",
-      "likeNum": 228
+      "likeNum": 231
     },
     {
       "type": "top",
@@ -31,7 +31,7 @@
       "images": [],
       "createdAt": "2026-12-02T09:53:27",
       "ipLocation": "中国",
-      "likeNum": 472
+      "likeNum": 477
     },
     {
       "type": "reply",
@@ -46,7 +46,7 @@
       ],
       "createdAt": "2026-12-02T10:03:17",
       "ipLocation": "上海市",
-      "likeNum": 67,
+      "likeNum": 69,
       "parent": {
         "id": 2690905,
         "userName": "新米练习菌",
@@ -58,7 +58,7 @@
         ],
         "createdAt": "2026-12-02T09:14:10",
         "ipLocation": "上海市",
-        "likeNum": 228
+        "likeNum": 231
       },
       "replyTo": null
     }

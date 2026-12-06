@@ -1,0 +1,92 @@
+{
+  "postId": "99709",
+  "fetchedAt": "2026-12-06T17:50:35+08:00",
+  "totalCommentNum": 14,
+  "totalScanned": 5,
+  "expandedTopLevel": 1,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2704351,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "真美呀\n上海今天最高还27°，❄️很少很少能看到",
+      "images": [
+        "https://cdn-community.qieman.com/D9C8D72D-788F-427A-B618-282D4CCE7DCB.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-06T13:51:18",
+      "ipLocation": "上海市",
+      "likeNum": 0,
+      "parent": {
+        "id": 2704327,
+        "userName": "邵帅",
+        "content": "北京下雪啦！",
+        "images": [
+          "https://cdn-community.qieman.com/E376D6F3-2B66-44EF-BB8F-A3FD5990DA56.jpg?x-oss-process=image/watermark,text_5LiU5oWiLemCteW4hQ,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_60,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-12-06T13:36:49",
+        "ipLocation": "北京市",
+        "likeNum": 4
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2704453,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "十二月赤膊是不是过分了，十二月誒",
+      "images": [],
+      "createdAt": "2026-12-06T16:01:50",
+      "ipLocation": "上海市",
+      "likeNum": 0,
+      "parent": {
+        "id": 2704327,
+        "userName": "邵帅",
+        "content": "北京下雪啦！",
+        "images": [
+          "https://cdn-community.qieman.com/E376D6F3-2B66-44EF-BB8F-A3FD5990DA56.jpg?x-oss-process=image/watermark,text_5LiU5oWiLemCteW4hQ,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_60,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-12-06T13:36:49",
+        "ipLocation": "北京市",
+        "likeNum": 4
+      },
+      "replyTo": {
+        "id": 2704429,
+        "userName": "且慢叫我输昵称",
+        "content": "😂😂😂今天路上看到好几个打赤膊干活的。今天抓紧洗衣服。",
+        "images": []
+      }
+    },
+    {
+      "type": "reply",
+      "id": 2704459,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "明天这里就9°了，跌幅像创业板",
+      "images": [],
+      "createdAt": "2026-12-06T16:02:55",
+      "ipLocation": "上海市",
+      "likeNum": 1,
+      "parent": {
+        "id": 2704327,
+        "userName": "邵帅",
+        "content": "北京下雪啦！",
+        "images": [
+          "https://cdn-community.qieman.com/E376D6F3-2B66-44EF-BB8F-A3FD5990DA56.jpg?x-oss-process=image/watermark,text_5LiU5oWiLemCteW4hQ,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_60,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-12-06T13:36:49",
+        "ipLocation": "北京市",
+        "likeNum": 4
+      },
+      "replyTo": {
+        "id": 2704411,
+        "userName": "没事儿就练腿儿",
+        "content": "成都已经雾霾爆表，急需一场冷空气",
+        "images": []
+      }
+    }
+  ]
+}
