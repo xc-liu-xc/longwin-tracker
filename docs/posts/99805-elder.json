@@ -1,0 +1,35 @@
+{
+  "postId": "99805",
+  "fetchedAt": "2026-12-07T18:56:37+08:00",
+  "totalCommentNum": 286,
+  "totalScanned": 256,
+  "expandedTopLevel": 2,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2704999,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "人品的重要性远大于能力。如果一个人能力超群但人品超差，那么他身边的人就会非常惨。离得越近越惨。",
+      "images": [],
+      "createdAt": "2026-12-07T10:54:53",
+      "ipLocation": "中国",
+      "likeNum": 353
+    },
+    {
+      "type": "top",
+      "id": 2706007,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大中午好，\n《巴菲特 1998 年佛罗里达大学演讲》视频link（82分钟）：\nhttps://www.bilibili.com/video/BV1uv411t7ao/\n",
+      "images": [
+        "https://cdn-community.qieman.com/2569C74D-9C68-43AA-91F4-33542E0B586A.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_29,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-07T11:36:57",
+      "ipLocation": "上海市",
+      "likeNum": 22
+    }
+  ]
+}

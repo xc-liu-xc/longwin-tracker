@@ -1,0 +1,47 @@
+{
+  "postId": "99865",
+  "fetchedAt": "2026-12-07T18:56:57+08:00",
+  "totalCommentNum": 134,
+  "totalScanned": 118,
+  "expandedTopLevel": 1,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2708185,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "FOMO（Fear of Missing Out）害怕错过。\n这两天正好在读霍华德 12 月 4 日发表的\n《巴菲特为投资者树立 “独一无二”》\n里面也提到“巴菲特身上从来不存在 FOMO。”\n（相关原文节选）",
+      "images": [
+        "https://cdn-community.qieman.com/F5FD6410-68B8-4D42-B00C-DFFC0DB90FC2.jpg?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-07T13:48:28",
+      "ipLocation": "上海市",
+      "likeNum": 81
+    },
+    {
+      "type": "reply",
+      "id": 2708419,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "“这个念头一出，命运的齿轮就开始转动了。”\n不好意思，看到这句，想接一句：\n“只不过这一转，人生的链子掉光了……”",
+      "images": [],
+      "createdAt": "2026-12-07T13:57:00",
+      "ipLocation": "上海市",
+      "likeNum": 45,
+      "parent": {
+        "id": 2708185,
+        "userName": "新米练习菌",
+        "content": "FOMO（Fear of Missing Out）害怕错过。\n这两天正好在读霍华德 12 月 4 日发表的\n《巴菲特为投资者树立 “独一无二”》\n里面也提到“巴菲特身上从来不存在 FOMO。”\n（相关原文节选）",
+        "images": [
+          "https://cdn-community.qieman.com/F5FD6410-68B8-4D42-B00C-DFFC0DB90FC2.jpg?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-12-07T13:48:28",
+        "ipLocation": "上海市",
+        "likeNum": 81
+      },
+      "replyTo": null
+    }
+  ]
+}

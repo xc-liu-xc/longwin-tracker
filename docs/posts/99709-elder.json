@@ -1,8 +1,8 @@
 {
   "postId": "99709",
-  "fetchedAt": "2026-12-06T17:50:35+08:00",
+  "fetchedAt": "2026-12-07T18:57:00+08:00",
   "totalCommentNum": 14,
-  "totalScanned": 5,
+  "totalScanned": 7,
   "expandedTopLevel": 1,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -18,7 +18,7 @@
       ],
       "createdAt": "2026-12-06T13:51:18",
       "ipLocation": "上海市",
-      "likeNum": 0,
+      "likeNum": 1,
       "parent": {
         "id": 2704327,
         "userName": "邵帅",
@@ -28,7 +28,7 @@
         ],
         "createdAt": "2026-12-06T13:36:49",
         "ipLocation": "北京市",
-        "likeNum": 4
+        "likeNum": 9
       },
       "replyTo": null
     },
@@ -51,7 +51,7 @@
         ],
         "createdAt": "2026-12-06T13:36:49",
         "ipLocation": "北京市",
-        "likeNum": 4
+        "likeNum": 9
       },
       "replyTo": {
         "id": 2704429,
@@ -79,7 +79,7 @@
         ],
         "createdAt": "2026-12-06T13:36:49",
         "ipLocation": "北京市",
-        "likeNum": 4
+        "likeNum": 9
       },
       "replyTo": {
         "id": 2704411,
@@ -87,6 +87,27 @@
         "content": "成都已经雾霾爆表，急需一场冷空气",
         "images": []
       }
+    },
+    {
+      "type": "reply",
+      "id": 2704609,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "保重身体啊，雪景等好了也能看的",
+      "images": [],
+      "createdAt": "2026-12-06T19:12:42",
+      "ipLocation": "上海市",
+      "likeNum": 1,
+      "parent": {
+        "id": 2704585,
+        "userName": "且慢且期待",
+        "content": "这么美的雪景，跑去医院，和e大一样也发烧了",
+        "images": [],
+        "createdAt": "2026-12-06T17:24:57",
+        "ipLocation": "北京市",
+        "likeNum": 0
+      },
+      "replyTo": null
     }
   ]
 }

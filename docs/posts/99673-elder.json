@@ -1,8 +1,8 @@
 {
   "postId": "99673",
-  "fetchedAt": "2026-12-06T17:50:50+08:00",
+  "fetchedAt": "2026-12-07T18:57:18+08:00",
   "totalCommentNum": 12,
-  "totalScanned": 11,
+  "totalScanned": 17,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-06T15:43:30",
       "ipLocation": "上海市",
-      "likeNum": 4,
+      "likeNum": 16,
       "parent": {
         "id": 2704387,
         "userName": "一路长赢",
@@ -24,6 +24,27 @@
         "images": [],
         "createdAt": "2026-12-06T15:14:31",
         "ipLocation": "四川省",
+        "likeNum": 0
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2707003,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "运动会？公司组织的吗？",
+      "images": [],
+      "createdAt": "2026-12-07T12:48:25",
+      "ipLocation": "上海市",
+      "likeNum": 0,
+      "parent": {
+        "id": 2704867,
+        "userName": "乔乔Jo",
+        "content": "周末加班开会+运动会，好疲惫，周一看到米米的文字，又被激励到了，开心",
+        "images": [],
+        "createdAt": "2026-12-07T10:01:45",
+        "ipLocation": "北京市",
         "likeNum": 0
       },
       "replyTo": null

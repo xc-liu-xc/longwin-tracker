@@ -1,9 +1,9 @@
 {
   "postId": "99661",
-  "fetchedAt": "2026-12-06T17:50:49+08:00",
+  "fetchedAt": "2026-12-07T18:57:17+08:00",
   "totalCommentNum": 247,
-  "totalScanned": 195,
-  "expandedTopLevel": 3,
+  "totalScanned": 226,
+  "expandedTopLevel": 4,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
   "items": [
@@ -18,7 +18,7 @@
       ],
       "createdAt": "2026-12-05T18:48:11",
       "ipLocation": "中国",
-      "likeNum": 132,
+      "likeNum": 166,
       "parent": {
         "id": 2702671,
         "userName": "ashley223",
@@ -26,7 +26,7 @@
         "images": [],
         "createdAt": "2026-12-05T18:38:42",
         "ipLocation": "辽宁省",
-        "likeNum": 39
+        "likeNum": 47
       },
       "replyTo": null
     },
@@ -39,7 +39,7 @@
       "images": [],
       "createdAt": "2026-12-05T19:54:38",
       "ipLocation": "中国",
-      "likeNum": 140,
+      "likeNum": 204,
       "parent": {
         "id": 2702671,
         "userName": "ashley223",
@@ -47,7 +47,7 @@
         "images": [],
         "createdAt": "2026-12-05T18:38:42",
         "ipLocation": "辽宁省",
-        "likeNum": 39
+        "likeNum": 47
       },
       "replyTo": {
         "id": 2703235,
@@ -68,7 +68,40 @@
       ],
       "createdAt": "2026-12-05T21:11:47",
       "ipLocation": "上海市",
-      "likeNum": 38
+      "likeNum": 56
+    },
+    {
+      "type": "reply",
+      "id": 2704027,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "这篇吗？\nhttps://qieman.com/content/content-detail?postId=56683\n——\n银行卡的贴子，都是财务安全相关的",
+      "images": [
+        "https://cdn-community.qieman.com/D988DE33-5A8D-4716-8719-4CF68B658BB4.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/4F0AA49C-5F46-4EF9-B2E6-F7C2560B5E79.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/62FE5806-D937-468C-B2C7-ED0614D58B8F.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-05T23:15:50",
+      "ipLocation": "上海市",
+      "likeNum": 5,
+      "parent": {
+        "id": 2703775,
+        "userName": "新米练习菌",
+        "content": "前面回溯了一下两个结论的相关文章\n（又都读了一遍，加深印象。）\n市场里没有最优解，只有适配自己的解。\n然后，最后回到：\n\"能够及时收手的梭哈赌徒，以及做好荤素搭配的远行者，是仅有的两种可能长赢的投资人群。不可能再有第三种了。\"\n闭环了~",
+        "images": [
+          "https://cdn-community.qieman.com/FBAF4FC0-3304-47C1-AFDF-B4252610A36B.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50",
+          "https://cdn-community.qieman.com/00EBCA97-EA17-46C2-B919-BB8FE25A9695.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-12-05T21:11:47",
+        "ipLocation": "上海市",
+        "likeNum": 56
+      },
+      "replyTo": {
+        "id": 2703955,
+        "userName": "千里天山",
+        "content": "之前记得老大有说过一篇万事达卡的帖子，翻遍历史记录都找不到了，有点怀疑是我记错了",
+        "images": []
+      }
     }
   ]
 }
