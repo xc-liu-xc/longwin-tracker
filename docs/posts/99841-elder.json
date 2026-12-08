@@ -1,9 +1,9 @@
 {
   "postId": "99841",
-  "fetchedAt": "2026-12-07T18:56:43+08:00",
+  "fetchedAt": "2026-12-08T20:47:08+08:00",
   "totalCommentNum": 148,
-  "totalScanned": 142,
-  "expandedTopLevel": 0,
+  "totalScanned": 158,
+  "expandedTopLevel": 1,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
   "items": [
@@ -16,7 +16,33 @@
       "images": [],
       "createdAt": "2026-12-07T11:51:11",
       "ipLocation": "上海市",
-      "likeNum": 139
+      "likeNum": 178
+    },
+    {
+      "type": "reply",
+      "id": 2710387,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "还有60%的仓位\n有操作或者需要更新的时候，会更新",
+      "images": [],
+      "createdAt": "2026-12-08T08:25:47",
+      "ipLocation": "上海市",
+      "likeNum": 2,
+      "parent": {
+        "id": 2706283,
+        "userName": "新米练习菌",
+        "content": "菩萨心肠，金刚手腕。\n善良从来不是温顺任人拿捏的意思，温柔有底线，善良有智慧，正直有锋芒。\n上面那些理解才不是善良，是“老好人”、“烂好人”之类的。\n真正的善良正直，从来都是清醒且强大的。",
+        "images": [],
+        "createdAt": "2026-12-07T11:51:11",
+        "ipLocation": "上海市",
+        "likeNum": 178
+      },
+      "replyTo": {
+        "id": 2710363,
+        "userName": "aY且慢",
+        "content": "偏个题，新米，老大之前致敬的hs卖了吗？你知道吗",
+        "images": []
+      }
     }
   ]
 }

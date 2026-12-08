@@ -1,8 +1,8 @@
 {
   "postId": "99673",
-  "fetchedAt": "2026-12-07T18:57:18+08:00",
+  "fetchedAt": "2026-12-08T20:47:45+08:00",
   "totalCommentNum": 12,
-  "totalScanned": 17,
+  "totalScanned": 19,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-06T15:43:30",
       "ipLocation": "上海市",
-      "likeNum": 16,
+      "likeNum": 19,
       "parent": {
         "id": 2704387,
         "userName": "一路长赢",
@@ -37,7 +37,7 @@
       "images": [],
       "createdAt": "2026-12-07T12:48:25",
       "ipLocation": "上海市",
-      "likeNum": 0,
+      "likeNum": 1,
       "parent": {
         "id": 2704867,
         "userName": "乔乔Jo",

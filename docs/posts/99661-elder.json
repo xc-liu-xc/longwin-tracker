@@ -1,8 +1,8 @@
 {
   "postId": "99661",
-  "fetchedAt": "2026-12-07T18:57:17+08:00",
+  "fetchedAt": "2026-12-08T20:47:44+08:00",
   "totalCommentNum": 247,
-  "totalScanned": 226,
+  "totalScanned": 227,
   "expandedTopLevel": 4,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -18,7 +18,7 @@
       ],
       "createdAt": "2026-12-05T18:48:11",
       "ipLocation": "中国",
-      "likeNum": 166,
+      "likeNum": 179,
       "parent": {
         "id": 2702671,
         "userName": "ashley223",
@@ -26,7 +26,7 @@
         "images": [],
         "createdAt": "2026-12-05T18:38:42",
         "ipLocation": "辽宁省",
-        "likeNum": 47
+        "likeNum": 50
       },
       "replyTo": null
     },
@@ -39,7 +39,7 @@
       "images": [],
       "createdAt": "2026-12-05T19:54:38",
       "ipLocation": "中国",
-      "likeNum": 204,
+      "likeNum": 219,
       "parent": {
         "id": 2702671,
         "userName": "ashley223",
@@ -47,7 +47,7 @@
         "images": [],
         "createdAt": "2026-12-05T18:38:42",
         "ipLocation": "辽宁省",
-        "likeNum": 47
+        "likeNum": 50
       },
       "replyTo": {
         "id": 2703235,
@@ -68,7 +68,7 @@
       ],
       "createdAt": "2026-12-05T21:11:47",
       "ipLocation": "上海市",
-      "likeNum": 56
+      "likeNum": 62
     },
     {
       "type": "reply",
@@ -83,7 +83,7 @@
       ],
       "createdAt": "2026-12-05T23:15:50",
       "ipLocation": "上海市",
-      "likeNum": 5,
+      "likeNum": 10,
       "parent": {
         "id": 2703775,
         "userName": "新米练习菌",
@@ -94,7 +94,7 @@
         ],
         "createdAt": "2026-12-05T21:11:47",
         "ipLocation": "上海市",
-        "likeNum": 56
+        "likeNum": 62
       },
       "replyTo": {
         "id": 2703955,

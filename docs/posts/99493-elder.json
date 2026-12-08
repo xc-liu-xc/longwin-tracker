@@ -1,6 +1,6 @@
 {
   "postId": "99493",
-  "fetchedAt": "2026-12-07T18:57:21+08:00",
+  "fetchedAt": "2026-12-08T20:47:48+08:00",
   "totalCommentNum": 50,
   "totalScanned": 46,
   "expandedTopLevel": 0,
@@ -37,7 +37,7 @@
       "images": [],
       "createdAt": "2026-12-04T12:14:50",
       "ipLocation": "上海市",
-      "likeNum": 3,
+      "likeNum": 4,
       "parent": {
         "id": 2701933,
         "userName": "乐天-2012",
