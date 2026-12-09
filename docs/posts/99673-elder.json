@@ -1,9 +1,9 @@
 {
   "postId": "99673",
-  "fetchedAt": "2026-12-08T20:47:45+08:00",
+  "fetchedAt": "2026-12-09T22:12:37+08:00",
   "totalCommentNum": 12,
   "totalScanned": 19,
-  "expandedTopLevel": 0,
+  "expandedTopLevel": 1,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
   "items": [
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-06T15:43:30",
       "ipLocation": "上海市",
-      "likeNum": 19,
+      "likeNum": 22,
       "parent": {
         "id": 2704387,
         "userName": "一路长赢",
