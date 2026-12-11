@@ -1,8 +1,8 @@
 {
   "postId": "99841",
-  "fetchedAt": "2026-12-11T00:20:18+08:00",
+  "fetchedAt": "2026-12-12T01:34:54+08:00",
   "totalCommentNum": 148,
-  "totalScanned": 162,
+  "totalScanned": 164,
   "expandedTopLevel": 3,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-07T11:51:11",
       "ipLocation": "上海市",
-      "likeNum": 192
+      "likeNum": 196
     },
     {
       "type": "reply",
@@ -35,7 +35,7 @@
         "images": [],
         "createdAt": "2026-12-07T11:51:11",
         "ipLocation": "上海市",
-        "likeNum": 192
+        "likeNum": 196
       },
       "replyTo": {
         "id": 2710363,

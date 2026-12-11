@@ -1,10 +1,32 @@
 {
   "postId": "100171",
-  "fetchedAt": "2026-12-11T00:19:47+08:00",
+  "fetchedAt": "2026-12-12T01:34:29+08:00",
   "totalCommentNum": 17,
-  "totalScanned": 15,
+  "totalScanned": 16,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
-  "items": []
+  "items": [
+    {
+      "type": "reply",
+      "id": 2711767,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "危矣\n纳综 仅0.4%，纳100 还2.89%",
+      "images": [],
+      "createdAt": "2026-12-11T09:17:44",
+      "ipLocation": "上海市",
+      "likeNum": 0,
+      "parent": {
+        "id": 2711665,
+        "userName": "晴空万李",
+        "content": "纳斯达克今年是不是要负了😂",
+        "images": [],
+        "createdAt": "2026-12-11T08:51:01",
+        "ipLocation": "福建省",
+        "likeNum": 0
+      },
+      "replyTo": null
+    }
+  ]
 }

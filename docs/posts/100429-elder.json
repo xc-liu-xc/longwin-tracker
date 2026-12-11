@@ -1,0 +1,32 @@
+{
+  "postId": "100429",
+  "fetchedAt": "2026-12-12T01:34:23+08:00",
+  "totalCommentNum": 17,
+  "totalScanned": 16,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2711749,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "笑死，不要当中是凹坑就行了，两端越堆越高，但一直暴涨暴跌的话确实不好说",
+      "images": [],
+      "createdAt": "2026-12-11T09:04:58",
+      "ipLocation": "上海市",
+      "likeNum": 11,
+      "parent": {
+        "id": 2711725,
+        "userName": "EyeSea",
+        "content": "哈哈哈  百年后不会也这样吧",
+        "images": [],
+        "createdAt": "2026-12-11T09:00:17",
+        "ipLocation": "北京市",
+        "likeNum": 2
+      },
+      "replyTo": null
+    }
+  ]
+}

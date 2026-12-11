@@ -1,10 +1,53 @@
 {
   "postId": "100405",
-  "fetchedAt": "2026-12-11T00:19:44+08:00",
+  "fetchedAt": "2026-12-12T01:34:26+08:00",
   "totalCommentNum": 9,
-  "totalScanned": 9,
+  "totalScanned": 14,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
-  "items": []
+  "items": [
+    {
+      "type": "reply",
+      "id": 2711647,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "有道理，对数坐标我也可以试下",
+      "images": [],
+      "createdAt": "2026-12-11T05:06:11",
+      "ipLocation": "上海市",
+      "likeNum": 6,
+      "parent": {
+        "id": 2711641,
+        "userName": "俩XD",
+        "content": "感觉，如果不改用对数坐标什么的话，以后这行情线没法看了（早期数据都给压缩成水平线了🤦‍♀️）",
+        "images": [],
+        "createdAt": "2026-12-10T22:47:10",
+        "ipLocation": "浙江省",
+        "likeNum": 7
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2711659,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "嗯，暴跌始于暴涨，爆涨始于暴跌",
+      "images": [],
+      "createdAt": "2026-12-11T07:22:28",
+      "ipLocation": "上海市",
+      "likeNum": 7,
+      "parent": {
+        "id": 2711653,
+        "userName": "同路人_DLereB",
+        "content": "最右边和最左边的年份还是有关联的",
+        "images": [],
+        "createdAt": "2026-12-11T06:08:28",
+        "ipLocation": "北京市",
+        "likeNum": 0
+      },
+      "replyTo": null
+    }
+  ]
 }

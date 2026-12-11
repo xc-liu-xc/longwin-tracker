@@ -1,0 +1,55 @@
+{
+  "postId": "100477",
+  "fetchedAt": "2026-12-12T01:34:25+08:00",
+  "totalCommentNum": 13,
+  "totalScanned": 9,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2711851,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "哈哈哈哈哈，那不就是“分红再投入”吗？\n上交，上交所有\n深交，深套一切",
+      "images": [],
+      "createdAt": "2026-12-11T10:37:14",
+      "ipLocation": "上海市",
+      "likeNum": 27,
+      "parent": {
+        "id": 2711827,
+        "userName": "胖菜",
+        "content": "净深出沪，哈哈哈\n我们这儿还有一句，深圳挣钱深圳花，一分别想带回家。\n惨兮兮的~~",
+        "images": [],
+        "createdAt": "2026-12-11T10:26:54",
+        "ipLocation": "广东省",
+        "likeNum": 5
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2711965,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "财负演讲",
+      "images": [],
+      "createdAt": "2026-12-11T12:32:43",
+      "ipLocation": "上海市",
+      "likeNum": 10,
+      "parent": {
+        "id": 2711917,
+        "userName": "走起",
+        "content": "看见一张图，分享在这不知道合不合适",
+        "images": [
+          "https://cdn-community.qieman.com/404660C5-F2D7-4804-A23A-9A995ACF0C26.png?x-oss-process=image/watermark,text_5LiU5oWiLei1sOi1tw,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_22,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-12-11T11:45:01",
+        "ipLocation": "北京市",
+        "likeNum": 3
+      },
+      "replyTo": null
+    }
+  ]
+}
