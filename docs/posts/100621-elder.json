@@ -1,0 +1,41 @@
+{
+  "postId": "100621",
+  "fetchedAt": "2026-12-13T00:26:38+08:00",
+  "totalCommentNum": 234,
+  "totalScanned": 203,
+  "expandedTopLevel": 2,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2712691,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大周末好~\n不是定投策略不好，是不好高位定投。\n好东西买贵了也赚不到钱；不那么好的东西买便宜也能赚到钱。\n最终，交易交易，还是要看价格的。\n更新了下“指数视角”的回撤图，这波回撤是大了些：\n纳100 到-19.84%，当前依旧-15.73；\n（附带：标500到-11.62%，当前依旧-9.63%）\n如此看，再叠加20%甚至可能30%40%的溢价，是怪可怕的。\n但其实今年目前还是正的，\n纳100到昨天，YTD 4.21%；\n标500到昨天，YTD 3.22%。\n",
+      "images": [
+        "https://cdn-community.qieman.com/8289CA2D-B42A-4AB6-8B36-1EBC372D5A30.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_22,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/E3910CE7-A3E2-4E65-B0E7-2585B05B0971.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_47,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/5799E454-0478-4B48-8120-37DADDDC2195.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_47,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-12T10:44:27",
+      "ipLocation": "上海市",
+      "likeNum": 30
+    },
+    {
+      "type": "top",
+      "id": 2712889,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "【图1】目前溢价率 QDII 高→低（from JSL)\n果然排行前几名的都是 纳…\n【图3】在Visual Capitalist看到个 标 普 500 收益率 年份图，\n【图2】刚才模仿也做了个 纳 斯 达 克 100 的\n41年里，34年上涨，仅7年下跌，应该算表现相当好的品种了\n",
+      "images": [
+        "https://cdn-community.qieman.com/6284C33F-53C5-44EC-A24B-077FA4C352A2.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_56,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/471BF77F-E0C9-468D-B4DC-85CDB999559D.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_60,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/D9724219-81DC-40EC-9DC5-99FBF1645B09.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_48,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-12T11:07:47",
+      "ipLocation": "上海市",
+      "likeNum": 44
+    }
+  ]
+}

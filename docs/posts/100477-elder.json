@@ -1,8 +1,8 @@
 {
   "postId": "100477",
-  "fetchedAt": "2026-12-12T01:34:25+08:00",
+  "fetchedAt": "2026-12-13T00:26:43+08:00",
   "totalCommentNum": 13,
-  "totalScanned": 9,
+  "totalScanned": 10,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-11T10:37:14",
       "ipLocation": "上海市",
-      "likeNum": 27,
+      "likeNum": 28,
       "parent": {
         "id": 2711827,
         "userName": "胖菜",
@@ -24,7 +24,7 @@
         "images": [],
         "createdAt": "2026-12-11T10:26:54",
         "ipLocation": "广东省",
-        "likeNum": 5
+        "likeNum": 7
       },
       "replyTo": null
     },
@@ -37,7 +37,7 @@
       "images": [],
       "createdAt": "2026-12-11T12:32:43",
       "ipLocation": "上海市",
-      "likeNum": 10,
+      "likeNum": 11,
       "parent": {
         "id": 2711917,
         "userName": "走起",

@@ -15589,7 +15589,7 @@
     "totalScanned": 0,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:35:17+08:00"
+    "fetchedAt": "2026-12-13T00:27:47+08:00"
   },
   "99709": {
     "elderCount": 4,
@@ -15600,7 +15600,7 @@
     "totalScanned": 9,
     "expandedTopLevel": 1,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:35:18+08:00"
+    "fetchedAt": "2026-12-13T00:27:48+08:00"
   },
   "99733": {
     "elderCount": 0,
@@ -15609,7 +15609,7 @@
     "totalScanned": 0,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:35:19+08:00"
+    "fetchedAt": "2026-12-13T00:27:49+08:00"
   },
   "99739": {
     "elderCount": 0,
@@ -15618,7 +15618,7 @@
     "totalScanned": 32,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:35:20+08:00"
+    "fetchedAt": "2026-12-13T00:27:50+08:00"
   },
   "99661": {
     "elderCount": 4,
@@ -15630,7 +15630,7 @@
     "totalScanned": 228,
     "expandedTopLevel": 4,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:35:36+08:00"
+    "fetchedAt": "2026-12-13T00:28:08+08:00"
   },
   "99667": {
     "elderCount": 0,
@@ -15639,7 +15639,7 @@
     "totalScanned": 7,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:35:36+08:00"
+    "fetchedAt": "2026-12-13T00:28:09+08:00"
   },
   "99673": {
     "elderCount": 2,
@@ -15650,16 +15650,16 @@
     "totalScanned": 19,
     "expandedTopLevel": 1,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:35:37+08:00"
+    "fetchedAt": "2026-12-13T00:28:11+08:00"
   },
   "99679": {
     "elderCount": 0,
     "byAuthor": {},
     "totalCommentNum": 5,
-    "totalScanned": 5,
+    "totalScanned": 6,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:35:38+08:00"
+    "fetchedAt": "2026-12-13T00:28:12+08:00"
   },
   "99805": {
     "elderCount": 2,
@@ -15668,10 +15668,10 @@
       "新米练习菌": 1
     },
     "totalCommentNum": 286,
-    "totalScanned": 287,
+    "totalScanned": 288,
     "expandedTopLevel": 2,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:43+08:00"
+    "fetchedAt": "2026-12-13T00:27:06+08:00"
   },
   "99841": {
     "elderCount": 2,
@@ -15682,7 +15682,7 @@
     "totalScanned": 164,
     "expandedTopLevel": 3,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:54+08:00"
+    "fetchedAt": "2026-12-13T00:27:19+08:00"
   },
   "99859": {
     "elderCount": 1,
@@ -15693,7 +15693,7 @@
     "totalScanned": 207,
     "expandedTopLevel": 1,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:35:05+08:00"
+    "fetchedAt": "2026-12-13T00:27:32+08:00"
   },
   "99865": {
     "elderCount": 2,
@@ -15704,7 +15704,7 @@
     "totalScanned": 163,
     "expandedTopLevel": 3,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:35:15+08:00"
+    "fetchedAt": "2026-12-13T00:27:45+08:00"
   },
   "99877": {
     "elderCount": 0,
@@ -15713,7 +15713,7 @@
     "totalScanned": 0,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:35:16+08:00"
+    "fetchedAt": "2026-12-13T00:27:45+08:00"
   },
   "99853": {
     "elderCount": 0,
@@ -15722,7 +15722,7 @@
     "totalScanned": 15,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:35:16+08:00"
+    "fetchedAt": "2026-12-13T00:27:46+08:00"
   },
   "99883": {
     "elderCount": 0,
@@ -15731,7 +15731,7 @@
     "totalScanned": 0,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:35:17+08:00"
+    "fetchedAt": "2026-12-13T00:27:46+08:00"
   },
   "100123": {
     "elderCount": 0,
@@ -15740,7 +15740,7 @@
     "totalScanned": 0,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:26+08:00"
+    "fetchedAt": "2026-12-13T00:26:45+08:00"
   },
   "100135": {
     "elderCount": 0,
@@ -15749,7 +15749,7 @@
     "totalScanned": 0,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:27+08:00"
+    "fetchedAt": "2026-12-13T00:26:46+08:00"
   },
   "99979": {
     "elderCount": 0,
@@ -15758,7 +15758,7 @@
     "totalScanned": 0,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:28+08:00"
+    "fetchedAt": "2026-12-13T00:26:47+08:00"
   },
   "100147": {
     "elderCount": 1,
@@ -15769,7 +15769,7 @@
     "totalScanned": 1,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:28+08:00"
+    "fetchedAt": "2026-12-13T00:26:47+08:00"
   },
   "100171": {
     "elderCount": 1,
@@ -15780,7 +15780,7 @@
     "totalScanned": 16,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:29+08:00"
+    "fetchedAt": "2026-12-13T00:26:48+08:00"
   },
   "100405": {
     "elderCount": 2,
@@ -15791,7 +15791,7 @@
     "totalScanned": 14,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:26+08:00"
+    "fetchedAt": "2026-12-13T00:26:45+08:00"
   },
   "100435": {
     "elderCount": 0,
@@ -15800,7 +15800,7 @@
     "totalScanned": 0,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:21+08:00"
+    "fetchedAt": "2026-12-13T00:26:39+08:00"
   },
   "100501": {
     "elderCount": 0,
@@ -15809,7 +15809,7 @@
     "totalScanned": 0,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:22+08:00"
+    "fetchedAt": "2026-12-13T00:26:40+08:00"
   },
   "100423": {
     "elderCount": 0,
@@ -15818,7 +15818,7 @@
     "totalScanned": 9,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:23+08:00"
+    "fetchedAt": "2026-12-13T00:26:41+08:00"
   },
   "100429": {
     "elderCount": 1,
@@ -15826,10 +15826,10 @@
       "新米练习菌": 1
     },
     "totalCommentNum": 17,
-    "totalScanned": 16,
+    "totalScanned": 17,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:23+08:00"
+    "fetchedAt": "2026-12-13T00:26:42+08:00"
   },
   "100441": {
     "elderCount": 0,
@@ -15838,7 +15838,7 @@
     "totalScanned": 0,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:24+08:00"
+    "fetchedAt": "2026-12-13T00:26:42+08:00"
   },
   "100453": {
     "elderCount": 0,
@@ -15847,7 +15847,7 @@
     "totalScanned": 0,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:24+08:00"
+    "fetchedAt": "2026-12-13T00:26:43+08:00"
   },
   "100477": {
     "elderCount": 2,
@@ -15855,10 +15855,10 @@
       "新米练习菌": 2
     },
     "totalCommentNum": 13,
-    "totalScanned": 9,
+    "totalScanned": 10,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:25+08:00"
+    "fetchedAt": "2026-12-13T00:26:43+08:00"
   },
   "100507": {
     "elderCount": 0,
@@ -15867,7 +15867,7 @@
     "totalScanned": 0,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:25+08:00"
+    "fetchedAt": "2026-12-13T00:26:44+08:00"
   },
   "100525": {
     "elderCount": 0,
@@ -15876,6 +15876,26 @@
     "totalScanned": 0,
     "expandedTopLevel": 0,
     "truncatedTopLevel": 0,
-    "fetchedAt": "2026-12-12T01:34:25+08:00"
+    "fetchedAt": "2026-12-13T00:26:44+08:00"
+  },
+  "100621": {
+    "elderCount": 2,
+    "byAuthor": {
+      "新米练习菌": 2
+    },
+    "totalCommentNum": 234,
+    "totalScanned": 203,
+    "expandedTopLevel": 2,
+    "truncatedTopLevel": 0,
+    "fetchedAt": "2026-12-13T00:26:38+08:00"
+  },
+  "100627": {
+    "elderCount": 0,
+    "byAuthor": {},
+    "totalCommentNum": 0,
+    "totalScanned": 0,
+    "expandedTopLevel": 0,
+    "truncatedTopLevel": 0,
+    "fetchedAt": "2026-12-13T00:26:39+08:00"
   }
 }
