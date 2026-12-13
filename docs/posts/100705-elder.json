@@ -1,0 +1,22 @@
+{
+  "postId": "100705",
+  "fetchedAt": "2026-12-13T23:27:28+08:00",
+  "totalCommentNum": 12,
+  "totalScanned": 12,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2713849,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "当然也有聊天记录W.B.做提炼做汇总的，\n但我需要一字不改的原原本本的文档，\n方法有点不一样，但TA都行。",
+      "images": [],
+      "createdAt": "2026-12-13T10:03:02",
+      "ipLocation": "上海市",
+      "likeNum": 7
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "postId": "100171",
-  "fetchedAt": "2026-12-13T00:26:48+08:00",
+  "fetchedAt": "2026-12-13T23:27:51+08:00",
   "totalCommentNum": 17,
   "totalScanned": 16,
   "expandedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-11T09:17:44",
       "ipLocation": "上海市",
-      "likeNum": 0,
+      "likeNum": 1,
       "parent": {
         "id": 2711665,
         "userName": "晴空万李",
