@@ -1,8 +1,8 @@
 {
   "postId": "100705",
-  "fetchedAt": "2026-12-13T23:27:28+08:00",
+  "fetchedAt": "2026-12-15T00:49:42+08:00",
   "totalCommentNum": 12,
-  "totalScanned": 12,
+  "totalScanned": 17,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -16,7 +16,54 @@
       "images": [],
       "createdAt": "2026-12-13T10:03:02",
       "ipLocation": "上海市",
-      "likeNum": 7
+      "likeNum": 12
+    },
+    {
+      "type": "reply",
+      "id": 2714299,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "那可能电脑上的历史记录不全，如果多台电脑登录过wx的话。\n我用家里的。\n但如果对历史记录没完整的需求，只是要理聊天记录，那登录着就行了。\n手机是最全的，所以想同步一台电脑也是最全的，就用家里的了。\n",
+      "images": [],
+      "createdAt": "2026-12-14T09:55:09",
+      "ipLocation": "上海市",
+      "likeNum": 1,
+      "parent": {
+        "id": 2714245,
+        "userName": "巷里猫",
+        "content": "谢谢米米。是否不适用于单位电脑的有线网络、没有WIFI可与手机同网？",
+        "images": [],
+        "createdAt": "2026-12-14T09:18:15",
+        "ipLocation": "福建省",
+        "likeNum": 1
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2715121,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "这个我不清楚了，要不直接问问W.B.？因为后面要做事的毕竟是TA",
+      "images": [],
+      "createdAt": "2026-12-14T11:02:47",
+      "ipLocation": "上海市",
+      "likeNum": 1,
+      "parent": {
+        "id": 2714245,
+        "userName": "巷里猫",
+        "content": "谢谢米米。是否不适用于单位电脑的有线网络、没有WIFI可与手机同网？",
+        "images": [],
+        "createdAt": "2026-12-14T09:18:15",
+        "ipLocation": "福建省",
+        "likeNum": 1
+      },
+      "replyTo": {
+        "id": 2714329,
+        "userName": "巷里猫",
+        "content": "多台登录过，但是单位的最全，也是最可能需要交接的。不用wifi用有线网可以不，米米？",
+        "images": []
+      }
     }
   ]
 }

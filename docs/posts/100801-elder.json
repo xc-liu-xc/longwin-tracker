@@ -1,0 +1,26 @@
+{
+  "postId": "100801",
+  "fetchedAt": "2026-12-15T00:49:28+08:00",
+  "totalCommentNum": 132,
+  "totalScanned": 118,
+  "expandedTopLevel": 2,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2717419,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "而且离2100还是有一大段距离的，还有-18.55%的距离\n本来11/18有要买的，但是那天盘中暴力拉升了，V了起来，（截图了当时的分时图做记录）\n更新下《点位笔记》",
+      "images": [
+        "https://cdn-community.qieman.com/F03BC35E-3442-42CF-80E3-1DB35CCB944C.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_20,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/4E5A23D0-8126-4C87-B5F7-A911E86B8F92.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_18,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/A6E609F9-F514-4041-8C57-C8BC754F6375.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_22,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-14T13:55:33",
+      "ipLocation": "上海市",
+      "likeNum": 152
+    }
+  ]
+}

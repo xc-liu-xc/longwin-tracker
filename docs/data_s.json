@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-12-13 23:25 CST",
+  "updatedAt": "2026-12-15 00:46 CST",
   "poName": "长赢指数投资计划-S定投",
   "totalUnit": 226,
-  "investedUnit": 92,
-  "adjustedCount": 209,
-  "totalBuy": 177,
+  "investedUnit": 93,
+  "adjustedCount": 210,
+  "totalBuy": 178,
   "totalSell": 85,
   "recentSignals": [
+    {
+      "date": "2026-12-14",
+      "action": "buy",
+      "fundCode": "022424",
+      "fundName": "广发中证A500ETF联接A",
+      "unit": 1,
+      "articleLink": "https://qieman.com/content/items/27253",
+      "l1": "其他"
+    },
     {
       "date": "2026-11-25",
       "action": "buy",
@@ -86,15 +95,6 @@
       "fundName": "兴业收益增强债券A",
       "unit": 1,
       "articleLink": "https://qieman.com/content/items/25909",
-      "l1": "其他"
-    },
-    {
-      "date": "2026-10-08",
-      "action": "buy",
-      "fundCode": "001257",
-      "fundName": "兴业收益增强债券A",
-      "unit": 1,
-      "articleLink": "https://qieman.com/content/items/25867",
       "l1": "其他"
     }
   ],
@@ -392,6 +392,52 @@
       "l1": "A股"
     },
     {
+      "fundCode": "022424",
+      "fundName": "广发中证A500ETF联接A",
+      "bought": 5,
+      "sold": 0,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "action": "buy",
+          "unit": 1,
+          "articleLink": "https://qieman.com/content/items/27253",
+          "l1": "其他"
+        },
+        {
+          "date": "2026-11-16",
+          "action": "buy",
+          "unit": 1,
+          "articleLink": "https://qieman.com/content/items/26641",
+          "l1": "其他"
+        },
+        {
+          "date": "2026-10-22",
+          "action": "buy",
+          "unit": 1,
+          "articleLink": "https://qieman.com/content/items/26125",
+          "l1": "其他"
+        },
+        {
+          "date": "2026-09-28",
+          "action": "buy",
+          "unit": 1,
+          "articleLink": "https://qieman.com/content/items/25837",
+          "l1": "其他"
+        },
+        {
+          "date": "2026-07-29",
+          "action": "buy",
+          "unit": 1,
+          "articleLink": "https://qieman.com/content/items/24703",
+          "l1": "其他"
+        }
+      ],
+      "currentUnit": 5,
+      "latestDate": "2026-12-14",
+      "l1": "其他"
+    },
+    {
       "fundCode": "162412",
       "fundName": "华宝医疗ETF联接A",
       "bought": 4,
@@ -626,45 +672,6 @@
       ],
       "currentUnit": 4,
       "latestDate": "2026-11-03",
-      "l1": "其他"
-    },
-    {
-      "fundCode": "022424",
-      "fundName": "广发中证A500ETF联接A",
-      "bought": 4,
-      "sold": 0,
-      "history": [
-        {
-          "date": "2026-11-16",
-          "action": "buy",
-          "unit": 1,
-          "articleLink": "https://qieman.com/content/items/26641",
-          "l1": "其他"
-        },
-        {
-          "date": "2026-10-22",
-          "action": "buy",
-          "unit": 1,
-          "articleLink": "https://qieman.com/content/items/26125",
-          "l1": "其他"
-        },
-        {
-          "date": "2026-09-28",
-          "action": "buy",
-          "unit": 1,
-          "articleLink": "https://qieman.com/content/items/25837",
-          "l1": "其他"
-        },
-        {
-          "date": "2026-07-29",
-          "action": "buy",
-          "unit": 1,
-          "articleLink": "https://qieman.com/content/items/24703",
-          "l1": "其他"
-        }
-      ],
-      "currentUnit": 4,
-      "latestDate": "2026-11-16",
       "l1": "其他"
     },
     {

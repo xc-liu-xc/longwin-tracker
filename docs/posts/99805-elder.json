@@ -1,8 +1,8 @@
 {
   "postId": "99805",
-  "fetchedAt": "2026-12-13T23:28:07+08:00",
+  "fetchedAt": "2026-12-15T00:50:28+08:00",
   "totalCommentNum": 286,
-  "totalScanned": 290,
+  "totalScanned": 292,
   "expandedTopLevel": 2,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-07T10:54:53",
       "ipLocation": "中国",
-      "likeNum": 429
+      "likeNum": 430
     },
     {
       "type": "top",
@@ -29,7 +29,7 @@
       ],
       "createdAt": "2026-12-07T11:36:57",
       "ipLocation": "上海市",
-      "likeNum": 51
+      "likeNum": 52
     }
   ]
 }

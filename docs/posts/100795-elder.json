@@ -1,0 +1,25 @@
+{
+  "postId": "100795",
+  "fetchedAt": "2026-12-15T00:49:20+08:00",
+  "totalCommentNum": 209,
+  "totalScanned": 179,
+  "expandedTopLevel": 3,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2716921,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "刚才拉了下数据，更新下相关图表\n中概仓位：5.17%\n加上恒生仓位：9.32%\n三个品种（恒科+易方达+交银）合并在一起，从指数看，有在高卖低买，也有在做波段。\n现在距离最高点-66.6%的位置，那么低的位置，感觉不用担心。\n",
+      "images": [
+        "https://cdn-community.qieman.com/0D64BC86-3252-4721-A890-E15FC5140EC5.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_60,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/2FA182CF-56AE-46F4-9379-0CA4B91E1E15.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_60,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-14T13:41:04",
+      "ipLocation": "上海市",
+      "likeNum": 84
+    }
+  ]
+}

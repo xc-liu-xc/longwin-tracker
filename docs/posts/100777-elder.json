@@ -1,0 +1,24 @@
+{
+  "postId": "100777",
+  "fetchedAt": "2026-12-15T00:48:56+08:00",
+  "totalCommentNum": 218,
+  "totalScanned": 204,
+  "expandedTopLevel": 1,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2715025,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大早上好~\n「御三家」今天表现挺好的😊\n看盘心情好，看到老大心情更好~",
+      "images": [
+        "https://cdn-community.qieman.com/D2A52B5E-C638-49A9-AB9B-7DF86D69A702.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-14T10:54:07",
+      "ipLocation": "上海市",
+      "likeNum": 22
+    }
+  ]
+}

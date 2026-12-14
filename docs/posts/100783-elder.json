@@ -1,0 +1,47 @@
+{
+  "postId": "100783",
+  "fetchedAt": "2026-12-15T00:49:08+08:00",
+  "totalCommentNum": 195,
+  "totalScanned": 170,
+  "expandedTopLevel": 2,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2716363,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "不是在持续操作吗。",
+      "images": [],
+      "createdAt": "2026-12-14T13:17:11",
+      "ipLocation": "中国",
+      "likeNum": 59,
+      "parent": {
+        "id": 2715817,
+        "userName": "同路人_DmVkgM",
+        "content": "说说中概吧",
+        "images": [],
+        "createdAt": "2026-12-14T12:07:17",
+        "ipLocation": "中国",
+        "likeNum": 3
+      },
+      "replyTo": null
+    },
+    {
+      "type": "top",
+      "id": 2719717,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "这篇开评论了~补写个留言\n一个“常年持有消费，到今年6月追了科技”的消费主动JJ「举例用」。\n感觉真的倒在了黎明前，五年了都，其实就差没几天了。冲上去几天，感觉换个赛道继续📉\n两边挨打的样本\n",
+      "images": [
+        "https://cdn-community.qieman.com/1F3118EE-C0A8-4A85-B802-78D62414F712.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/44ADF0E0-CAB4-442B-A6B8-8CC453BB4D1A.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/3880E8AF-29C6-48AF-BDD6-2E82460A105A.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-14T17:01:41",
+      "ipLocation": "上海市",
+      "likeNum": 5
+    }
+  ]
+}
