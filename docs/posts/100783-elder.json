@@ -1,8 +1,8 @@
 {
   "postId": "100783",
-  "fetchedAt": "2026-12-15T00:49:08+08:00",
+  "fetchedAt": "2026-12-16T05:10:11+08:00",
   "totalCommentNum": 195,
-  "totalScanned": 170,
+  "totalScanned": 183,
   "expandedTopLevel": 2,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-14T13:17:11",
       "ipLocation": "中国",
-      "likeNum": 59,
+      "likeNum": 68,
       "parent": {
         "id": 2715817,
         "userName": "同路人_DmVkgM",
@@ -24,7 +24,7 @@
         "images": [],
         "createdAt": "2026-12-14T12:07:17",
         "ipLocation": "中国",
-        "likeNum": 3
+        "likeNum": 4
       },
       "replyTo": null
     },
@@ -41,7 +41,7 @@
       ],
       "createdAt": "2026-12-14T17:01:41",
       "ipLocation": "上海市",
-      "likeNum": 5
+      "likeNum": 7
     }
   ]
 }

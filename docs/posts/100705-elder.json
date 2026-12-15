@@ -1,8 +1,8 @@
 {
   "postId": "100705",
-  "fetchedAt": "2026-12-15T00:49:42+08:00",
+  "fetchedAt": "2026-12-16T05:10:54+08:00",
   "totalCommentNum": 12,
-  "totalScanned": 17,
+  "totalScanned": 18,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -27,7 +27,7 @@
       "images": [],
       "createdAt": "2026-12-14T09:55:09",
       "ipLocation": "上海市",
-      "likeNum": 1,
+      "likeNum": 2,
       "parent": {
         "id": 2714245,
         "userName": "巷里猫",

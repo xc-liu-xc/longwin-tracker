@@ -1,0 +1,76 @@
+{
+  "postId": "100987",
+  "fetchedAt": "2026-12-16T05:09:40+08:00",
+  "totalCommentNum": 246,
+  "totalScanned": 195,
+  "expandedTopLevel": 3,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2721613,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大早上好\n让“双子座”帮忙跑了一下A股的宽基（全收益），年化大约都在6-7%以上了，\n那两个目前看上去没到的，是最近腰斩过了，6月份那会儿都10%+了\n波段是人类的好朋友。\n",
+      "images": [
+        "https://cdn-community.qieman.com/4C917CFB-A401-416A-9EC9-83E3BA014DEA.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_49,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-15T11:01:01",
+      "ipLocation": "上海市",
+      "likeNum": 84
+    },
+    {
+      "type": "reply",
+      "id": 2721655,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "【留言2】\n恶 性 通 涨 的“典型国家”的股市",
+      "images": [
+        "https://cdn-community.qieman.com/4B2A929A-1A4D-49AE-B1F4-FCD617EB8FC6.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_24,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/6D0568CF-9590-4865-A0AE-C387C202E0F9.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_24,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/2519F8A1-D4C6-4318-89C0-7BF7AE139B8D.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_24,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-15T11:05:10",
+      "ipLocation": "上海市",
+      "likeNum": 41,
+      "parent": {
+        "id": 2721613,
+        "userName": "新米练习菌",
+        "content": "E大早上好\n让“双子座”帮忙跑了一下A股的宽基（全收益），年化大约都在6-7%以上了，\n那两个目前看上去没到的，是最近腰斩过了，6月份那会儿都10%+了\n波段是人类的好朋友。\n",
+        "images": [
+          "https://cdn-community.qieman.com/4C917CFB-A401-416A-9EC9-83E3BA014DEA.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_49,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-12-15T11:01:01",
+        "ipLocation": "上海市",
+        "likeNum": 84
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2721793,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "【留言3】\n日本央行就一直在买买买买买~\n从 2010年12月 开始正式购买ETF，到2024年初，持有的ETF市值一度超过 70万亿日元，成为了日本股市最大的单一股东，随着走出通缩，在 2024年3月宣布停止购买ETF。\n感觉现在“发大财”了",
+      "images": [
+        "https://cdn-community.qieman.com/CA917B90-26DC-4FDE-8182-B508501A9912.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_24,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-15T11:19:46",
+      "ipLocation": "上海市",
+      "likeNum": 52,
+      "parent": {
+        "id": 2721613,
+        "userName": "新米练习菌",
+        "content": "E大早上好\n让“双子座”帮忙跑了一下A股的宽基（全收益），年化大约都在6-7%以上了，\n那两个目前看上去没到的，是最近腰斩过了，6月份那会儿都10%+了\n波段是人类的好朋友。\n",
+        "images": [
+          "https://cdn-community.qieman.com/4C917CFB-A401-416A-9EC9-83E3BA014DEA.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_49,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-12-15T11:01:01",
+        "ipLocation": "上海市",
+        "likeNum": 84
+      },
+      "replyTo": null
+    }
+  ]
+}

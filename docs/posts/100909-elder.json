@@ -1,10 +1,76 @@
 {
   "postId": "100909",
-  "fetchedAt": "2026-12-15T00:49:41+08:00",
+  "fetchedAt": "2026-12-16T05:10:53+08:00",
   "totalCommentNum": 9,
-  "totalScanned": 9,
+  "totalScanned": 25,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
-  "items": []
+  "items": [
+    {
+      "type": "reply",
+      "id": 2720803,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "雷长这样",
+      "images": [
+        "https://cdn-community.qieman.com/FB6159A8-037A-49D3-B0BC-470AF4F68A45.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_39,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-15T08:28:12",
+      "ipLocation": "上海市",
+      "likeNum": 11,
+      "parent": {
+        "id": 2720797,
+        "userName": "EyeSea",
+        "content": "请问下 ，那个字是雪还是雷啊，哈哈哈哈哈哈哈",
+        "images": [],
+        "createdAt": "2026-12-15T08:12:23",
+        "ipLocation": "北京市",
+        "likeNum": 1
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2721979,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "改了分类",
+      "images": [],
+      "createdAt": "2026-12-15T11:44:22",
+      "ipLocation": "上海市",
+      "likeNum": 0,
+      "parent": {
+        "id": 2720983,
+        "userName": "一步一安然",
+        "content": "米米，早上好，那张全天候的大表改了分类，能明确一下是哪里改了吗？因为一直跟着米米修改这张表，但是表太长了，看了十分钟，还是没有找到哪里修改了🥲，能否指点一下🙏",
+        "images": [],
+        "createdAt": "2026-12-15T10:06:37",
+        "ipLocation": "广东省",
+        "likeNum": 0
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2722591,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "嗯，还有些港股品种，和仓位旭日图对齐",
+      "images": [],
+      "createdAt": "2026-12-15T14:41:32",
+      "ipLocation": "上海市",
+      "likeNum": 0,
+      "parent": {
+        "id": 2722243,
+        "userName": "一步一安然",
+        "content": "谢谢新米回复❤️🌹，是不是大盘、中小盘改了宽基",
+        "images": [],
+        "createdAt": "2026-12-15T13:07:31",
+        "ipLocation": "广东省",
+        "likeNum": 0
+      },
+      "replyTo": null
+    }
+  ]
 }
