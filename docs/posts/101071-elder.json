@@ -1,10 +1,32 @@
 {
   "postId": "101071",
-  "fetchedAt": "2026-12-16T05:09:43+08:00",
+  "fetchedAt": "2026-12-16T21:08:57+08:00",
   "totalCommentNum": 16,
-  "totalScanned": 16,
+  "totalScanned": 18,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
-  "items": []
+  "items": [
+    {
+      "type": "reply",
+      "id": 2723377,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "你懂我，确实因为这个，想更新一下的",
+      "images": [],
+      "createdAt": "2026-12-16T05:56:55",
+      "ipLocation": "上海市",
+      "likeNum": 4,
+      "parent": {
+        "id": 2723353,
+        "userName": "小满_胜万全",
+        "content": "谢谢米米分享，看到恒生恒科中概10%我就猜可能要更新仓位笔记，果然来啦，太好了，谢谢分享🙏",
+        "images": [],
+        "createdAt": "2026-12-15T23:43:32",
+        "ipLocation": "北京市",
+        "likeNum": 1
+      },
+      "replyTo": null
+    }
+  ]
 }

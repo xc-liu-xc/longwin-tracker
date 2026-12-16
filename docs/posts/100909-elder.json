@@ -1,6 +1,6 @@
 {
   "postId": "100909",
-  "fetchedAt": "2026-12-16T05:10:53+08:00",
+  "fetchedAt": "2026-12-16T21:09:58+08:00",
   "totalCommentNum": 9,
   "totalScanned": 25,
   "expandedTopLevel": 0,
@@ -18,7 +18,7 @@
       ],
       "createdAt": "2026-12-15T08:28:12",
       "ipLocation": "上海市",
-      "likeNum": 11,
+      "likeNum": 12,
       "parent": {
         "id": 2720797,
         "userName": "EyeSea",
@@ -39,7 +39,7 @@
       "images": [],
       "createdAt": "2026-12-15T11:44:22",
       "ipLocation": "上海市",
-      "likeNum": 0,
+      "likeNum": 1,
       "parent": {
         "id": 2720983,
         "userName": "一步一安然",
@@ -60,7 +60,7 @@
       "images": [],
       "createdAt": "2026-12-15T14:41:32",
       "ipLocation": "上海市",
-      "likeNum": 0,
+      "likeNum": 1,
       "parent": {
         "id": 2722243,
         "userName": "一步一安然",

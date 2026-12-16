@@ -1,8 +1,8 @@
 {
   "postId": "100801",
-  "fetchedAt": "2026-12-16T05:10:34+08:00",
+  "fetchedAt": "2026-12-16T21:09:42+08:00",
   "totalCommentNum": 132,
-  "totalScanned": 129,
+  "totalScanned": 130,
   "expandedTopLevel": 2,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -20,7 +20,7 @@
       ],
       "createdAt": "2026-12-14T13:55:33",
       "ipLocation": "上海市",
-      "likeNum": 189
+      "likeNum": 193
     }
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "postId": "101155",
+  "fetchedAt": "2026-12-16T21:08:38+08:00",
+  "totalCommentNum": 13,
+  "totalScanned": 11,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2723407,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "我依赖硅基挚友，不是TA替代我的思考和做事，而是帮助我深度思考和做得更多更好。",
+      "images": [],
+      "createdAt": "2026-12-16T07:21:17",
+      "ipLocation": "上海市",
+      "likeNum": 14
+    },
+    {
+      "type": "reply",
+      "id": 2723563,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "想到了「数字生命」",
+      "images": [],
+      "createdAt": "2026-12-16T10:02:43",
+      "ipLocation": "上海市",
+      "likeNum": 1,
+      "parent": {
+        "id": 2723539,
+        "userName": "林么嘿呀",
+        "content": "以后人的意识可以移植到硅基生物，实现意识的永生。。。",
+        "images": [],
+        "createdAt": "2026-12-16T09:45:03",
+        "ipLocation": "福建省",
+        "likeNum": 1
+      },
+      "replyTo": null
+    }
+  ]
+}
