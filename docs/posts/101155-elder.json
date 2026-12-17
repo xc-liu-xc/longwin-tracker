@@ -1,6 +1,6 @@
 {
   "postId": "101155",
-  "fetchedAt": "2026-12-16T21:08:38+08:00",
+  "fetchedAt": "2026-12-17T16:01:58+08:00",
   "totalCommentNum": 13,
   "totalScanned": 11,
   "expandedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-16T07:21:17",
       "ipLocation": "上海市",
-      "likeNum": 14
+      "likeNum": 16
     },
     {
       "type": "reply",
@@ -27,7 +27,7 @@
       "images": [],
       "createdAt": "2026-12-16T10:02:43",
       "ipLocation": "上海市",
-      "likeNum": 1,
+      "likeNum": 3,
       "parent": {
         "id": 2723539,
         "userName": "林么嘿呀",
@@ -35,7 +35,7 @@
         "images": [],
         "createdAt": "2026-12-16T09:45:03",
         "ipLocation": "福建省",
-        "likeNum": 1
+        "likeNum": 2
       },
       "replyTo": null
     }

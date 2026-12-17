@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:12:09",
+  "generatedAt": "2026-12-17T08:05:47",
   "asset_classes": [
     {
       "key": "A股",
@@ -59,7 +59,7 @@
             "label": "A股",
             "color": "#CC8987",
             "units": 64,
-            "share_pct": 46.62,
+            "share_pct": 46.63,
             "return_pct": 31.58,
             "funds": [
               {
@@ -146,9 +146,9 @@
                 "code": "002708",
                 "name": "大摩健康产业混合A",
                 "units": 4,
-                "mv": 2.983049792006024,
-                "share_pct": 1.82,
-                "return_pct": -25.83,
+                "mv": 3.023704644367265,
+                "share_pct": 1.84,
+                "return_pct": -24.82,
                 "last_trade": "2023-06-12",
                 "status": "active"
               },
@@ -216,9 +216,9 @@
                 "code": "000248",
                 "name": "汇添富中证主要消费ETF联接A",
                 "units": 1,
-                "mv": 1.1857834276051082,
-                "share_pct": 0.72,
-                "return_pct": 1.92,
+                "mv": 1.1679981340019827,
+                "share_pct": 0.71,
+                "return_pct": 1.15,
                 "last_trade": "2026-07-30",
                 "status": "active"
               },
@@ -236,9 +236,9 @@
                 "code": "110022",
                 "name": "易方达消费行业A",
                 "units": 1,
-                "mv": 1.0016020506247998,
-                "share_pct": 0.61,
-                "return_pct": 18.38,
+                "mv": 0.9900672861262415,
+                "share_pct": 0.6,
+                "return_pct": 17.93,
                 "last_trade": "2026-03-24",
                 "status": "active"
               },
@@ -246,9 +246,9 @@
                 "code": "000727",
                 "name": "融通健康产业灵活配置混合A",
                 "units": 1,
-                "mv": 0.8076659822039698,
+                "mv": 0.7987679671457906,
                 "share_pct": 0.49,
-                "return_pct": 3.03,
+                "return_pct": 2.46,
                 "last_trade": "2023-08-07",
                 "status": "active"
               },
@@ -520,7 +520,7 @@
             "color": "#9494B5",
             "units": 17,
             "share_pct": 12.53,
-            "return_pct": 24.81,
+            "return_pct": 24.8,
             "funds": [
               {
                 "code": "340001",
@@ -536,9 +536,9 @@
                 "code": "110027",
                 "name": "易方达安心债券A",
                 "units": 3,
-                "mv": 4.0851196706358035,
+                "mv": 4.082098036274623,
                 "share_pct": 2.49,
-                "return_pct": 33.72,
+                "return_pct": 33.66,
                 "last_trade": "2022-04-14",
                 "status": "active"
               },
@@ -679,7 +679,7 @@
             "label": "现金",
             "color": "#BDB8AD",
             "units": 30,
-            "share_pct": 18.27,
+            "share_pct": 18.26,
             "return_pct": null,
             "funds": []
           },
@@ -689,7 +689,7 @@
             "color": "#B0B0B0",
             "units": 18,
             "share_pct": 11.06,
-            "return_pct": 1.05,
+            "return_pct": 1.07,
             "funds": [
               {
                 "code": "022424",
@@ -715,9 +715,9 @@
                 "code": "001257",
                 "name": "兴业收益增强债券A",
                 "units": 4,
-                "mv": 3.9932866364995667,
+                "mv": 3.998298436465179,
                 "share_pct": 2.43,
-                "return_pct": -0.17,
+                "return_pct": -0.05,
                 "last_trade": "2026-11-03",
                 "status": "active"
               },
@@ -757,22 +757,22 @@
         "by_taxonomy": [
           {
             "name": "A股",
-            "value": 76.5804,
+            "value": 76.5829,
             "units": 64,
-            "share_pct": 46.62,
+            "share_pct": 46.63,
             "color": "#CC8987",
             "children": [
               {
                 "name": "行业",
-                "value": 32.6596,
+                "value": 32.662,
                 "units": 34,
-                "share_pct": 19.88,
+                "share_pct": 19.89,
                 "children": [
                   {
                     "name": "医药",
-                    "value": 18.5208,
+                    "value": 18.5526,
                     "units": 19,
-                    "share_pct": 11.28,
+                    "share_pct": 11.3,
                     "children": [
                       {
                         "name": "全指医药",
@@ -804,28 +804,28 @@
                       {
                         "name": "大摩健康产业",
                         "code": "002708",
-                        "value": 2.983,
+                        "value": 3.0237,
                         "units": 4,
-                        "share_pct": 1.82,
-                        "return_pct": -25.83,
+                        "share_pct": 1.84,
+                        "return_pct": -24.82,
                         "status": "active"
                       },
                       {
                         "name": "融通健康产业",
                         "code": "000727",
-                        "value": 0.8077,
+                        "value": 0.7988,
                         "units": 1,
                         "share_pct": 0.49,
-                        "return_pct": 3.03,
+                        "return_pct": 2.46,
                         "status": "active"
                       }
                     ]
                   },
                   {
                     "name": "消费",
-                    "value": 7.6752,
+                    "value": 7.6459,
                     "units": 8,
-                    "share_pct": 4.67,
+                    "share_pct": 4.65,
                     "children": [
                       {
                         "name": "富国消费",
@@ -848,19 +848,19 @@
                       {
                         "name": "汇添富消费",
                         "code": "000248",
-                        "value": 1.1858,
+                        "value": 1.168,
                         "units": 1,
-                        "share_pct": 0.72,
-                        "return_pct": 1.92,
+                        "share_pct": 0.71,
+                        "return_pct": 1.15,
                         "status": "active"
                       },
                       {
                         "name": "易方达消费行业",
                         "code": "110022",
-                        "value": 1.0016,
+                        "value": 0.9901,
                         "units": 1,
-                        "share_pct": 0.61,
-                        "return_pct": 18.38,
+                        "share_pct": 0.6,
+                        "return_pct": 17.93,
                         "status": "active"
                       }
                     ]
@@ -982,7 +982,7 @@
                 "name": "价值红利",
                 "value": 21.0485,
                 "units": 14,
-                "share_pct": 12.82,
+                "share_pct": 12.81,
                 "children": [
                   {
                     "name": "红利",
@@ -1475,30 +1475,30 @@
           },
           {
             "name": "债券",
-            "value": 20.5835,
+            "value": 20.5805,
             "units": 17,
             "share_pct": 12.53,
             "color": "#9494B5",
             "children": [
               {
                 "name": "国内债券",
-                "value": 13.6543,
+                "value": 13.6513,
                 "units": 10,
                 "share_pct": 8.31,
                 "children": [
                   {
                     "name": "纯债",
-                    "value": 7.3346,
+                    "value": 7.3316,
                     "units": 6,
-                    "share_pct": 4.47,
+                    "share_pct": 4.46,
                     "children": [
                       {
                         "name": "易方达安心回报债",
                         "code": "110027",
-                        "value": 4.0851,
+                        "value": 4.0821,
                         "units": 3,
                         "share_pct": 2.49,
-                        "return_pct": 33.72,
+                        "return_pct": 33.66,
                         "status": "active"
                       },
                       {
@@ -1659,20 +1659,20 @@
           },
           {
             "name": "其他",
-            "value": 18.1658,
+            "value": 18.1708,
             "units": 18,
             "share_pct": 11.06,
             "color": "#B0B0B0",
             "children": [
               {
                 "name": "(其他)",
-                "value": 18.1658,
+                "value": 18.1708,
                 "units": 18,
                 "share_pct": 11.06,
                 "children": [
                   {
                     "name": "(其他)",
-                    "value": 18.1658,
+                    "value": 18.1708,
                     "units": 18,
                     "share_pct": 11.06,
                     "children": [
@@ -1697,10 +1697,10 @@
                       {
                         "name": "兴业收益增强债券A",
                         "code": "001257",
-                        "value": 3.9933,
+                        "value": 3.9983,
                         "units": 4,
                         "share_pct": 2.43,
-                        "return_pct": -0.17,
+                        "return_pct": -0.05,
                         "status": "active"
                       },
                       {
@@ -10777,18 +10777,18 @@
         {
           "date": "2026-12-16",
           "nav": 1.095,
-          "A股": 46.62,
+          "A股": 46.63,
           "海外新兴": 9.11,
           "海外成熟": 2.41,
           "商品": 0.0,
           "债券": 12.53,
           "房地产": 0.0,
           "外汇": 0.0,
-          "现金": 18.27,
+          "现金": 18.26,
           "其他": 11.06
         }
       ],
-      "updatedAt": "2026-12-16 21:06 CST"
+      "updatedAt": "2026-12-17 15:59 CST"
     },
     "s": {
       "current": {
@@ -10801,8 +10801,8 @@
             "label": "A股",
             "color": "#CC8987",
             "units": 47,
-            "share_pct": 23.14,
-            "return_pct": 20.0,
+            "share_pct": 23.13,
+            "return_pct": 19.99,
             "funds": [
               {
                 "code": "100032",
@@ -10888,9 +10888,9 @@
                 "code": "002708",
                 "name": "大摩健康产业混合A",
                 "units": 3,
-                "mv": 2.3549019110410705,
-                "share_pct": 1.03,
-                "return_pct": -21.72,
+                "mv": 2.3869959745646288,
+                "share_pct": 1.04,
+                "return_pct": -20.65,
                 "last_trade": "2023-06-12",
                 "status": "active"
               },
@@ -10928,9 +10928,9 @@
                 "code": "110022",
                 "name": "易方达消费行业A",
                 "units": 2,
-                "mv": 1.8480683381958802,
+                "mv": 1.8267854014796128,
                 "share_pct": 0.8,
-                "return_pct": -3.51,
+                "return_pct": -4.25,
                 "last_trade": "2026-03-24",
                 "status": "active"
               },
@@ -10938,9 +10938,9 @@
                 "code": "000248",
                 "name": "汇添富中证主要消费ETF联接A",
                 "units": 1,
-                "mv": 1.1857834276051082,
-                "share_pct": 0.52,
-                "return_pct": 1.92,
+                "mv": 1.1679981340019827,
+                "share_pct": 0.51,
+                "return_pct": 1.15,
                 "last_trade": "2026-07-30",
                 "status": "active"
               },
@@ -10988,9 +10988,9 @@
                 "code": "000727",
                 "name": "融通健康产业灵活配置混合A",
                 "units": 1,
-                "mv": 0.8076659822039698,
+                "mv": 0.7987679671457906,
                 "share_pct": 0.35,
-                "return_pct": 3.03,
+                "return_pct": 2.46,
                 "last_trade": "2023-08-07",
                 "status": "active"
               },
@@ -11272,7 +11272,7 @@
             "color": "#9494B5",
             "units": 9,
             "share_pct": 4.12,
-            "return_pct": 6.43,
+            "return_pct": 6.42,
             "funds": [
               {
                 "code": "100050",
@@ -11298,9 +11298,9 @@
                 "code": "110027",
                 "name": "易方达安心债券A",
                 "units": 1,
-                "mv": 1.3037335509537897,
+                "mv": 1.3027692203067087,
                 "share_pct": 0.57,
-                "return_pct": 30.37,
+                "return_pct": 30.28,
                 "last_trade": "2019-12-02",
                 "status": "active"
               },
@@ -11360,8 +11360,8 @@
             "label": "其他",
             "color": "#B0B0B0",
             "units": 18,
-            "share_pct": 7.91,
-            "return_pct": 1.05,
+            "share_pct": 7.92,
+            "return_pct": 1.07,
             "funds": [
               {
                 "code": "022424",
@@ -11387,9 +11387,9 @@
                 "code": "001257",
                 "name": "兴业收益增强债券A",
                 "units": 4,
-                "mv": 3.9932866364995667,
+                "mv": 3.998298436465179,
                 "share_pct": 1.74,
-                "return_pct": -0.17,
+                "return_pct": -0.05,
                 "last_trade": "2026-11-03",
                 "status": "active"
               },
@@ -11429,22 +11429,22 @@
         "by_taxonomy": [
           {
             "name": "A股",
-            "value": 53.119,
+            "value": 53.1031,
             "units": 47,
-            "share_pct": 23.14,
+            "share_pct": 23.13,
             "color": "#CC8987",
             "children": [
               {
                 "name": "行业",
-                "value": 29.8642,
+                "value": 29.8483,
                 "units": 30,
-                "share_pct": 13.01,
+                "share_pct": 13.0,
                 "children": [
                   {
                     "name": "医药",
-                    "value": 17.1583,
+                    "value": 17.1815,
                     "units": 17,
-                    "share_pct": 7.47,
+                    "share_pct": 7.48,
                     "children": [
                       {
                         "name": "华宝医疗A",
@@ -11476,28 +11476,28 @@
                       {
                         "name": "大摩健康产业",
                         "code": "002708",
-                        "value": 2.3549,
+                        "value": 2.387,
                         "units": 3,
-                        "share_pct": 1.03,
-                        "return_pct": -21.72,
+                        "share_pct": 1.04,
+                        "return_pct": -20.65,
                         "status": "active"
                       },
                       {
                         "name": "融通健康产业",
                         "code": "000727",
-                        "value": 0.8077,
+                        "value": 0.7988,
                         "units": 1,
                         "share_pct": 0.35,
-                        "return_pct": 3.03,
+                        "return_pct": 2.46,
                         "status": "active"
                       }
                     ]
                   },
                   {
                     "name": "消费",
-                    "value": 9.816,
+                    "value": 9.777,
                     "units": 10,
-                    "share_pct": 4.28,
+                    "share_pct": 4.26,
                     "children": [
                       {
                         "name": "富国消费C",
@@ -11529,19 +11529,19 @@
                       {
                         "name": "易方达消费行业",
                         "code": "110022",
-                        "value": 1.8481,
+                        "value": 1.8268,
                         "units": 2,
                         "share_pct": 0.8,
-                        "return_pct": -3.51,
+                        "return_pct": -4.25,
                         "status": "active"
                       },
                       {
                         "name": "汇添富消费",
                         "code": "000248",
-                        "value": 1.1858,
+                        "value": 1.168,
                         "units": 1,
-                        "share_pct": 0.52,
-                        "return_pct": 1.92,
+                        "share_pct": 0.51,
+                        "return_pct": 1.15,
                         "status": "active"
                       }
                     ]
@@ -12148,7 +12148,7 @@
           },
           {
             "name": "债券",
-            "value": 9.4576,
+            "value": 9.4566,
             "units": 9,
             "share_pct": 4.12,
             "color": "#9494B5",
@@ -12198,23 +12198,23 @@
               },
               {
                 "name": "国内债券",
-                "value": 4.5532,
+                "value": 4.5523,
                 "units": 4,
                 "share_pct": 1.98,
                 "children": [
                   {
                     "name": "纯债",
-                    "value": 4.5532,
+                    "value": 4.5523,
                     "units": 4,
                     "share_pct": 1.98,
                     "children": [
                       {
                         "name": "易方达安心回报债",
                         "code": "110027",
-                        "value": 1.3037,
+                        "value": 1.3028,
                         "units": 1,
                         "share_pct": 0.57,
-                        "return_pct": 30.37,
+                        "return_pct": 30.28,
                         "status": "active"
                       },
                       {
@@ -12252,22 +12252,22 @@
           },
           {
             "name": "其他",
-            "value": 18.1659,
+            "value": 18.1709,
             "units": 18,
-            "share_pct": 7.91,
+            "share_pct": 7.92,
             "color": "#B0B0B0",
             "children": [
               {
                 "name": "(其他)",
-                "value": 18.1659,
+                "value": 18.1709,
                 "units": 18,
-                "share_pct": 7.91,
+                "share_pct": 7.92,
                 "children": [
                   {
                     "name": "(其他)",
-                    "value": 18.1659,
+                    "value": 18.1709,
                     "units": 18,
-                    "share_pct": 7.91,
+                    "share_pct": 7.92,
                     "children": [
                       {
                         "name": "广发中证A500ETF联接A",
@@ -12290,10 +12290,10 @@
                       {
                         "name": "兴业收益增强债券A",
                         "code": "001257",
-                        "value": 3.9933,
+                        "value": 3.9983,
                         "units": 4,
                         "share_pct": 1.74,
-                        "return_pct": -0.17,
+                        "return_pct": -0.05,
                         "status": "active"
                       },
                       {
@@ -21863,8 +21863,8 @@
         },
         {
           "date": "2026-12-16",
-          "nav": 1.0159,
-          "A股": 23.14,
+          "nav": 1.0158,
+          "A股": 23.13,
           "海外新兴": 5.29,
           "海外成熟": 1.61,
           "商品": 0.0,
@@ -21872,10 +21872,10 @@
           "房地产": 0.0,
           "外汇": 0.0,
           "现金": 57.93,
-          "其他": 7.91
+          "其他": 7.92
         }
       ],
-      "updatedAt": "2026-12-16 21:06 CST"
+      "updatedAt": "2026-12-17 15:59 CST"
     }
   }
 }
