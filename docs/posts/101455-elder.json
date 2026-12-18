@@ -1,0 +1,43 @@
+{
+  "postId": "101455",
+  "fetchedAt": "2026-12-18T15:43:51+08:00",
+  "totalCommentNum": 17,
+  "totalScanned": 12,
+  "expandedTopLevel": 1,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2724343,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "学英文，一方面工作需要，一样要练，看些喜欢的、感兴趣的不是更好吗；一方面觉得，有一说一，很多先进的东西，还是在英文环境里的。",
+      "images": [],
+      "createdAt": "2026-12-17T22:29:39",
+      "ipLocation": "上海市",
+      "likeNum": 16
+    },
+    {
+      "type": "reply",
+      "id": 2724505,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "方块字是何物?",
+      "images": [],
+      "createdAt": "2026-12-18T09:36:22",
+      "ipLocation": "上海市",
+      "likeNum": 1,
+      "parent": {
+        "id": 2724469,
+        "userName": "EyeSea",
+        "content": "米米好棒，至于在下，看不懂英文，看不懂日文，方块字还认不全，哈哈哈\n",
+        "images": [],
+        "createdAt": "2026-12-18T09:05:43",
+        "ipLocation": "北京市",
+        "likeNum": 0
+      },
+      "replyTo": null
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "postId": "101467",
+  "fetchedAt": "2026-12-18T15:43:48+08:00",
+  "totalCommentNum": 29,
+  "totalScanned": 27,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2724493,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "我A醒了，但不多，只是抬了抬眼皮的感觉",
+      "images": [],
+      "createdAt": "2026-12-18T09:34:20",
+      "ipLocation": "上海市",
+      "likeNum": 23
+    }
+  ]
+}
