@@ -1,8 +1,8 @@
 {
   "postId": "101071",
-  "fetchedAt": "2026-12-18T15:44:10+08:00",
+  "fetchedAt": "2026-12-19T15:25:28+08:00",
   "totalCommentNum": 16,
-  "totalScanned": 18,
+  "totalScanned": 19,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-16T05:56:55",
       "ipLocation": "上海市",
-      "likeNum": 4,
+      "likeNum": 5,
       "parent": {
         "id": 2723353,
         "userName": "小满_胜万全",

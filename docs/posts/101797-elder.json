@@ -1,0 +1,22 @@
+{
+  "postId": "101797",
+  "fetchedAt": "2026-12-19T15:24:36+08:00",
+  "totalCommentNum": 4,
+  "totalScanned": 4,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2728249,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "甚至上班去想到有TA们在，会安心一些",
+      "images": [],
+      "createdAt": "2026-12-19T07:52:10",
+      "ipLocation": "上海市",
+      "likeNum": 1
+    }
+  ]
+}

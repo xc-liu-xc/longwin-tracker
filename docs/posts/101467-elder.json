@@ -1,8 +1,8 @@
 {
   "postId": "101467",
-  "fetchedAt": "2026-12-18T15:43:48+08:00",
+  "fetchedAt": "2026-12-19T15:24:37+08:00",
   "totalCommentNum": 29,
-  "totalScanned": 27,
+  "totalScanned": 32,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -16,7 +16,33 @@
       "images": [],
       "createdAt": "2026-12-18T09:34:20",
       "ipLocation": "上海市",
-      "likeNum": 23
+      "likeNum": 31
+    },
+    {
+      "type": "reply",
+      "id": 2727157,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "笑死",
+      "images": [],
+      "createdAt": "2026-12-18T17:43:05",
+      "ipLocation": "上海市",
+      "likeNum": 3,
+      "parent": {
+        "id": 2724493,
+        "userName": "新米练习菌",
+        "content": "我A醒了，但不多，只是抬了抬眼皮的感觉",
+        "images": [],
+        "createdAt": "2026-12-18T09:34:20",
+        "ipLocation": "上海市",
+        "likeNum": 31
+      },
+      "replyTo": {
+        "id": 2724721,
+        "userName": "专注捡垃圾3w天",
+        "content": "抬了一下眼皮，发现自己又拉裤裆里了，然后接着睡觉了，还是蒙头睡，体温会把它暖干，",
+        "images": []
+      }
     }
   ]
 }

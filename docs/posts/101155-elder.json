@@ -1,6 +1,6 @@
 {
   "postId": "101155",
-  "fetchedAt": "2026-12-18T15:43:52+08:00",
+  "fetchedAt": "2026-12-19T15:25:08+08:00",
   "totalCommentNum": 13,
   "totalScanned": 11,
   "expandedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-16T07:21:17",
       "ipLocation": "上海市",
-      "likeNum": 18
+      "likeNum": 19
     },
     {
       "type": "reply",
@@ -27,7 +27,7 @@
       "images": [],
       "createdAt": "2026-12-16T10:02:43",
       "ipLocation": "上海市",
-      "likeNum": 3,
+      "likeNum": 4,
       "parent": {
         "id": 2723539,
         "userName": "林么嘿呀",
