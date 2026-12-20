@@ -1,8 +1,8 @@
 {
   "postId": "100783",
-  "fetchedAt": "2026-12-19T15:25:52+08:00",
+  "fetchedAt": "2026-12-20T15:34:37+08:00",
   "totalCommentNum": 195,
-  "totalScanned": 183,
+  "totalScanned": 184,
   "expandedTopLevel": 2,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-14T13:17:11",
       "ipLocation": "中国",
-      "likeNum": 74,
+      "likeNum": 75,
       "parent": {
         "id": 2715817,
         "userName": "同路人_DmVkgM",
