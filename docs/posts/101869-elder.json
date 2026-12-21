@@ -1,0 +1,45 @@
+{
+  "postId": "101869",
+  "fetchedAt": "2026-12-21T16:22:28+08:00",
+  "totalCommentNum": 217,
+  "totalScanned": 183,
+  "expandedTopLevel": 3,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2728969,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "力微休负重，言轻莫劝人。",
+      "images": [],
+      "createdAt": "2026-12-20T16:18:41",
+      "ipLocation": "中国",
+      "likeNum": 346,
+      "parent": {
+        "id": 2728843,
+        "userName": "QT123",
+        "content": "我也试图帮助他人，结果发现多数人根本不领情，除非你直接无条件送钱给他们，其他的，教他们致富的办法，他们根本没耐心学",
+        "images": [],
+        "createdAt": "2026-12-20T16:11:29",
+        "ipLocation": "北京市",
+        "likeNum": 84
+      },
+      "replyTo": null
+    },
+    {
+      "type": "top",
+      "id": 2729017,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大周末好\n【图】巴菲特遗嘱原文中英双语摘要\n这次遗嘱里给孙辈留 50 万，但外加一个 2000 万的家族救急信托的。托底还是托稳托好了的感觉。\n嗯，“我们只是替社会暂时保管财富”这句话太通透了。\n这几日在做巴菲特的公开文献资料库，也看了一些东西，其实巴爷爷 1986 年在《财富》杂志就说过一句名言\n——留给后代的钱要“够他们做任何想做的事，但不至于多到什么都不做”。\n四十年后，还是一样的想法，最后就是给了子孙们一个“稳稳的托底、但又不设限的人生”。\n既然终归要还给社会，能清醒地决定它流向哪里，本身就是一种了不起的自由吧。\n感觉，巴爷爷一生都在做自己喜欢的事，又很自由。人生三万天体验卡，真的是刷得淋漓尽致，活得太尽兴了。\n",
+      "images": [
+        "https://cdn-community.qieman.com/5E4BC01F-D648-406B-8930-440C2D1C2CE5.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_32,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-20T16:20:18",
+      "ipLocation": "上海市",
+      "likeNum": 105
+    }
+  ]
+}

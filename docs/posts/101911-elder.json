@@ -1,0 +1,32 @@
+{
+  "postId": "101911",
+  "fetchedAt": "2026-12-21T16:22:14+08:00",
+  "totalCommentNum": 12,
+  "totalScanned": 8,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2730589,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "1.自动获取的，用Excel的话，就PowerQuery\n2.老大给的话，就override掉，没用给的话，就自己看一下，不是所有都是一个规则的",
+      "images": [],
+      "createdAt": "2026-12-21T12:45:48",
+      "ipLocation": "",
+      "likeNum": 4,
+      "parent": {
+        "id": 2730421,
+        "userName": "投资不能投机",
+        "content": "米米你好，很惊艳你做图表的能力，Excel表实现起来能理解\n生成的好奇几个点\n1.框内的当前点位，是它每天联网自动获取的，还是需要手动输进去\n2.老大说大支撑是会每年上移200点（不同品种数值不同），这个如何体现在软件里呢，是把“大支撑”是不是也要开放出来手动输入，还是告诉它规则，下一年自动修改大支撑呢。。。",
+        "images": [],
+        "createdAt": "2026-12-21T11:09:28",
+        "ipLocation": "江苏省",
+        "likeNum": 2
+      },
+      "replyTo": null
+    }
+  ]
+}
