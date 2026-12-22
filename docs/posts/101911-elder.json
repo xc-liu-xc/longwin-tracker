@@ -1,9 +1,9 @@
 {
   "postId": "101911",
-  "fetchedAt": "2026-12-21T16:22:14+08:00",
+  "fetchedAt": "2026-12-22T16:26:57+08:00",
   "totalCommentNum": 12,
-  "totalScanned": 8,
-  "expandedTopLevel": 0,
+  "totalScanned": 11,
+  "expandedTopLevel": 1,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
   "items": [
@@ -15,8 +15,8 @@
       "content": "1.自动获取的，用Excel的话，就PowerQuery\n2.老大给的话，就override掉，没用给的话，就自己看一下，不是所有都是一个规则的",
       "images": [],
       "createdAt": "2026-12-21T12:45:48",
-      "ipLocation": "",
-      "likeNum": 4,
+      "ipLocation": "上海市",
+      "likeNum": 12,
       "parent": {
         "id": 2730421,
         "userName": "投资不能投机",
@@ -24,7 +24,7 @@
         "images": [],
         "createdAt": "2026-12-21T11:09:28",
         "ipLocation": "江苏省",
-        "likeNum": 2
+        "likeNum": 4
       },
       "replyTo": null
     }

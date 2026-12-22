@@ -1,0 +1,22 @@
+{
+  "postId": "102007",
+  "fetchedAt": "2026-12-22T16:27:11+08:00",
+  "totalCommentNum": 14,
+  "totalScanned": 11,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2731189,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "硅基挚友出图真快，虽然会些细节问题，但真的好快啊，我个碳基自叹不如了",
+      "images": [],
+      "createdAt": "2026-12-21T16:37:34",
+      "ipLocation": "上海市",
+      "likeNum": 10
+    }
+  ]
+}

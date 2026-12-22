@@ -1,0 +1,32 @@
+{
+  "postId": "102211",
+  "fetchedAt": "2026-12-22T16:26:54+08:00",
+  "totalCommentNum": 12,
+  "totalScanned": 11,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2735431,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "嗯，对，还有发车记录\n让我再想一想",
+      "images": [],
+      "createdAt": "2026-12-22T15:15:23",
+      "ipLocation": "上海市",
+      "likeNum": 5,
+      "parent": {
+        "id": 2735395,
+        "userName": "我还没有杯子并且一个都没有",
+        "content": "米米课代表你太有想法了👍 而且如果发言和发车的日子正好重合，会是更加强烈的信号，想想就激动😃",
+        "images": [],
+        "createdAt": "2026-12-22T15:08:22",
+        "ipLocation": "甘肃省",
+        "likeNum": 4
+      },
+      "replyTo": null
+    }
+  ]
+}

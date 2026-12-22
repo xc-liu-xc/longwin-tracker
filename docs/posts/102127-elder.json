@@ -1,0 +1,64 @@
+{
+  "postId": "102127",
+  "fetchedAt": "2026-12-22T16:26:50+08:00",
+  "totalCommentNum": 391,
+  "totalScanned": 369,
+  "expandedTopLevel": 2,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2733091,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大早上好\n嗯，好的，会签的",
+      "images": [],
+      "createdAt": "2026-12-22T10:12:40",
+      "ipLocation": "上海市",
+      "likeNum": 2
+    },
+    {
+      "type": "reply",
+      "id": 2733313,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "你有没有研究过它的走势。有没有发现它和其它红利基金涨跌周期不同。",
+      "images": [],
+      "createdAt": "2026-12-22T10:17:13",
+      "ipLocation": "中国",
+      "likeNum": 98,
+      "parent": {
+        "id": 2732911,
+        "userName": "向天一笑",
+        "content": "老大，有个小问题想请教一下：作为红利大类里的分支，红利质量看各方面的数据估值都很低，行业也相对传统红利比较分散，目前这个价格，老大有考虑纳入我们的红利持仓吗？",
+        "images": [],
+        "createdAt": "2026-12-22T10:08:29",
+        "ipLocation": "河南省",
+        "likeNum": 19
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2733409,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "50或者100，没问题吧。",
+      "images": [],
+      "createdAt": "2026-12-22T10:20:31",
+      "ipLocation": "中国",
+      "likeNum": 100,
+      "parent": {
+        "id": 2732767,
+        "userName": "webdone",
+        "content": "哇，好厉害，谢谢E大。但是每份金额不是很高的能跟车吗？有没有每份金额下限要求呀？",
+        "images": [],
+        "createdAt": "2026-12-22T10:05:52",
+        "ipLocation": "广东省",
+        "likeNum": 13
+      },
+      "replyTo": null
+    }
+  ]
+}
