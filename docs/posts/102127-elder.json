@@ -1,9 +1,9 @@
 {
   "postId": "102127",
-  "fetchedAt": "2026-12-22T16:26:50+08:00",
+  "fetchedAt": "2026-12-23T16:17:47+08:00",
   "totalCommentNum": 391,
-  "totalScanned": 369,
-  "expandedTopLevel": 2,
+  "totalScanned": 405,
+  "expandedTopLevel": 3,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
   "items": [
@@ -27,7 +27,7 @@
       "images": [],
       "createdAt": "2026-12-22T10:17:13",
       "ipLocation": "中国",
-      "likeNum": 98,
+      "likeNum": 116,
       "parent": {
         "id": 2732911,
         "userName": "向天一笑",
@@ -35,7 +35,7 @@
         "images": [],
         "createdAt": "2026-12-22T10:08:29",
         "ipLocation": "河南省",
-        "likeNum": 19
+        "likeNum": 25
       },
       "replyTo": null
     },
@@ -48,7 +48,7 @@
       "images": [],
       "createdAt": "2026-12-22T10:20:31",
       "ipLocation": "中国",
-      "likeNum": 100,
+      "likeNum": 114,
       "parent": {
         "id": 2732767,
         "userName": "webdone",
@@ -56,7 +56,7 @@
         "images": [],
         "createdAt": "2026-12-22T10:05:52",
         "ipLocation": "广东省",
-        "likeNum": 13
+        "likeNum": 16
       },
       "replyTo": null
     }

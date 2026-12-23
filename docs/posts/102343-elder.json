@@ -1,0 +1,26 @@
+{
+  "postId": "102343",
+  "fetchedAt": "2026-12-23T16:17:20+08:00",
+  "totalCommentNum": 165,
+  "totalScanned": 145,
+  "expandedTopLevel": 2,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2737093,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大下午好~\n更新下创业板R的相关笔记\n（做笔记时，刚才）2521点，之前最低点2409.49\n距2100还有16.7%的距离；\n距最高点跌幅-48.4%\n",
+      "images": [
+        "https://cdn-community.qieman.com/A222A2AF-C8CE-47AA-BEE8-57B773B24FE3.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_20,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/3ECC36D4-277E-49C5-A133-0E49B8E46D8A.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_18,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/4E219C71-E40A-45D4-B5D0-2D77AD29E806.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_60,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-23T13:27:01",
+      "ipLocation": "上海市",
+      "likeNum": 97
+    }
+  ]
+}

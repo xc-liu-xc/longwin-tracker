@@ -1,0 +1,58 @@
+{
+  "postId": "102235",
+  "fetchedAt": "2026-12-23T16:17:57+08:00",
+  "totalCommentNum": 63,
+  "totalScanned": 50,
+  "expandedTopLevel": 1,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2735965,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "是Hi\n还是- Hyphen\n还是甜甜\n还是my\n还是小宝贝？\n感觉很sweet~",
+      "images": [],
+      "createdAt": "2026-12-22T18:45:53",
+      "ipLocation": "上海市",
+      "likeNum": 4,
+      "parent": {
+        "id": 2735827,
+        "userName": "Hi-甜甜my小宝贝",
+        "content": "啊，我的是家里的小狗狗",
+        "images": [],
+        "createdAt": "2026-12-22T17:35:02",
+        "ipLocation": "上海市",
+        "likeNum": 1
+      },
+      "replyTo": null
+    },
+    {
+      "type": "reply",
+      "id": 2736463,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "666了",
+      "images": [],
+      "createdAt": "2026-12-23T06:43:58",
+      "ipLocation": "上海市",
+      "likeNum": 0,
+      "parent": {
+        "id": 2735767,
+        "userName": "哈哈的小金鹅",
+        "content": "我也喜欢「念念不忘，必有回响」，经常跟自己碎碎念一些小小愿望，然后每次实现的时候都超级开心🥳",
+        "images": [],
+        "createdAt": "2026-12-22T17:15:16",
+        "ipLocation": "北京市",
+        "likeNum": 1
+      },
+      "replyTo": {
+        "id": 2735773,
+        "userName": "哈哈的小金鹅",
+        "content": "啊刚看到来这里665天啦！明天我要留言截图！哈哈哈哈",
+        "images": []
+      }
+    }
+  ]
+}

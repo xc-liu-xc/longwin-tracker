@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:30:29",
+  "generatedAt": "2026-12-23T08:21:14",
   "asset_classes": [
     {
       "key": "A股",
@@ -59,16 +59,16 @@
             "label": "A股",
             "color": "#CC8987",
             "units": 64,
-            "share_pct": 46.69,
-            "return_pct": 31.53,
+            "share_pct": 46.64,
+            "return_pct": 31.33,
             "funds": [
               {
                 "code": "100032",
                 "name": "富国中证红利指数增强A",
                 "units": 10,
-                "mv": 16.6710820672231,
-                "share_pct": 10.13,
-                "return_pct": 68.48,
+                "mv": 16.757373007980554,
+                "share_pct": 10.2,
+                "return_pct": 69.06,
                 "last_trade": "2026-08-24",
                 "status": "active"
               },
@@ -76,9 +76,9 @@
                 "code": "100038",
                 "name": "富国沪深300指数增强A",
                 "units": 7,
-                "mv": 10.213119145505608,
-                "share_pct": 6.21,
-                "return_pct": 45.78,
+                "mv": 10.111467398118934,
+                "share_pct": 6.15,
+                "return_pct": 44.33,
                 "last_trade": "2019-01-31",
                 "status": "active"
               },
@@ -86,9 +86,9 @@
                 "code": "001180",
                 "name": "广发医药卫生联接A",
                 "units": 7,
-                "mv": 6.833336031475734,
-                "share_pct": 4.15,
-                "return_pct": 12.93,
+                "mv": 6.799792909357729,
+                "share_pct": 4.14,
+                "return_pct": 12.61,
                 "last_trade": "2023-06-26",
                 "status": "active"
               },
@@ -96,39 +96,39 @@
                 "code": "000968",
                 "name": "广发养老指数A",
                 "units": 7,
-                "mv": 6.482540795798329,
-                "share_pct": 3.94,
-                "return_pct": 5.21,
+                "mv": 6.4658175432763345,
+                "share_pct": 3.93,
+                "return_pct": 5.04,
                 "last_trade": "2020-09-11",
-                "status": "active"
-              },
-              {
-                "code": "012323",
-                "name": "华宝医疗ETF联接C",
-                "units": 4,
-                "mv": 4.229560078471966,
-                "share_pct": 2.57,
-                "return_pct": -5.41,
-                "last_trade": "2026-07-15",
                 "status": "active"
               },
               {
                 "code": "021550",
                 "name": "博时中证红利低波动100ETF联接A",
                 "units": 4,
-                "mv": 4.225949746506607,
-                "share_pct": 2.57,
-                "return_pct": 5.62,
+                "mv": 4.24017508285611,
+                "share_pct": 2.58,
+                "return_pct": 5.98,
                 "last_trade": "2026-06-22",
+                "status": "active"
+              },
+              {
+                "code": "012323",
+                "name": "华宝医疗ETF联接C",
+                "units": 4,
+                "mv": 4.196915822832753,
+                "share_pct": 2.55,
+                "return_pct": -5.83,
+                "last_trade": "2026-07-15",
                 "status": "active"
               },
               {
                 "code": "162412",
                 "name": "华宝医疗ETF联接A",
                 "units": 3,
-                "mv": 3.9258643342705324,
-                "share_pct": 2.39,
-                "return_pct": 30.67,
+                "mv": 3.8958959042379324,
+                "share_pct": 2.37,
+                "return_pct": 29.68,
                 "last_trade": "2023-08-22",
                 "status": "active"
               },
@@ -136,9 +136,9 @@
                 "code": "001052",
                 "name": "华夏中证500ETF联接A",
                 "units": 2,
-                "mv": 3.2462426398183313,
-                "share_pct": 1.97,
-                "return_pct": 53.24,
+                "mv": 3.205328671047608,
+                "share_pct": 1.95,
+                "return_pct": 52.81,
                 "last_trade": "2026-06-17",
                 "status": "active"
               },
@@ -146,9 +146,9 @@
                 "code": "002708",
                 "name": "大摩健康产业混合A",
                 "units": 4,
-                "mv": 3.1761603407219168,
-                "share_pct": 1.93,
-                "return_pct": -21.03,
+                "mv": 3.143975249269268,
+                "share_pct": 1.91,
+                "return_pct": -21.83,
                 "last_trade": "2023-06-12",
                 "status": "active"
               },
@@ -156,9 +156,9 @@
                 "code": "519915",
                 "name": "富国消费主题混合A",
                 "units": 3,
-                "mv": 2.7478197726182265,
-                "share_pct": 1.67,
-                "return_pct": -6.61,
+                "mv": 2.7681438833624443,
+                "share_pct": 1.68,
+                "return_pct": -6.09,
                 "last_trade": "2024-09-18",
                 "status": "active"
               },
@@ -166,9 +166,9 @@
                 "code": "011309",
                 "name": "富国消费主题混合C",
                 "units": 3,
-                "mv": 2.7441095784939944,
-                "share_pct": 1.67,
-                "return_pct": -7.18,
+                "mv": 2.763740408386133,
+                "share_pct": 1.68,
+                "return_pct": -6.68,
                 "last_trade": "2024-08-28",
                 "status": "active"
               },
@@ -176,9 +176,9 @@
                 "code": "001051",
                 "name": "华夏上证50ETF联接A",
                 "units": 2,
-                "mv": 2.5766254366575776,
+                "mv": 2.5753870021825938,
                 "share_pct": 1.57,
-                "return_pct": 53.47,
+                "return_pct": 53.45,
                 "last_trade": "2026-05-08",
                 "status": "active"
               },
@@ -186,9 +186,9 @@
                 "code": "000051",
                 "name": "华夏沪深300ETF联接A",
                 "units": 2,
-                "mv": 2.3586463254287624,
-                "share_pct": 1.43,
-                "return_pct": 36.99,
+                "mv": 2.341223550783594,
+                "share_pct": 1.42,
+                "return_pct": 36.31,
                 "last_trade": "2023-01-06",
                 "status": "active"
               },
@@ -196,9 +196,9 @@
                 "code": "161017",
                 "name": "富国中证500指数增强A",
                 "units": 1,
-                "mv": 1.8996919315403424,
-                "share_pct": 1.15,
-                "return_pct": 90.59,
+                "mv": 1.8736809290953544,
+                "share_pct": 1.14,
+                "return_pct": 89.72,
                 "last_trade": "2026-01-23",
                 "status": "active"
               },
@@ -206,9 +206,9 @@
                 "code": "000478",
                 "name": "建信中证500指数增强A",
                 "units": 1,
-                "mv": 1.5302834718851652,
-                "share_pct": 0.93,
-                "return_pct": 48.82,
+                "mv": 1.513089275571849,
+                "share_pct": 0.92,
+                "return_pct": 48.68,
                 "last_trade": "2026-06-25",
                 "status": "active"
               },
@@ -216,9 +216,9 @@
                 "code": "000248",
                 "name": "汇添富中证主要消费ETF联接A",
                 "units": 1,
-                "mv": 1.1555192722607732,
-                "share_pct": 0.7,
-                "return_pct": 0.61,
+                "mv": 1.1681730713161116,
+                "share_pct": 0.71,
+                "return_pct": 1.16,
                 "last_trade": "2026-07-30",
                 "status": "active"
               },
@@ -226,9 +226,9 @@
                 "code": "005658",
                 "name": "华夏沪深300ETF联接C",
                 "units": 1,
-                "mv": 1.022606564074629,
+                "mv": 1.0150483453629306,
                 "share_pct": 0.62,
-                "return_pct": 8.95,
+                "return_pct": 8.55,
                 "last_trade": "2026-11-25",
                 "status": "active"
               },
@@ -236,9 +236,9 @@
                 "code": "110022",
                 "name": "易方达消费行业A",
                 "units": 1,
-                "mv": 0.9833386735020827,
-                "share_pct": 0.6,
-                "return_pct": 17.66,
+                "mv": 0.9971163088753605,
+                "share_pct": 0.61,
+                "return_pct": 18.21,
                 "last_trade": "2026-03-24",
                 "status": "active"
               },
@@ -246,9 +246,9 @@
                 "code": "000727",
                 "name": "融通健康产业灵活配置混合A",
                 "units": 1,
-                "mv": 0.8189596167008897,
-                "share_pct": 0.5,
-                "return_pct": 3.75,
+                "mv": 0.812457221081451,
+                "share_pct": 0.49,
+                "return_pct": 3.33,
                 "last_trade": "2023-08-07",
                 "status": "active"
               },
@@ -349,16 +349,16 @@
             "label": "海外新兴",
             "color": "#6FA0AF",
             "units": 18,
-            "share_pct": 9.11,
-            "return_pct": 3.04,
+            "share_pct": 9.16,
+            "return_pct": 3.25,
             "funds": [
               {
                 "code": "000071",
                 "name": "华夏恒生ETF联接A",
                 "units": 7,
-                "mv": 7.474666419693408,
-                "share_pct": 4.54,
-                "return_pct": 23.46,
+                "mv": 7.482046843774832,
+                "share_pct": 4.55,
+                "return_pct": 23.51,
                 "last_trade": "2026-03-06",
                 "status": "active"
               },
@@ -366,9 +366,9 @@
                 "code": "006327",
                 "name": "易方达中证海外联接人民币A",
                 "units": 4,
-                "mv": 3.172358957634277,
-                "share_pct": 1.93,
-                "return_pct": -21.93,
+                "mv": 3.2450751501928456,
+                "share_pct": 1.97,
+                "return_pct": -20.14,
                 "last_trade": "2026-11-23",
                 "status": "active"
               },
@@ -376,9 +376,9 @@
                 "code": "012348",
                 "name": "天弘恒生科技指数联接(QDII)A",
                 "units": 3,
-                "mv": 2.3797549682949337,
-                "share_pct": 1.45,
-                "return_pct": -7.19,
+                "mv": 2.3187971463962938,
+                "share_pct": 1.41,
+                "return_pct": -8.38,
                 "last_trade": "2025-04-23",
                 "status": "active"
               },
@@ -386,9 +386,9 @@
                 "code": "164906",
                 "name": "交银施罗德中证海外中国互联网指数(QDII-LOF)A",
                 "units": 4,
-                "mv": 1.9732412285682708,
-                "share_pct": 1.2,
-                "return_pct": -21.84,
+                "mv": 2.0150042868948184,
+                "share_pct": 1.23,
+                "return_pct": -20.9,
                 "last_trade": "2021-10-22",
                 "status": "active"
               },
@@ -409,16 +409,16 @@
             "label": "海外成熟",
             "color": "#84B0BF",
             "units": 3,
-            "share_pct": 2.47,
-            "return_pct": 26.09,
+            "share_pct": 2.49,
+            "return_pct": 26.46,
             "funds": [
               {
                 "code": "000369",
                 "name": "广发全球医疗保健(QDII)(人民币)A",
                 "units": 2,
-                "mv": 2.3646456670817826,
+                "mv": 2.3725744374645164,
                 "share_pct": 1.44,
-                "return_pct": 18.22,
+                "return_pct": 18.62,
                 "last_trade": "2025-07-24",
                 "status": "active"
               },
@@ -426,9 +426,9 @@
                 "code": "050025",
                 "name": "博时标普500ETF联接A",
                 "units": 1,
-                "mv": 1.701621079757649,
-                "share_pct": 1.03,
-                "return_pct": 37.03,
+                "mv": 1.7128484939132194,
+                "share_pct": 1.04,
+                "return_pct": 37.33,
                 "last_trade": "2023-08-18",
                 "status": "active"
               },
@@ -519,16 +519,16 @@
             "label": "债券",
             "color": "#9494B5",
             "units": 17,
-            "share_pct": 12.49,
-            "return_pct": 24.76,
+            "share_pct": 12.45,
+            "return_pct": 24.27,
             "funds": [
               {
                 "code": "340001",
                 "name": "兴全可转债混合",
                 "units": 4,
-                "mv": 6.333293477462023,
-                "share_pct": 3.85,
-                "return_pct": 58.13,
+                "mv": 6.307374813651085,
+                "share_pct": 3.84,
+                "return_pct": 57.61,
                 "last_trade": "2022-02-28",
                 "status": "active"
               },
@@ -536,9 +536,9 @@
                 "code": "110027",
                 "name": "易方达安心债券A",
                 "units": 3,
-                "mv": 4.080285694931756,
-                "share_pct": 2.48,
-                "return_pct": 33.62,
+                "mv": 4.0196686837502735,
+                "share_pct": 2.45,
+                "return_pct": 32.43,
                 "last_trade": "2022-04-14",
                 "status": "active"
               },
@@ -546,9 +546,9 @@
                 "code": "100050",
                 "name": "富国全球债券(QDII)人民币A",
                 "units": 4,
-                "mv": 3.966378277757729,
+                "mv": 3.9609757967937886,
                 "share_pct": 2.41,
-                "return_pct": -0.86,
+                "return_pct": -1.0,
                 "last_trade": "2026-10-13",
                 "status": "active"
               },
@@ -556,9 +556,9 @@
                 "code": "003376",
                 "name": "广发中债7-10年国开债指数A",
                 "units": 1,
-                "mv": 1.2328077080431765,
+                "mv": 1.2349983282402077,
                 "share_pct": 0.75,
-                "return_pct": 10.36,
+                "return_pct": 10.39,
                 "last_trade": "2022-12-08",
                 "status": "active"
               },
@@ -566,9 +566,9 @@
                 "code": "006484",
                 "name": "广发中债1-3年国开债A",
                 "units": 1,
-                "mv": 1.0276268138246958,
-                "share_pct": 0.62,
-                "return_pct": 2.76,
+                "mv": 1.0280132559781656,
+                "share_pct": 0.63,
+                "return_pct": 2.8,
                 "last_trade": "2025-09-04",
                 "status": "active"
               },
@@ -576,9 +576,9 @@
                 "code": "019518",
                 "name": "富国全球债券(QDII)人民币C",
                 "units": 1,
-                "mv": 0.9926802077172211,
+                "mv": 0.991316554065949,
                 "share_pct": 0.6,
-                "return_pct": -0.73,
+                "return_pct": -0.87,
                 "last_trade": "2024-10-31",
                 "status": "active"
               },
@@ -586,9 +586,9 @@
                 "code": "007562",
                 "name": "景顺长城景泰纯利债券A",
                 "units": 1,
-                "mv": 0.9864212702478412,
+                "mv": 0.9857576951131402,
                 "share_pct": 0.6,
-                "return_pct": -1.36,
+                "return_pct": -1.42,
                 "last_trade": "2026-04-10",
                 "status": "active"
               },
@@ -596,9 +596,9 @@
                 "code": "002286",
                 "name": "中银美元债债券人民币A",
                 "units": 1,
-                "mv": 0.9663920385023249,
+                "mv": 0.9659026021698344,
                 "share_pct": 0.59,
-                "return_pct": -3.36,
+                "return_pct": -3.41,
                 "last_trade": "2025-07-14",
                 "status": "active"
               },
@@ -606,9 +606,9 @@
                 "code": "004419",
                 "name": "汇添富美元债债券人民币A",
                 "units": 1,
-                "mv": 0.9646110056925995,
+                "mv": 0.9643263757115749,
                 "share_pct": 0.59,
-                "return_pct": -3.54,
+                "return_pct": -3.57,
                 "last_trade": "2024-09-09",
                 "status": "active"
               },
@@ -679,7 +679,7 @@
             "label": "现金",
             "color": "#BDB8AD",
             "units": 30,
-            "share_pct": 18.23,
+            "share_pct": 18.25,
             "return_pct": null,
             "funds": []
           },
@@ -689,15 +689,15 @@
             "color": "#B0B0B0",
             "units": 18,
             "share_pct": 11.01,
-            "return_pct": 0.74,
+            "return_pct": 0.69,
             "funds": [
               {
                 "code": "022424",
                 "name": "广发中证A500ETF联接A",
                 "units": 5,
-                "mv": 4.775147865192053,
-                "share_pct": 2.9,
-                "return_pct": -4.67,
+                "mv": 4.727640840164062,
+                "share_pct": 2.88,
+                "return_pct": -5.61,
                 "last_trade": "2026-12-14",
                 "status": "active"
               },
@@ -705,9 +705,9 @@
                 "code": "007169",
                 "name": "易方达中债1-3年国开债A",
                 "units": 4,
-                "mv": 4.044652073290136,
+                "mv": 4.0458470560832485,
                 "share_pct": 2.46,
-                "return_pct": 1.11,
+                "return_pct": 1.14,
                 "last_trade": "2026-06-04",
                 "status": "active"
               },
@@ -715,9 +715,9 @@
                 "code": "001257",
                 "name": "兴业收益增强债券A",
                 "units": 4,
-                "mv": 3.9932866364995667,
-                "share_pct": 2.43,
-                "return_pct": -0.17,
+                "mv": 3.9807518831264543,
+                "share_pct": 2.42,
+                "return_pct": -0.48,
                 "last_trade": "2026-11-03",
                 "status": "active"
               },
@@ -725,9 +725,9 @@
                 "code": "020602",
                 "name": "易方达中证红利低波动联接A",
                 "units": 3,
-                "mv": 3.200109306399204,
-                "share_pct": 1.94,
-                "return_pct": 6.6,
+                "mv": 3.2269990510623394,
+                "share_pct": 1.96,
+                "return_pct": 7.5,
                 "last_trade": "2026-06-25",
                 "status": "active"
               },
@@ -735,9 +735,9 @@
                 "code": "009051",
                 "name": "易方达中证红利ETF联接A",
                 "units": 2,
-                "mv": 2.102658969033601,
-                "share_pct": 1.28,
-                "return_pct": 5.11,
+                "mv": 2.11559913854993,
+                "share_pct": 1.29,
+                "return_pct": 5.76,
                 "last_trade": "2026-06-24",
                 "status": "active"
               },
@@ -757,127 +757,127 @@
         "by_taxonomy": [
           {
             "name": "A股",
-            "value": 76.8415,
+            "value": 76.6448,
             "units": 64,
-            "share_pct": 46.69,
+            "share_pct": 46.64,
             "color": "#CC8987",
             "children": [
               {
                 "name": "行业",
-                "value": 33.0972,
+                "value": 33.012,
                 "units": 34,
-                "share_pct": 20.11,
+                "share_pct": 20.09,
                 "children": [
                   {
                     "name": "医药",
-                    "value": 18.9839,
+                    "value": 18.849,
                     "units": 19,
-                    "share_pct": 11.54,
+                    "share_pct": 11.47,
                     "children": [
                       {
                         "name": "全指医药",
                         "code": "001180",
-                        "value": 6.8333,
+                        "value": 6.7998,
                         "units": 7,
-                        "share_pct": 4.15,
-                        "return_pct": 12.93,
+                        "share_pct": 4.14,
+                        "return_pct": 12.61,
                         "status": "active"
                       },
                       {
                         "name": "华宝医疗C",
                         "code": "012323",
-                        "value": 4.2296,
+                        "value": 4.1969,
                         "units": 4,
-                        "share_pct": 2.57,
-                        "return_pct": -5.41,
+                        "share_pct": 2.55,
+                        "return_pct": -5.83,
                         "status": "active"
                       },
                       {
                         "name": "华宝医疗A",
                         "code": "162412",
-                        "value": 3.9259,
+                        "value": 3.8959,
                         "units": 3,
-                        "share_pct": 2.39,
-                        "return_pct": 30.67,
+                        "share_pct": 2.37,
+                        "return_pct": 29.68,
                         "status": "active"
                       },
                       {
                         "name": "大摩健康产业",
                         "code": "002708",
-                        "value": 3.1762,
+                        "value": 3.144,
                         "units": 4,
-                        "share_pct": 1.93,
-                        "return_pct": -21.03,
+                        "share_pct": 1.91,
+                        "return_pct": -21.83,
                         "status": "active"
                       },
                       {
                         "name": "融通健康产业",
                         "code": "000727",
-                        "value": 0.819,
+                        "value": 0.8125,
                         "units": 1,
-                        "share_pct": 0.5,
-                        "return_pct": 3.75,
+                        "share_pct": 0.49,
+                        "return_pct": 3.33,
                         "status": "active"
                       }
                     ]
                   },
                   {
                     "name": "消费",
-                    "value": 7.6308,
+                    "value": 7.6972,
                     "units": 8,
-                    "share_pct": 4.64,
+                    "share_pct": 4.68,
                     "children": [
                       {
                         "name": "富国消费",
                         "code": "519915",
-                        "value": 2.7478,
+                        "value": 2.7681,
                         "units": 3,
-                        "share_pct": 1.67,
-                        "return_pct": -6.61,
+                        "share_pct": 1.68,
+                        "return_pct": -6.09,
                         "status": "active"
                       },
                       {
                         "name": "富国消费C",
                         "code": "011309",
-                        "value": 2.7441,
+                        "value": 2.7637,
                         "units": 3,
-                        "share_pct": 1.67,
-                        "return_pct": -7.18,
+                        "share_pct": 1.68,
+                        "return_pct": -6.68,
                         "status": "active"
                       },
                       {
                         "name": "汇添富消费",
                         "code": "000248",
-                        "value": 1.1555,
+                        "value": 1.1682,
                         "units": 1,
-                        "share_pct": 0.7,
-                        "return_pct": 0.61,
+                        "share_pct": 0.71,
+                        "return_pct": 1.16,
                         "status": "active"
                       },
                       {
                         "name": "易方达消费行业",
                         "code": "110022",
-                        "value": 0.9833,
+                        "value": 0.9971,
                         "units": 1,
-                        "share_pct": 0.6,
-                        "return_pct": 17.66,
+                        "share_pct": 0.61,
+                        "return_pct": 18.21,
                         "status": "active"
                       }
                     ]
                   },
                   {
                     "name": "养老",
-                    "value": 6.4825,
+                    "value": 6.4658,
                     "units": 7,
-                    "share_pct": 3.94,
+                    "share_pct": 3.93,
                     "children": [
                       {
                         "name": "养老产业",
                         "code": "000968",
-                        "value": 6.4825,
+                        "value": 6.4658,
                         "units": 7,
-                        "share_pct": 3.94,
-                        "return_pct": 5.21,
+                        "share_pct": 3.93,
+                        "return_pct": 5.04,
                         "status": "active"
                       }
                     ]
@@ -980,40 +980,40 @@
               },
               {
                 "name": "价值红利",
-                "value": 20.897,
+                "value": 20.9975,
                 "units": 14,
-                "share_pct": 12.7,
+                "share_pct": 12.78,
                 "children": [
                   {
                     "name": "红利",
-                    "value": 16.6711,
+                    "value": 16.7574,
                     "units": 10,
-                    "share_pct": 10.13,
+                    "share_pct": 10.2,
                     "children": [
                       {
                         "name": "中证红利",
                         "code": "100032",
-                        "value": 16.6711,
+                        "value": 16.7574,
                         "units": 10,
-                        "share_pct": 10.13,
-                        "return_pct": 68.48,
+                        "share_pct": 10.2,
+                        "return_pct": 69.06,
                         "status": "active"
                       }
                     ]
                   },
                   {
                     "name": "红利低波",
-                    "value": 4.2259,
+                    "value": 4.2402,
                     "units": 4,
-                    "share_pct": 2.57,
+                    "share_pct": 2.58,
                     "children": [
                       {
                         "name": "博时红利低波100",
                         "code": "021550",
-                        "value": 4.2259,
+                        "value": 4.2402,
                         "units": 4,
-                        "share_pct": 2.57,
-                        "return_pct": 5.62,
+                        "share_pct": 2.58,
+                        "return_pct": 5.98,
                         "status": "active"
                       }
                     ]
@@ -1022,58 +1022,58 @@
               },
               {
                 "name": "大盘",
-                "value": 16.171,
+                "value": 16.0431,
                 "units": 12,
-                "share_pct": 9.83,
+                "share_pct": 9.76,
                 "children": [
                   {
                     "name": "沪深300",
-                    "value": 13.5944,
+                    "value": 13.4677,
                     "units": 10,
-                    "share_pct": 8.26,
+                    "share_pct": 8.19,
                     "children": [
                       {
                         "name": "富国300",
                         "code": "100038",
-                        "value": 10.2131,
+                        "value": 10.1115,
                         "units": 7,
-                        "share_pct": 6.21,
-                        "return_pct": 45.78,
+                        "share_pct": 6.15,
+                        "return_pct": 44.33,
                         "status": "active"
                       },
                       {
                         "name": "沪深300",
                         "code": "000051",
-                        "value": 2.3586,
+                        "value": 2.3412,
                         "units": 2,
-                        "share_pct": 1.43,
-                        "return_pct": 36.99,
+                        "share_pct": 1.42,
+                        "return_pct": 36.31,
                         "status": "active"
                       },
                       {
                         "name": "沪深300C",
                         "code": "005658",
-                        "value": 1.0226,
+                        "value": 1.015,
                         "units": 1,
                         "share_pct": 0.62,
-                        "return_pct": 8.95,
+                        "return_pct": 8.55,
                         "status": "active"
                       }
                     ]
                   },
                   {
                     "name": "上证50",
-                    "value": 2.5766,
+                    "value": 2.5754,
                     "units": 2,
                     "share_pct": 1.57,
                     "children": [
                       {
                         "name": "上证50",
                         "code": "001051",
-                        "value": 2.5766,
+                        "value": 2.5754,
                         "units": 2,
                         "share_pct": 1.57,
-                        "return_pct": 53.47,
+                        "return_pct": 53.45,
                         "status": "active"
                       }
                     ]
@@ -1082,41 +1082,41 @@
               },
               {
                 "name": "中小盘",
-                "value": 6.6762,
+                "value": 6.5921,
                 "units": 4,
-                "share_pct": 4.06,
+                "share_pct": 4.01,
                 "children": [
                   {
                     "name": "中证500",
-                    "value": 6.6762,
+                    "value": 6.5921,
                     "units": 4,
-                    "share_pct": 4.06,
+                    "share_pct": 4.01,
                     "children": [
                       {
                         "name": "中证500",
                         "code": "001052",
-                        "value": 3.2462,
+                        "value": 3.2053,
                         "units": 2,
-                        "share_pct": 1.97,
-                        "return_pct": 53.24,
+                        "share_pct": 1.95,
+                        "return_pct": 52.81,
                         "status": "active"
                       },
                       {
                         "name": "富国500",
                         "code": "161017",
-                        "value": 1.8997,
+                        "value": 1.8737,
                         "units": 1,
-                        "share_pct": 1.15,
-                        "return_pct": 90.59,
+                        "share_pct": 1.14,
+                        "return_pct": 89.72,
                         "status": "active"
                       },
                       {
                         "name": "建信500",
                         "code": "000478",
-                        "value": 1.5303,
+                        "value": 1.5131,
                         "units": 1,
-                        "share_pct": 0.93,
-                        "return_pct": 48.82,
+                        "share_pct": 0.92,
+                        "return_pct": 48.68,
                         "status": "active"
                       },
                       {
@@ -1162,56 +1162,56 @@
           },
           {
             "name": "海外新兴",
-            "value": 15.0,
+            "value": 15.0609,
             "units": 18,
-            "share_pct": 9.11,
+            "share_pct": 9.16,
             "color": "#6FA0AF",
             "children": [
               {
                 "name": "海外科技",
-                "value": 7.5254,
+                "value": 7.5789,
                 "units": 11,
-                "share_pct": 4.57,
+                "share_pct": 4.61,
                 "children": [
                   {
                     "name": "中概互联",
-                    "value": 5.1456,
+                    "value": 5.2601,
                     "units": 8,
-                    "share_pct": 3.13,
+                    "share_pct": 3.2,
                     "children": [
                       {
                         "name": "易方达中概互联",
                         "code": "006327",
-                        "value": 3.1724,
+                        "value": 3.2451,
                         "units": 4,
-                        "share_pct": 1.93,
-                        "return_pct": -21.93,
+                        "share_pct": 1.97,
+                        "return_pct": -20.14,
                         "status": "active"
                       },
                       {
                         "name": "中国海外互联",
                         "code": "164906",
-                        "value": 1.9732,
+                        "value": 2.015,
                         "units": 4,
-                        "share_pct": 1.2,
-                        "return_pct": -21.84,
+                        "share_pct": 1.23,
+                        "return_pct": -20.9,
                         "status": "active"
                       }
                     ]
                   },
                   {
                     "name": "恒生科技",
-                    "value": 2.3798,
+                    "value": 2.3188,
                     "units": 3,
-                    "share_pct": 1.45,
+                    "share_pct": 1.41,
                     "children": [
                       {
                         "name": "恒生科技",
                         "code": "012348",
-                        "value": 2.3798,
+                        "value": 2.3188,
                         "units": 3,
-                        "share_pct": 1.45,
-                        "return_pct": -7.19,
+                        "share_pct": 1.41,
+                        "return_pct": -8.38,
                         "status": "active"
                       }
                     ]
@@ -1220,23 +1220,23 @@
               },
               {
                 "name": "香港",
-                "value": 7.4747,
+                "value": 7.482,
                 "units": 7,
-                "share_pct": 4.54,
+                "share_pct": 4.55,
                 "children": [
                   {
                     "name": "恒生",
-                    "value": 7.4747,
+                    "value": 7.482,
                     "units": 7,
-                    "share_pct": 4.54,
+                    "share_pct": 4.55,
                     "children": [
                       {
                         "name": "恒生指数",
                         "code": "000071",
-                        "value": 7.4747,
+                        "value": 7.482,
                         "units": 7,
-                        "share_pct": 4.54,
-                        "return_pct": 23.46,
+                        "share_pct": 4.55,
+                        "return_pct": 23.51,
                         "status": "active"
                       }
                     ]
@@ -1264,30 +1264,30 @@
           },
           {
             "name": "海外成熟",
-            "value": 4.0663,
+            "value": 4.0854,
             "units": 3,
-            "share_pct": 2.47,
+            "share_pct": 2.49,
             "color": "#84B0BF",
             "children": [
               {
                 "name": "全球医药",
-                "value": 2.3646,
+                "value": 2.3726,
                 "units": 2,
                 "share_pct": 1.44,
                 "children": [
                   {
                     "name": "全球医疗",
-                    "value": 2.3646,
+                    "value": 2.3726,
                     "units": 2,
                     "share_pct": 1.44,
                     "children": [
                       {
                         "name": "全球医疗保健",
                         "code": "000369",
-                        "value": 2.3646,
+                        "value": 2.3726,
                         "units": 2,
                         "share_pct": 1.44,
-                        "return_pct": 18.22,
+                        "return_pct": 18.62,
                         "status": "active"
                       }
                     ]
@@ -1313,23 +1313,23 @@
               },
               {
                 "name": "美国大盘",
-                "value": 1.7016,
+                "value": 1.7128,
                 "units": 1,
-                "share_pct": 1.03,
+                "share_pct": 1.04,
                 "children": [
                   {
                     "name": "标普500",
-                    "value": 1.7016,
+                    "value": 1.7128,
                     "units": 1,
-                    "share_pct": 1.03,
+                    "share_pct": 1.04,
                     "children": [
                       {
                         "name": "标普500",
                         "code": "050025",
-                        "value": 1.7016,
+                        "value": 1.7128,
                         "units": 1,
-                        "share_pct": 1.03,
-                        "return_pct": 37.03,
+                        "share_pct": 1.04,
+                        "return_pct": 37.33,
                         "status": "active"
                       }
                     ]
@@ -1475,57 +1475,57 @@
           },
           {
             "name": "债券",
-            "value": 20.5505,
+            "value": 20.4583,
             "units": 17,
-            "share_pct": 12.49,
+            "share_pct": 12.45,
             "color": "#9494B5",
             "children": [
               {
                 "name": "国内债券",
-                "value": 13.6604,
+                "value": 13.5758,
                 "units": 10,
-                "share_pct": 8.3,
+                "share_pct": 8.26,
                 "children": [
                   {
                     "name": "纯债",
-                    "value": 7.3271,
+                    "value": 7.2684,
                     "units": 6,
-                    "share_pct": 4.45,
+                    "share_pct": 4.42,
                     "children": [
                       {
                         "name": "易方达安心回报债",
                         "code": "110027",
-                        "value": 4.0803,
+                        "value": 4.0197,
                         "units": 3,
-                        "share_pct": 2.48,
-                        "return_pct": 33.62,
+                        "share_pct": 2.45,
+                        "return_pct": 32.43,
                         "status": "active"
                       },
                       {
                         "name": "7-10年国开债",
                         "code": "003376",
-                        "value": 1.2328,
+                        "value": 1.235,
                         "units": 1,
                         "share_pct": 0.75,
-                        "return_pct": 10.36,
+                        "return_pct": 10.39,
                         "status": "active"
                       },
                       {
                         "name": "1-3年国开债",
                         "code": "006484",
-                        "value": 1.0276,
+                        "value": 1.028,
                         "units": 1,
-                        "share_pct": 0.62,
-                        "return_pct": 2.76,
+                        "share_pct": 0.63,
+                        "return_pct": 2.8,
                         "status": "active"
                       },
                       {
                         "name": "景顺景泰纯债",
                         "code": "007562",
-                        "value": 0.9864,
+                        "value": 0.9858,
                         "units": 1,
                         "share_pct": 0.6,
-                        "return_pct": -1.36,
+                        "return_pct": -1.42,
                         "status": "active"
                       },
                       {
@@ -1568,17 +1568,17 @@
                   },
                   {
                     "name": "可转债",
-                    "value": 6.3333,
+                    "value": 6.3074,
                     "units": 4,
-                    "share_pct": 3.85,
+                    "share_pct": 3.84,
                     "children": [
                       {
                         "name": "兴全转债",
                         "code": "340001",
-                        "value": 6.3333,
+                        "value": 6.3074,
                         "units": 4,
-                        "share_pct": 3.85,
-                        "return_pct": 58.13,
+                        "share_pct": 3.84,
+                        "return_pct": 57.61,
                         "status": "active"
                       },
                       {
@@ -1596,50 +1596,50 @@
               },
               {
                 "name": "海外债券",
-                "value": 6.8901,
+                "value": 6.8825,
                 "units": 7,
                 "share_pct": 4.19,
                 "children": [
                   {
                     "name": "美元债",
-                    "value": 6.8901,
+                    "value": 6.8825,
                     "units": 7,
                     "share_pct": 4.19,
                     "children": [
                       {
                         "name": "富国全球债A",
                         "code": "100050",
-                        "value": 3.9664,
+                        "value": 3.961,
                         "units": 4,
                         "share_pct": 2.41,
-                        "return_pct": -0.86,
+                        "return_pct": -1.0,
                         "status": "active"
                       },
                       {
                         "name": "富国全球债C",
                         "code": "019518",
-                        "value": 0.9927,
+                        "value": 0.9913,
                         "units": 1,
                         "share_pct": 0.6,
-                        "return_pct": -0.73,
+                        "return_pct": -0.87,
                         "status": "active"
                       },
                       {
                         "name": "中银美元债",
                         "code": "002286",
-                        "value": 0.9664,
+                        "value": 0.9659,
                         "units": 1,
                         "share_pct": 0.59,
-                        "return_pct": -3.36,
+                        "return_pct": -3.41,
                         "status": "active"
                       },
                       {
                         "name": "汇添富美元债",
                         "code": "004419",
-                        "value": 0.9646,
+                        "value": 0.9643,
                         "units": 1,
                         "share_pct": 0.59,
-                        "return_pct": -3.54,
+                        "return_pct": -3.57,
                         "status": "active"
                       },
                       {
@@ -1659,66 +1659,66 @@
           },
           {
             "name": "其他",
-            "value": 18.1159,
+            "value": 18.0968,
             "units": 18,
             "share_pct": 11.01,
             "color": "#B0B0B0",
             "children": [
               {
                 "name": "(其他)",
-                "value": 18.1159,
+                "value": 18.0968,
                 "units": 18,
                 "share_pct": 11.01,
                 "children": [
                   {
                     "name": "(其他)",
-                    "value": 18.1159,
+                    "value": 18.0968,
                     "units": 18,
                     "share_pct": 11.01,
                     "children": [
                       {
                         "name": "广发中证A500ETF联接A",
                         "code": "022424",
-                        "value": 4.7751,
+                        "value": 4.7276,
                         "units": 5,
-                        "share_pct": 2.9,
-                        "return_pct": -4.67,
+                        "share_pct": 2.88,
+                        "return_pct": -5.61,
                         "status": "active"
                       },
                       {
                         "name": "易方达中债1-3年国开债A",
                         "code": "007169",
-                        "value": 4.0447,
+                        "value": 4.0458,
                         "units": 4,
                         "share_pct": 2.46,
-                        "return_pct": 1.11,
+                        "return_pct": 1.14,
                         "status": "active"
                       },
                       {
                         "name": "兴业收益增强债券A",
                         "code": "001257",
-                        "value": 3.9933,
+                        "value": 3.9808,
                         "units": 4,
-                        "share_pct": 2.43,
-                        "return_pct": -0.17,
+                        "share_pct": 2.42,
+                        "return_pct": -0.48,
                         "status": "active"
                       },
                       {
                         "name": "易方达中证红利低波动联接A",
                         "code": "020602",
-                        "value": 3.2001,
+                        "value": 3.227,
                         "units": 3,
-                        "share_pct": 1.94,
-                        "return_pct": 6.6,
+                        "share_pct": 1.96,
+                        "return_pct": 7.5,
                         "status": "active"
                       },
                       {
                         "name": "易方达中证红利ETF联接A",
                         "code": "009051",
-                        "value": 2.1027,
+                        "value": 2.1156,
                         "units": 2,
-                        "share_pct": 1.28,
-                        "return_pct": 5.11,
+                        "share_pct": 1.29,
+                        "return_pct": 5.76,
                         "status": "active"
                       },
                       {
@@ -10788,20 +10788,20 @@
           "其他": 11.05
         },
         {
-          "date": "2026-12-21",
-          "nav": 1.0972,
-          "A股": 46.69,
-          "海外新兴": 9.11,
-          "海外成熟": 2.47,
+          "date": "2026-12-22",
+          "nav": 1.0956,
+          "A股": 46.64,
+          "海外新兴": 9.16,
+          "海外成熟": 2.49,
           "商品": 0.0,
-          "债券": 12.49,
+          "债券": 12.45,
           "房地产": 0.0,
           "外汇": 0.0,
-          "现金": 18.23,
+          "现金": 18.25,
           "其他": 11.01
         }
       ],
-      "updatedAt": "2026-12-22 16:23 CST"
+      "updatedAt": "2026-12-23 16:14 CST"
     },
     "s": {
       "current": {
@@ -10814,16 +10814,16 @@
             "label": "A股",
             "color": "#CC8987",
             "units": 47,
-            "share_pct": 23.23,
-            "return_pct": 20.38,
+            "share_pct": 23.19,
+            "return_pct": 20.1,
             "funds": [
               {
                 "code": "100032",
                 "name": "富国中证红利指数增强A",
                 "units": 5,
-                "mv": 8.467981872324248,
-                "share_pct": 3.68,
-                "return_pct": 59.53,
+                "mv": 8.511812867764945,
+                "share_pct": 3.7,
+                "return_pct": 59.91,
                 "last_trade": "2026-08-24",
                 "status": "active"
               },
@@ -10831,9 +10831,9 @@
                 "code": "162412",
                 "name": "华宝医疗ETF联接A",
                 "units": 4,
-                "mv": 5.599115296230174,
-                "share_pct": 2.44,
-                "return_pct": 39.01,
+                "mv": 5.556373958091012,
+                "share_pct": 2.42,
+                "return_pct": 37.95,
                 "last_trade": "2025-05-22",
                 "status": "active"
               },
@@ -10841,9 +10841,9 @@
                 "code": "001180",
                 "name": "广发医药卫生联接A",
                 "units": 5,
-                "mv": 4.456886064856713,
-                "share_pct": 1.94,
-                "return_pct": 4.63,
+                "mv": 4.435008335903985,
+                "share_pct": 1.93,
+                "return_pct": 4.26,
                 "last_trade": "2023-06-26",
                 "status": "active"
               },
@@ -10851,39 +10851,39 @@
                 "code": "100038",
                 "name": "富国沪深300指数增强A",
                 "units": 3,
-                "mv": 4.360277142580806,
-                "share_pct": 1.9,
-                "return_pct": 45.1,
+                "mv": 4.316879059750395,
+                "share_pct": 1.88,
+                "return_pct": 43.66,
                 "last_trade": "2018-10-30",
-                "status": "active"
-              },
-              {
-                "code": "012323",
-                "name": "华宝医疗ETF联接C",
-                "units": 4,
-                "mv": 4.229560078471966,
-                "share_pct": 1.84,
-                "return_pct": -5.41,
-                "last_trade": "2026-07-15",
                 "status": "active"
               },
               {
                 "code": "021550",
                 "name": "博时中证红利低波动100ETF联接A",
                 "units": 4,
-                "mv": 4.225949746506607,
+                "mv": 4.24017508285611,
                 "share_pct": 1.84,
-                "return_pct": 5.62,
+                "return_pct": 5.98,
                 "last_trade": "2026-06-22",
+                "status": "active"
+              },
+              {
+                "code": "012323",
+                "name": "华宝医疗ETF联接C",
+                "units": 4,
+                "mv": 4.196915822832753,
+                "share_pct": 1.83,
+                "return_pct": -5.83,
+                "last_trade": "2026-07-15",
                 "status": "active"
               },
               {
                 "code": "000968",
                 "name": "广发养老指数A",
                 "units": 3,
-                "mv": 2.898375277350705,
+                "mv": 2.8908982304344626,
                 "share_pct": 1.26,
-                "return_pct": 3.39,
+                "return_pct": 3.19,
                 "last_trade": "2022-04-08",
                 "status": "active"
               },
@@ -10891,9 +10891,9 @@
                 "code": "011309",
                 "name": "富国消费主题混合C",
                 "units": 3,
-                "mv": 2.7441095784939944,
-                "share_pct": 1.19,
-                "return_pct": -7.18,
+                "mv": 2.763740408386133,
+                "share_pct": 1.2,
+                "return_pct": -6.68,
                 "last_trade": "2024-08-28",
                 "status": "active"
               },
@@ -10901,9 +10901,9 @@
                 "code": "002708",
                 "name": "大摩健康产业混合A",
                 "units": 3,
-                "mv": 2.5073487127779712,
-                "share_pct": 1.09,
-                "return_pct": -16.65,
+                "mv": 2.481940912488488,
+                "share_pct": 1.08,
+                "return_pct": -17.49,
                 "last_trade": "2023-06-12",
                 "status": "active"
               },
@@ -10911,9 +10911,9 @@
                 "code": "004424",
                 "name": "汇添富文体娱乐混合A",
                 "units": 2,
-                "mv": 2.042270951403026,
+                "mv": 2.0549347432587717,
                 "share_pct": 0.89,
-                "return_pct": -10.83,
+                "return_pct": -10.46,
                 "last_trade": "2026-10-20",
                 "status": "active"
               },
@@ -10921,9 +10921,9 @@
                 "code": "519915",
                 "name": "富国消费主题混合A",
                 "units": 2,
-                "mv": 1.9836901569437728,
-                "share_pct": 0.86,
-                "return_pct": 1.97,
+                "mv": 1.9983624214182092,
+                "share_pct": 0.87,
+                "return_pct": 2.48,
                 "last_trade": "2024-09-18",
                 "status": "active"
               },
@@ -10931,9 +10931,9 @@
                 "code": "161017",
                 "name": "富国中证500指数增强A",
                 "units": 1,
-                "mv": 1.8996919315403424,
-                "share_pct": 0.83,
-                "return_pct": 96.97,
+                "mv": 1.8736809290953544,
+                "share_pct": 0.82,
+                "return_pct": 95.62,
                 "last_trade": "2026-01-23",
                 "status": "active"
               },
@@ -10941,39 +10941,39 @@
                 "code": "110022",
                 "name": "易方达消费行业A",
                 "units": 2,
-                "mv": 1.8143703550617902,
-                "share_pct": 0.79,
-                "return_pct": -4.69,
+                "mv": 1.8397916405839985,
+                "share_pct": 0.8,
+                "return_pct": -3.8,
                 "last_trade": "2026-03-24",
-                "status": "active"
-              },
-              {
-                "code": "001051",
-                "name": "华夏上证50ETF联接A",
-                "units": 1,
-                "mv": 1.1583128313891835,
-                "share_pct": 0.5,
-                "return_pct": 22.23,
-                "last_trade": "2025-09-01",
                 "status": "active"
               },
               {
                 "code": "000248",
                 "name": "汇添富中证主要消费ETF联接A",
                 "units": 1,
-                "mv": 1.1555192722607732,
-                "share_pct": 0.5,
-                "return_pct": 0.61,
+                "mv": 1.1681730713161116,
+                "share_pct": 0.51,
+                "return_pct": 1.16,
                 "last_trade": "2026-07-30",
+                "status": "active"
+              },
+              {
+                "code": "001051",
+                "name": "华夏上证50ETF联接A",
+                "units": 1,
+                "mv": 1.1577560975609755,
+                "share_pct": 0.5,
+                "return_pct": 22.21,
+                "last_trade": "2025-09-01",
                 "status": "active"
               },
               {
                 "code": "000051",
                 "name": "华夏沪深300ETF联接A",
                 "units": 1,
-                "mv": 1.1008631143448178,
+                "mv": 1.092731293244882,
                 "share_pct": 0.48,
-                "return_pct": 10.09,
+                "return_pct": 9.27,
                 "last_trade": "2023-01-06",
                 "status": "active"
               },
@@ -10981,9 +10981,9 @@
                 "code": "005658",
                 "name": "华夏沪深300ETF联接C",
                 "units": 1,
-                "mv": 1.022606564074629,
+                "mv": 1.0150483453629306,
                 "share_pct": 0.44,
-                "return_pct": 8.95,
+                "return_pct": 8.55,
                 "last_trade": "2026-11-25",
                 "status": "active"
               },
@@ -10991,9 +10991,9 @@
                 "code": "110020",
                 "name": "易方达沪深300ETF联接A",
                 "units": 1,
-                "mv": 0.9079199780761853,
-                "share_pct": 0.4,
-                "return_pct": -9.21,
+                "mv": 0.9011784050424775,
+                "share_pct": 0.39,
+                "return_pct": -9.88,
                 "last_trade": "2025-12-04",
                 "status": "active"
               },
@@ -11001,9 +11001,9 @@
                 "code": "000727",
                 "name": "融通健康产业灵活配置混合A",
                 "units": 1,
-                "mv": 0.8189596167008897,
-                "share_pct": 0.36,
-                "return_pct": 3.75,
+                "mv": 0.812457221081451,
+                "share_pct": 0.35,
+                "return_pct": 3.33,
                 "last_trade": "2023-08-07",
                 "status": "active"
               },
@@ -11114,16 +11114,16 @@
             "label": "海外新兴",
             "color": "#6FA0AF",
             "units": 16,
-            "share_pct": 5.27,
-            "return_pct": -14.21,
+            "share_pct": 5.32,
+            "return_pct": -13.67,
             "funds": [
               {
                 "code": "164906",
                 "name": "交银施罗德中证海外中国互联网指数(QDII-LOF)A",
                 "units": 7,
-                "mv": 3.78341703138421,
-                "share_pct": 1.65,
-                "return_pct": -32.13,
+                "mv": 3.8634919172459847,
+                "share_pct": 1.68,
+                "return_pct": -31.01,
                 "last_trade": "2021-10-22",
                 "status": "active"
               },
@@ -11131,9 +11131,9 @@
                 "code": "000071",
                 "name": "华夏恒生ETF联接A",
                 "units": 3,
-                "mv": 3.5587257793324176,
+                "mv": 3.5622396358667734,
                 "share_pct": 1.55,
-                "return_pct": 7.02,
+                "return_pct": 7.05,
                 "last_trade": "2026-03-06",
                 "status": "active"
               },
@@ -11141,9 +11141,9 @@
                 "code": "006327",
                 "name": "易方达中证海外联接人民币A",
                 "units": 4,
-                "mv": 3.172358957634277,
-                "share_pct": 1.38,
-                "return_pct": -21.93,
+                "mv": 3.2450751501928456,
+                "share_pct": 1.41,
+                "return_pct": -20.14,
                 "last_trade": "2026-11-23",
                 "status": "active"
               },
@@ -11151,9 +11151,9 @@
                 "code": "012348",
                 "name": "天弘恒生科技指数联接(QDII)A",
                 "units": 2,
-                "mv": 1.5873624479177564,
-                "share_pct": 0.69,
-                "return_pct": -3.68,
+                "mv": 1.546701893080008,
+                "share_pct": 0.67,
+                "return_pct": -4.51,
                 "last_trade": "2025-04-23",
                 "status": "active"
               },
@@ -11175,15 +11175,15 @@
             "color": "#84B0BF",
             "units": 3,
             "share_pct": 1.66,
-            "return_pct": 28.2,
+            "return_pct": 28.63,
             "funds": [
               {
                 "code": "000369",
                 "name": "广发全球医疗保健(QDII)(人民币)A",
                 "units": 2,
-                "mv": 2.3646456670817826,
+                "mv": 2.3725744374645164,
                 "share_pct": 1.03,
-                "return_pct": 18.22,
+                "return_pct": 18.62,
                 "last_trade": "2025-07-24",
                 "status": "active"
               },
@@ -11191,9 +11191,9 @@
                 "code": "019524",
                 "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)A",
                 "units": 1,
-                "mv": 1.4452329816042582,
+                "mv": 1.4501820898309832,
                 "share_pct": 0.63,
-                "return_pct": 44.52,
+                "return_pct": 45.02,
                 "last_trade": "2025-04-07",
                 "status": "active"
               },
@@ -11284,16 +11284,16 @@
             "label": "债券",
             "color": "#9494B5",
             "units": 9,
-            "share_pct": 4.1,
-            "return_pct": 6.12,
+            "share_pct": 4.09,
+            "return_pct": 5.79,
             "funds": [
               {
                 "code": "100050",
                 "name": "富国全球债券(QDII)人民币A",
                 "units": 2,
-                "mv": 1.958179789158978,
+                "mv": 1.9555126131374103,
                 "share_pct": 0.85,
-                "return_pct": -2.11,
+                "return_pct": -2.24,
                 "last_trade": "2026-03-03",
                 "status": "active"
               },
@@ -11301,9 +11301,9 @@
                 "code": "004419",
                 "name": "汇添富美元债债券人民币A",
                 "units": 2,
-                "mv": 1.926939448664677,
+                "mv": 1.926370862223643,
                 "share_pct": 0.84,
-                "return_pct": -3.66,
+                "return_pct": -3.69,
                 "last_trade": "2025-07-14",
                 "status": "active"
               },
@@ -11311,9 +11311,9 @@
                 "code": "110027",
                 "name": "易方达安心债券A",
                 "units": 1,
-                "mv": 1.3021908259376382,
-                "share_pct": 0.57,
-                "return_pct": 30.22,
+                "mv": 1.2828453874664218,
+                "share_pct": 0.56,
+                "return_pct": 28.28,
                 "last_trade": "2019-12-02",
                 "status": "active"
               },
@@ -11321,9 +11321,9 @@
                 "code": "003376",
                 "name": "广发中债7-10年国开债指数A",
                 "units": 1,
-                "mv": 1.2328077080431765,
+                "mv": 1.2349983282402077,
                 "share_pct": 0.54,
-                "return_pct": 23.28,
+                "return_pct": 23.5,
                 "last_trade": "2022-12-08",
                 "status": "active"
               },
@@ -11331,9 +11331,9 @@
                 "code": "006484",
                 "name": "广发中债1-3年国开债A",
                 "units": 1,
-                "mv": 1.0276268138246958,
+                "mv": 1.0280132559781656,
                 "share_pct": 0.45,
-                "return_pct": 2.76,
+                "return_pct": 2.8,
                 "last_trade": "2025-09-04",
                 "status": "active"
               },
@@ -11341,9 +11341,9 @@
                 "code": "019518",
                 "name": "富国全球债券(QDII)人民币C",
                 "units": 1,
-                "mv": 0.9932987923071988,
+                "mv": 0.9919342889007606,
                 "share_pct": 0.43,
-                "return_pct": -0.67,
+                "return_pct": -0.81,
                 "last_trade": "2024-10-25",
                 "status": "active"
               },
@@ -11351,9 +11351,9 @@
                 "code": "007562",
                 "name": "景顺长城景泰纯利债券A",
                 "units": 1,
-                "mv": 0.9864212702478412,
+                "mv": 0.9857576951131402,
                 "share_pct": 0.43,
-                "return_pct": -1.36,
+                "return_pct": -1.42,
                 "last_trade": "2026-04-10",
                 "status": "active"
               }
@@ -11373,16 +11373,16 @@
             "label": "其他",
             "color": "#B0B0B0",
             "units": 18,
-            "share_pct": 7.88,
-            "return_pct": 0.74,
+            "share_pct": 7.87,
+            "return_pct": 0.69,
             "funds": [
               {
                 "code": "022424",
                 "name": "广发中证A500ETF联接A",
                 "units": 5,
-                "mv": 4.775147865192053,
-                "share_pct": 2.08,
-                "return_pct": -4.67,
+                "mv": 4.727640840164062,
+                "share_pct": 2.06,
+                "return_pct": -5.61,
                 "last_trade": "2026-12-14",
                 "status": "active"
               },
@@ -11390,9 +11390,9 @@
                 "code": "007169",
                 "name": "易方达中债1-3年国开债A",
                 "units": 4,
-                "mv": 4.044751909714777,
+                "mv": 4.045946922004323,
                 "share_pct": 1.76,
-                "return_pct": 1.11,
+                "return_pct": 1.14,
                 "last_trade": "2026-06-05",
                 "status": "active"
               },
@@ -11400,9 +11400,9 @@
                 "code": "001257",
                 "name": "兴业收益增强债券A",
                 "units": 4,
-                "mv": 3.9932866364995667,
-                "share_pct": 1.74,
-                "return_pct": -0.17,
+                "mv": 3.9807518831264543,
+                "share_pct": 1.73,
+                "return_pct": -0.48,
                 "last_trade": "2026-11-03",
                 "status": "active"
               },
@@ -11410,9 +11410,9 @@
                 "code": "020602",
                 "name": "易方达中证红利低波动联接A",
                 "units": 3,
-                "mv": 3.200109306399204,
-                "share_pct": 1.39,
-                "return_pct": 6.6,
+                "mv": 3.2269990510623394,
+                "share_pct": 1.4,
+                "return_pct": 7.5,
                 "last_trade": "2026-06-25",
                 "status": "active"
               },
@@ -11420,9 +11420,9 @@
                 "code": "009051",
                 "name": "易方达中证红利ETF联接A",
                 "units": 2,
-                "mv": 2.102658969033601,
-                "share_pct": 0.91,
-                "return_pct": 5.11,
+                "mv": 2.11559913854993,
+                "share_pct": 0.92,
+                "return_pct": 5.76,
                 "last_trade": "2026-06-24",
                 "status": "active"
               },
@@ -11442,136 +11442,136 @@
         "by_taxonomy": [
           {
             "name": "A股",
-            "value": 53.3938,
+            "value": 53.3079,
             "units": 47,
-            "share_pct": 23.23,
+            "share_pct": 23.19,
             "color": "#CC8987",
             "children": [
               {
                 "name": "行业",
-                "value": 30.2502,
+                "value": 30.1986,
                 "units": 30,
-                "share_pct": 13.16,
+                "share_pct": 13.14,
                 "children": [
                   {
                     "name": "医药",
-                    "value": 17.6119,
+                    "value": 17.4827,
                     "units": 17,
-                    "share_pct": 7.66,
+                    "share_pct": 7.61,
                     "children": [
                       {
                         "name": "华宝医疗A",
                         "code": "162412",
-                        "value": 5.5991,
+                        "value": 5.5564,
                         "units": 4,
-                        "share_pct": 2.44,
-                        "return_pct": 39.01,
+                        "share_pct": 2.42,
+                        "return_pct": 37.95,
                         "status": "active"
                       },
                       {
                         "name": "全指医药",
                         "code": "001180",
-                        "value": 4.4569,
+                        "value": 4.435,
                         "units": 5,
-                        "share_pct": 1.94,
-                        "return_pct": 4.63,
+                        "share_pct": 1.93,
+                        "return_pct": 4.26,
                         "status": "active"
                       },
                       {
                         "name": "华宝医疗C",
                         "code": "012323",
-                        "value": 4.2296,
+                        "value": 4.1969,
                         "units": 4,
-                        "share_pct": 1.84,
-                        "return_pct": -5.41,
+                        "share_pct": 1.83,
+                        "return_pct": -5.83,
                         "status": "active"
                       },
                       {
                         "name": "大摩健康产业",
                         "code": "002708",
-                        "value": 2.5073,
+                        "value": 2.4819,
                         "units": 3,
-                        "share_pct": 1.09,
-                        "return_pct": -16.65,
+                        "share_pct": 1.08,
+                        "return_pct": -17.49,
                         "status": "active"
                       },
                       {
                         "name": "融通健康产业",
                         "code": "000727",
-                        "value": 0.819,
+                        "value": 0.8125,
                         "units": 1,
-                        "share_pct": 0.36,
-                        "return_pct": 3.75,
+                        "share_pct": 0.35,
+                        "return_pct": 3.33,
                         "status": "active"
                       }
                     ]
                   },
                   {
                     "name": "消费",
-                    "value": 9.74,
+                    "value": 9.825,
                     "units": 10,
-                    "share_pct": 4.24,
+                    "share_pct": 4.27,
                     "children": [
                       {
                         "name": "富国消费C",
                         "code": "011309",
-                        "value": 2.7441,
+                        "value": 2.7637,
                         "units": 3,
-                        "share_pct": 1.19,
-                        "return_pct": -7.18,
+                        "share_pct": 1.2,
+                        "return_pct": -6.68,
                         "status": "active"
                       },
                       {
                         "name": "汇添富文体娱乐",
                         "code": "004424",
-                        "value": 2.0423,
+                        "value": 2.0549,
                         "units": 2,
                         "share_pct": 0.89,
-                        "return_pct": -10.83,
+                        "return_pct": -10.46,
                         "status": "active"
                       },
                       {
                         "name": "富国消费",
                         "code": "519915",
-                        "value": 1.9837,
+                        "value": 1.9984,
                         "units": 2,
-                        "share_pct": 0.86,
-                        "return_pct": 1.97,
+                        "share_pct": 0.87,
+                        "return_pct": 2.48,
                         "status": "active"
                       },
                       {
                         "name": "易方达消费行业",
                         "code": "110022",
-                        "value": 1.8144,
+                        "value": 1.8398,
                         "units": 2,
-                        "share_pct": 0.79,
-                        "return_pct": -4.69,
+                        "share_pct": 0.8,
+                        "return_pct": -3.8,
                         "status": "active"
                       },
                       {
                         "name": "汇添富消费",
                         "code": "000248",
-                        "value": 1.1555,
+                        "value": 1.1682,
                         "units": 1,
-                        "share_pct": 0.5,
-                        "return_pct": 0.61,
+                        "share_pct": 0.51,
+                        "return_pct": 1.16,
                         "status": "active"
                       }
                     ]
                   },
                   {
                     "name": "养老",
-                    "value": 2.8984,
+                    "value": 2.8909,
                     "units": 3,
                     "share_pct": 1.26,
                     "children": [
                       {
                         "name": "养老产业",
                         "code": "000968",
-                        "value": 2.8984,
+                        "value": 2.8909,
                         "units": 3,
                         "share_pct": 1.26,
-                        "return_pct": 3.39,
+                        "return_pct": 3.19,
                         "status": "active"
                       }
                     ]
@@ -11674,40 +11674,40 @@
               },
               {
                 "name": "价值红利",
-                "value": 12.6939,
+                "value": 12.752,
                 "units": 9,
-                "share_pct": 5.52,
+                "share_pct": 5.55,
                 "children": [
                   {
                     "name": "红利",
-                    "value": 8.468,
+                    "value": 8.5118,
                     "units": 5,
-                    "share_pct": 3.68,
+                    "share_pct": 3.7,
                     "children": [
                       {
                         "name": "中证红利",
                         "code": "100032",
-                        "value": 8.468,
+                        "value": 8.5118,
                         "units": 5,
-                        "share_pct": 3.68,
-                        "return_pct": 59.53,
+                        "share_pct": 3.7,
+                        "return_pct": 59.91,
                         "status": "active"
                       }
                     ]
                   },
                   {
                     "name": "红利低波",
-                    "value": 4.2259,
+                    "value": 4.2402,
                     "units": 4,
                     "share_pct": 1.84,
                     "children": [
                       {
                         "name": "博时红利低波100",
                         "code": "021550",
-                        "value": 4.2259,
+                        "value": 4.2402,
                         "units": 4,
                         "share_pct": 1.84,
-                        "return_pct": 5.62,
+                        "return_pct": 5.98,
                         "status": "active"
                       }
                     ]
@@ -11716,67 +11716,67 @@
               },
               {
                 "name": "大盘",
-                "value": 8.55,
+                "value": 8.4836,
                 "units": 7,
-                "share_pct": 3.72,
+                "share_pct": 3.69,
                 "children": [
                   {
                     "name": "沪深300",
-                    "value": 7.3917,
+                    "value": 7.3258,
                     "units": 6,
-                    "share_pct": 3.22,
+                    "share_pct": 3.19,
                     "children": [
                       {
                         "name": "富国300",
                         "code": "100038",
-                        "value": 4.3603,
+                        "value": 4.3169,
                         "units": 3,
-                        "share_pct": 1.9,
-                        "return_pct": 45.1,
+                        "share_pct": 1.88,
+                        "return_pct": 43.66,
                         "status": "active"
                       },
                       {
                         "name": "沪深300",
                         "code": "000051",
-                        "value": 1.1009,
+                        "value": 1.0927,
                         "units": 1,
                         "share_pct": 0.48,
-                        "return_pct": 10.09,
+                        "return_pct": 9.27,
                         "status": "active"
                       },
                       {
                         "name": "沪深300C",
                         "code": "005658",
-                        "value": 1.0226,
+                        "value": 1.015,
                         "units": 1,
                         "share_pct": 0.44,
-                        "return_pct": 8.95,
+                        "return_pct": 8.55,
                         "status": "active"
                       },
                       {
                         "name": "易方达300",
                         "code": "110020",
-                        "value": 0.9079,
+                        "value": 0.9012,
                         "units": 1,
-                        "share_pct": 0.4,
-                        "return_pct": -9.21,
+                        "share_pct": 0.39,
+                        "return_pct": -9.88,
                         "status": "active"
                       }
                     ]
                   },
                   {
                     "name": "上证50",
-                    "value": 1.1583,
+                    "value": 1.1578,
                     "units": 1,
                     "share_pct": 0.5,
                     "children": [
                       {
                         "name": "上证50",
                         "code": "001051",
-                        "value": 1.1583,
+                        "value": 1.1578,
                         "units": 1,
                         "share_pct": 0.5,
-                        "return_pct": 22.23,
+                        "return_pct": 22.21,
                         "status": "active"
                       }
                     ]
@@ -11785,23 +11785,23 @@
               },
               {
                 "name": "中小盘",
-                "value": 1.8997,
+                "value": 1.8737,
                 "units": 1,
-                "share_pct": 0.83,
+                "share_pct": 0.82,
                 "children": [
                   {
                     "name": "中证500",
-                    "value": 1.8997,
+                    "value": 1.8737,
                     "units": 1,
-                    "share_pct": 0.83,
+                    "share_pct": 0.82,
                     "children": [
                       {
                         "name": "富国500",
                         "code": "161017",
-                        "value": 1.8997,
+                        "value": 1.8737,
                         "units": 1,
-                        "share_pct": 0.83,
-                        "return_pct": 96.97,
+                        "share_pct": 0.82,
+                        "return_pct": 95.62,
                         "status": "active"
                       },
                       {
@@ -11856,56 +11856,56 @@
           },
           {
             "name": "海外新兴",
-            "value": 12.1019,
+            "value": 12.2175,
             "units": 16,
-            "share_pct": 5.27,
+            "share_pct": 5.32,
             "color": "#6FA0AF",
             "children": [
               {
                 "name": "海外科技",
-                "value": 8.5431,
+                "value": 8.6553,
                 "units": 13,
-                "share_pct": 3.72,
+                "share_pct": 3.77,
                 "children": [
                   {
                     "name": "中概互联",
-                    "value": 6.9558,
+                    "value": 7.1086,
                     "units": 11,
-                    "share_pct": 3.03,
+                    "share_pct": 3.09,
                     "children": [
                       {
                         "name": "中国海外互联",
                         "code": "164906",
-                        "value": 3.7834,
+                        "value": 3.8635,
                         "units": 7,
-                        "share_pct": 1.65,
-                        "return_pct": -32.13,
+                        "share_pct": 1.68,
+                        "return_pct": -31.01,
                         "status": "active"
                       },
                       {
                         "name": "易方达中概互联",
                         "code": "006327",
-                        "value": 3.1724,
+                        "value": 3.2451,
                         "units": 4,
-                        "share_pct": 1.38,
-                        "return_pct": -21.93,
+                        "share_pct": 1.41,
+                        "return_pct": -20.14,
                         "status": "active"
                       }
                     ]
                   },
                   {
                     "name": "恒生科技",
-                    "value": 1.5874,
+                    "value": 1.5467,
                     "units": 2,
-                    "share_pct": 0.69,
+                    "share_pct": 0.67,
                     "children": [
                       {
                         "name": "恒生科技",
                         "code": "012348",
-                        "value": 1.5874,
+                        "value": 1.5467,
                         "units": 2,
-                        "share_pct": 0.69,
-                        "return_pct": -3.68,
+                        "share_pct": 0.67,
+                        "return_pct": -4.51,
                         "status": "active"
                       }
                     ]
@@ -11914,23 +11914,23 @@
               },
               {
                 "name": "香港",
-                "value": 3.5587,
+                "value": 3.5622,
                 "units": 3,
                 "share_pct": 1.55,
                 "children": [
                   {
                     "name": "恒生",
-                    "value": 3.5587,
+                    "value": 3.5622,
                     "units": 3,
                     "share_pct": 1.55,
                     "children": [
                       {
                         "name": "恒生指数",
                         "code": "000071",
-                        "value": 3.5587,
+                        "value": 3.5622,
                         "units": 3,
                         "share_pct": 1.55,
-                        "return_pct": 7.02,
+                        "return_pct": 7.05,
                         "status": "active"
                       }
                     ]
@@ -11958,30 +11958,30 @@
           },
           {
             "name": "海外成熟",
-            "value": 3.8099,
+            "value": 3.8228,
             "units": 3,
             "share_pct": 1.66,
             "color": "#84B0BF",
             "children": [
               {
                 "name": "全球医药",
-                "value": 2.3646,
+                "value": 2.3726,
                 "units": 2,
                 "share_pct": 1.03,
                 "children": [
                   {
                     "name": "全球医疗",
-                    "value": 2.3646,
+                    "value": 2.3726,
                     "units": 2,
                     "share_pct": 1.03,
                     "children": [
                       {
                         "name": "全球医疗保健",
                         "code": "000369",
-                        "value": 2.3646,
+                        "value": 2.3726,
                         "units": 2,
                         "share_pct": 1.03,
-                        "return_pct": 18.22,
+                        "return_pct": 18.62,
                         "status": "active"
                       }
                     ]
@@ -12007,23 +12007,23 @@
               },
               {
                 "name": "美国大盘",
-                "value": 1.4452,
+                "value": 1.4502,
                 "units": 1,
                 "share_pct": 0.63,
                 "children": [
                   {
                     "name": "纳指100",
-                    "value": 1.4452,
+                    "value": 1.4502,
                     "units": 1,
                     "share_pct": 0.63,
                     "children": [
                       {
                         "name": "华泰柏瑞纳指100",
                         "code": "019524",
-                        "value": 1.4452,
+                        "value": 1.4502,
                         "units": 1,
                         "share_pct": 0.63,
-                        "return_pct": 44.52,
+                        "return_pct": 45.02,
                         "status": "active"
                       },
                       {
@@ -12161,48 +12161,48 @@
           },
           {
             "name": "债券",
-            "value": 9.4275,
+            "value": 9.4054,
             "units": 9,
-            "share_pct": 4.1,
+            "share_pct": 4.09,
             "color": "#9494B5",
             "children": [
               {
                 "name": "海外债券",
-                "value": 4.8784,
+                "value": 4.8738,
                 "units": 5,
                 "share_pct": 2.12,
                 "children": [
                   {
                     "name": "美元债",
-                    "value": 4.8784,
+                    "value": 4.8738,
                     "units": 5,
                     "share_pct": 2.12,
                     "children": [
                       {
                         "name": "富国全球债A",
                         "code": "100050",
-                        "value": 1.9582,
+                        "value": 1.9555,
                         "units": 2,
                         "share_pct": 0.85,
-                        "return_pct": -2.11,
+                        "return_pct": -2.24,
                         "status": "active"
                       },
                       {
                         "name": "汇添富美元债",
                         "code": "004419",
-                        "value": 1.9269,
+                        "value": 1.9264,
                         "units": 2,
                         "share_pct": 0.84,
-                        "return_pct": -3.66,
+                        "return_pct": -3.69,
                         "status": "active"
                       },
                       {
                         "name": "富国全球债C",
                         "code": "019518",
-                        "value": 0.9933,
+                        "value": 0.9919,
                         "units": 1,
                         "share_pct": 0.43,
-                        "return_pct": -0.67,
+                        "return_pct": -0.81,
                         "status": "active"
                       }
                     ]
@@ -12211,50 +12211,50 @@
               },
               {
                 "name": "国内债券",
-                "value": 4.549,
+                "value": 4.5316,
                 "units": 4,
-                "share_pct": 1.98,
+                "share_pct": 1.97,
                 "children": [
                   {
                     "name": "纯债",
-                    "value": 4.549,
+                    "value": 4.5316,
                     "units": 4,
-                    "share_pct": 1.98,
+                    "share_pct": 1.97,
                     "children": [
                       {
                         "name": "易方达安心回报债",
                         "code": "110027",
-                        "value": 1.3022,
+                        "value": 1.2828,
                         "units": 1,
-                        "share_pct": 0.57,
-                        "return_pct": 30.22,
+                        "share_pct": 0.56,
+                        "return_pct": 28.28,
                         "status": "active"
                       },
                       {
                         "name": "7-10年国开债",
                         "code": "003376",
-                        "value": 1.2328,
+                        "value": 1.235,
                         "units": 1,
                         "share_pct": 0.54,
-                        "return_pct": 23.28,
+                        "return_pct": 23.5,
                         "status": "active"
                       },
                       {
                         "name": "1-3年国开债",
                         "code": "006484",
-                        "value": 1.0276,
+                        "value": 1.028,
                         "units": 1,
                         "share_pct": 0.45,
-                        "return_pct": 2.76,
+                        "return_pct": 2.8,
                         "status": "active"
                       },
                       {
                         "name": "景顺景泰纯债",
                         "code": "007562",
-                        "value": 0.9864,
+                        "value": 0.9858,
                         "units": 1,
                         "share_pct": 0.43,
-                        "return_pct": -1.36,
+                        "return_pct": -1.42,
                         "status": "active"
                       }
                     ]
@@ -12265,66 +12265,66 @@
           },
           {
             "name": "其他",
-            "value": 18.116,
+            "value": 18.0969,
             "units": 18,
-            "share_pct": 7.88,
+            "share_pct": 7.87,
             "color": "#B0B0B0",
             "children": [
               {
                 "name": "(其他)",
-                "value": 18.116,
+                "value": 18.0969,
                 "units": 18,
-                "share_pct": 7.88,
+                "share_pct": 7.87,
                 "children": [
                   {
                     "name": "(其他)",
-                    "value": 18.116,
+                    "value": 18.0969,
                     "units": 18,
-                    "share_pct": 7.88,
+                    "share_pct": 7.87,
                     "children": [
                       {
                         "name": "广发中证A500ETF联接A",
                         "code": "022424",
-                        "value": 4.7751,
+                        "value": 4.7276,
                         "units": 5,
-                        "share_pct": 2.08,
-                        "return_pct": -4.67,
+                        "share_pct": 2.06,
+                        "return_pct": -5.61,
                         "status": "active"
                       },
                       {
                         "name": "易方达中债1-3年国开债A",
                         "code": "007169",
-                        "value": 4.0448,
+                        "value": 4.0459,
                         "units": 4,
                         "share_pct": 1.76,
-                        "return_pct": 1.11,
+                        "return_pct": 1.14,
                         "status": "active"
                       },
                       {
                         "name": "兴业收益增强债券A",
                         "code": "001257",
-                        "value": 3.9933,
+                        "value": 3.9808,
                         "units": 4,
-                        "share_pct": 1.74,
-                        "return_pct": -0.17,
+                        "share_pct": 1.73,
+                        "return_pct": -0.48,
                         "status": "active"
                       },
                       {
                         "name": "易方达中证红利低波动联接A",
                         "code": "020602",
-                        "value": 3.2001,
+                        "value": 3.227,
                         "units": 3,
-                        "share_pct": 1.39,
-                        "return_pct": 6.6,
+                        "share_pct": 1.4,
+                        "return_pct": 7.5,
                         "status": "active"
                       },
                       {
                         "name": "易方达中证红利ETF联接A",
                         "code": "009051",
-                        "value": 2.1027,
+                        "value": 2.1156,
                         "units": 2,
-                        "share_pct": 0.91,
-                        "return_pct": 5.11,
+                        "share_pct": 0.92,
+                        "return_pct": 5.76,
                         "status": "active"
                       },
                       {
@@ -21888,20 +21888,20 @@
           "其他": 7.9
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "nav": 1.017,
-          "A股": 23.23,
-          "海外新兴": 5.27,
+          "A股": 23.19,
+          "海外新兴": 5.32,
           "海外成熟": 1.66,
           "商品": 0.0,
-          "债券": 4.1,
+          "债券": 4.09,
           "房地产": 0.0,
           "外汇": 0.0,
           "现金": 57.86,
-          "其他": 7.88
+          "其他": 7.87
         }
       ],
-      "updatedAt": "2026-12-22 16:23 CST"
+      "updatedAt": "2026-12-23 16:14 CST"
     }
   }
 }
