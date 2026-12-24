@@ -1,8 +1,8 @@
 {
   "postId": "101869",
-  "fetchedAt": "2026-12-23T16:18:34+08:00",
+  "fetchedAt": "2026-12-24T16:16:01+08:00",
   "totalCommentNum": 217,
-  "totalScanned": 214,
+  "totalScanned": 215,
   "expandedTopLevel": 3,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-20T16:18:41",
       "ipLocation": "中国",
-      "likeNum": 410,
+      "likeNum": 418,
       "parent": {
         "id": 2728843,
         "userName": "QT123",
@@ -39,7 +39,7 @@
       ],
       "createdAt": "2026-12-20T16:20:18",
       "ipLocation": "上海市",
-      "likeNum": 132
+      "likeNum": 134
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "postId": "102211",
-  "fetchedAt": "2026-12-23T16:17:50+08:00",
+  "fetchedAt": "2026-12-24T16:15:31+08:00",
   "totalCommentNum": 12,
   "totalScanned": 18,
   "expandedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-22T15:15:23",
       "ipLocation": "上海市",
-      "likeNum": 18,
+      "likeNum": 20,
       "parent": {
         "id": 2735395,
         "userName": "我还没有杯子并且一个都没有",
@@ -24,7 +24,7 @@
         "images": [],
         "createdAt": "2026-12-22T15:08:22",
         "ipLocation": "甘肃省",
-        "likeNum": 18
+        "likeNum": 19
       },
       "replyTo": null
     }

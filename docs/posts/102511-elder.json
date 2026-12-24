@@ -1,0 +1,24 @@
+{
+  "postId": "102511",
+  "fetchedAt": "2026-12-24T16:14:46+08:00",
+  "totalCommentNum": 347,
+  "totalScanned": 304,
+  "expandedTopLevel": 2,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2740987,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "E大下午好，\n12/22老大发帖：\nhttps://qieman.com/content/content-detail?postId=102127\n说起的时候，就通过评论区的link进去看过了，\n当时点进去的时候就显示【已签署】的（虽然不知道是什么时候签署的）\n也和家里说过了，都check过，签好了的，\n然后，今天也收到推送通知的，待办事宜，再看，也是【已签署】\n谢谢多次反复提醒，感觉又多了一种很棒的好东西，有点期待，可能是独家的，只有这里有吧",
+      "images": [
+        "https://cdn-community.qieman.com/0646F3AE-F6DD-4FBE-9967-BEA787629958.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_29,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-24T13:52:12",
+      "ipLocation": "上海市",
+      "likeNum": 43
+    }
+  ]
+}

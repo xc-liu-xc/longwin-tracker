@@ -1,0 +1,72 @@
+{
+  "postId": "102397",
+  "fetchedAt": "2026-12-24T16:15:08+08:00",
+  "totalCommentNum": 233,
+  "totalScanned": 172,
+  "expandedTopLevel": 6,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2738371,
+      "author": "ETF拯救世界",
+      "authorUserId": "793413",
+      "content": "目前暂时不考虑买入。除了规模因子在个别阶段切换的收益，A股的中小盘股长期整体看可以说都是垃圾。",
+      "images": [],
+      "createdAt": "2026-12-23T16:41:04",
+      "ipLocation": "中国",
+      "likeNum": 151,
+      "parent": {
+        "id": 2738143,
+        "userName": "红魔披头士",
+        "content": "E大，未来有考虑买入中证1000吗，上个月的时候指数跌到5400左右，已经跌回三年前给的共振区。\n是共振区下移了所以没考虑买入还是未来不准备配置这个品种了呢",
+        "images": [],
+        "createdAt": "2026-12-23T16:32:51",
+        "ipLocation": "山西省",
+        "likeNum": 33
+      },
+      "replyTo": null
+    },
+    {
+      "type": "top",
+      "id": 2738383,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "谢谢分享估值图\n习惯性标一下右边轴和名称，方便自己看“位置”用\n前面盯着线看，标普500的线好像没有更新，这个我有，报下下半年对应下\n2026年7月底：41.09 \n2026年8月底：40.34 \n2026年9月底：40.27 \n2026年10月底：38.37 \n2026年11月底：38.04 \n2026年12月（目前）：37.90\n",
+      "images": [
+        "https://cdn-community.qieman.com/85FA5684-EB01-4D38-8A08-F109B7A850AA.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_54,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-23T16:41:15",
+      "ipLocation": "上海市",
+      "likeNum": 89
+    },
+    {
+      "type": "reply",
+      "id": 2738761,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "【留言2】还记得K型行情吗？\n【图1】今天12月\n【图2】当时6月底\n不但咬人了，现在正在咀嚼中…\n【图3】关于红利的发言（列表）\n那可太多了，调取了一下，目前71篇，今年一共发言800来篇，\n就贴下标题吧，可以回顾用~\n（因为统计了一下，如果原文全列出来，加上图，刚才试了一下，WORD A4，11号字体，62~65页左右）\n",
+      "images": [
+        "https://cdn-community.qieman.com/FDF82110-46E2-40E0-92E4-966F565BB2B1.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_36,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/B375E6EF-0139-48DC-9779-CE14CC00CE1D.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_36,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/EE7A61EF-45BB-47D1-ABAE-08923ACBBBB8.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_60,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-23T17:22:16",
+      "ipLocation": "上海市",
+      "likeNum": 88,
+      "parent": {
+        "id": 2738383,
+        "userName": "新米练习菌",
+        "content": "谢谢分享估值图\n习惯性标一下右边轴和名称，方便自己看“位置”用\n前面盯着线看，标普500的线好像没有更新，这个我有，报下下半年对应下\n2026年7月底：41.09 \n2026年8月底：40.34 \n2026年9月底：40.27 \n2026年10月底：38.37 \n2026年11月底：38.04 \n2026年12月（目前）：37.90\n",
+        "images": [
+          "https://cdn-community.qieman.com/85FA5684-EB01-4D38-8A08-F109B7A850AA.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_54,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-12-23T16:41:15",
+        "ipLocation": "上海市",
+        "likeNum": 89
+      },
+      "replyTo": null
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "postId": "102445",
+  "fetchedAt": "2026-12-24T16:14:47+08:00",
+  "totalCommentNum": 11,
+  "totalScanned": 8,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2739565,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "微信读书书摘自带的~",
+      "images": [],
+      "createdAt": "2026-12-24T07:59:36",
+      "ipLocation": "上海市",
+      "likeNum": 8,
+      "parent": {
+        "id": 2739547,
+        "userName": "14号的月亮",
+        "content": "米米这个英文和中文字体好好看呀",
+        "images": [],
+        "createdAt": "2026-12-24T07:50:28",
+        "ipLocation": "重庆市",
+        "likeNum": 1
+      },
+      "replyTo": null
+    },
+    {
+      "type": "top",
+      "id": 2739607,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "那时还不知道席勒是谁，怎会想到三年后，会统计席勒市盈率数据和制作相关图表",
+      "images": [],
+      "createdAt": "2026-12-24T08:33:39",
+      "ipLocation": "上海市",
+      "likeNum": 15
+    }
+  ]
+}
