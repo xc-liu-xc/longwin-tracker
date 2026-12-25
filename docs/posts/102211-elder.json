@@ -1,6 +1,6 @@
 {
   "postId": "102211",
-  "fetchedAt": "2026-12-24T16:15:31+08:00",
+  "fetchedAt": "2026-12-25T16:33:23+08:00",
   "totalCommentNum": 12,
   "totalScanned": 18,
   "expandedTopLevel": 0,
@@ -24,7 +24,7 @@
         "images": [],
         "createdAt": "2026-12-22T15:08:22",
         "ipLocation": "甘肃省",
-        "likeNum": 19
+        "likeNum": 20
       },
       "replyTo": null
     }

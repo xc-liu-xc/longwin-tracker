@@ -1,0 +1,37 @@
+{
+  "postId": "102571",
+  "fetchedAt": "2026-12-25T16:32:16+08:00",
+  "totalCommentNum": 15,
+  "totalScanned": 10,
+  "expandedTopLevel": 1,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "reply",
+      "id": 2743063,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "这个我懂，上次坐公园长凳里一个大概2岁的小娃娃跌跌撞撞横着走过来，我怕他不会转弯撞到我他会翻掉，赶紧起身让开了，\n听到他奶奶还是外婆说：你看阿姨给你让路了\n我：（阿…阿姨…)\n虽然但是，数学计算上也许也没错，额头一滴大💧",
+      "images": [],
+      "createdAt": "2026-12-25T08:54:24",
+      "ipLocation": "上海市",
+      "likeNum": 1,
+      "parent": {
+        "id": 2743009,
+        "userName": "胖菜",
+        "content": "比例比绝对值感受深。身边有个大我十几岁的朋友，她孙子和我小儿子一样大，我叫她姐，我小儿子跟着她孙子叫她奶奶。",
+        "images": [],
+        "createdAt": "2026-12-25T08:14:01",
+        "ipLocation": "广东省",
+        "likeNum": 5
+      },
+      "replyTo": {
+        "id": 2743027,
+        "userName": "胖菜",
+        "content": "22岁千万别把38岁女生当长辈啊。\n应该说，过了义务教育就别轻易叫人阿姨了。",
+        "images": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "postId": "102625",
+  "fetchedAt": "2026-12-25T16:32:19+08:00",
+  "totalCommentNum": 12,
+  "totalScanned": 12,
+  "expandedTopLevel": 0,
+  "expansionFailed": 0,
+  "truncatedTopLevel": 0,
+  "items": [
+    {
+      "type": "top",
+      "id": 2743375,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "喜欢反复阅读，中午吃饭不用和同事们一起吃，一个人，就在看这个，感觉午饭好有营养~",
+      "images": [],
+      "createdAt": "2026-12-25T11:45:27",
+      "ipLocation": "上海市",
+      "likeNum": 13
+    }
+  ]
+}
