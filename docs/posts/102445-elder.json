@@ -1,8 +1,8 @@
 {
   "postId": "102445",
-  "fetchedAt": "2026-12-25T16:32:39+08:00",
+  "fetchedAt": "2026-12-26T16:06:58+08:00",
   "totalCommentNum": 11,
-  "totalScanned": 8,
+  "totalScanned": 9,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-24T07:59:36",
       "ipLocation": "上海市",
-      "likeNum": 8,
+      "likeNum": 9,
       "parent": {
         "id": 2739547,
         "userName": "14号的月亮",
@@ -37,7 +37,7 @@
       "images": [],
       "createdAt": "2026-12-24T08:33:39",
       "ipLocation": "上海市",
-      "likeNum": 17
+      "likeNum": 18
     }
   ]
 }

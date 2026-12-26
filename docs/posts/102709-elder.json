@@ -1,10 +1,41 @@
 {
   "postId": "102709",
-  "fetchedAt": "2026-12-25T16:32:20+08:00",
+  "fetchedAt": "2026-12-26T16:06:40+08:00",
   "totalCommentNum": 4,
-  "totalScanned": 4,
+  "totalScanned": 10,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
-  "items": []
+  "items": [
+    {
+      "type": "reply",
+      "id": 2743861,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "哈哈哈，多少也拿一点点红的吧\nA股森林吗",
+      "images": [],
+      "createdAt": "2026-12-25T19:04:43",
+      "ipLocation": "上海市",
+      "likeNum": 1,
+      "parent": {
+        "id": 2743675,
+        "userName": "追梦少女小鲤",
+        "content": "不一样的圣诞树🎄",
+        "images": [
+          "https://cdn-community.qieman.com/18D3E3A1-3D1D-41FA-A2FB-716AA1D6EB37.jpeg?x-oss-process=image/watermark,text_5LiU5oWiLei_veaipuWwkeWls-Wwj-mypA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_24,g_se,x_10,y_10,t_50,shadow_50"
+        ],
+        "createdAt": "2026-12-25T16:00:45",
+        "ipLocation": "湖北省",
+        "likeNum": 14
+      },
+      "replyTo": {
+        "id": 2743807,
+        "userName": "同路人_VoFdHL",
+        "content": "不好意思，我看到的是这个",
+        "images": [
+          "https://cdn-community.qieman.com/FF2E0D38-B083-4495-9088-1F266B027957.png?x-oss-process=image/watermark,text_5LiU5oWiLeWQjOi3r-S6ul9Wb0ZkSEw,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_29,g_se,x_10,y_10,t_50,shadow_50"
+        ]
+      }
+    }
+  ]
 }

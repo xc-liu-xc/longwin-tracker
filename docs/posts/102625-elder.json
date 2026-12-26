@@ -1,8 +1,8 @@
 {
   "postId": "102625",
-  "fetchedAt": "2026-12-25T16:32:19+08:00",
+  "fetchedAt": "2026-12-26T16:06:38+08:00",
   "totalCommentNum": 12,
-  "totalScanned": 12,
+  "totalScanned": 18,
   "expandedTopLevel": 0,
   "expansionFailed": 0,
   "truncatedTopLevel": 0,
@@ -16,7 +16,31 @@
       "images": [],
       "createdAt": "2026-12-25T11:45:27",
       "ipLocation": "上海市",
-      "likeNum": 13
+      "likeNum": 15
+    },
+    {
+      "type": "reply",
+      "id": 2743963,
+      "author": "新米练习菌",
+      "authorUserId": "3194882",
+      "content": "你这个发现很有意思\n查了查，TA抓了一次转发这篇的日期。\n其实这一段文字在归档里出现了三次：10/31 原发、11/1 转发引用、11/14 转发引用。 \n语义排序命中哪一篇，取决于相关性和分片质量，没有判断\"这是原发还是引用\"。\n本来问题也不大，11/1 那次转发的引用块末尾，归档明确写了「10月31日 09:44 来自 微博 weibo.com」；\n而 11/14 那次的引用块末尾没有旧时间戳，紧跟着的是「2022年11月14日 10：06来自 微博 weibo.com」，其实是下一条讲十年期国债收益率的微博的时间戳行。\n偏偏命中了不带日期标注的那一条，于是就有了【2022-11-14】配 10/31 正文这个错配。\n我可以让AI帮忙批量较对一遍转发用的原文时间戳是不是都在。",
+      "images": [
+        "https://cdn-community.qieman.com/C466D42E-DD57-4785-A02D-EB07F5AECE36.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50",
+        "https://cdn-community.qieman.com/692F7777-ACAC-428D-A317-C55E6B908465.png?x-oss-process=image/watermark,text_5LiU5oWiLeaWsOexs-e7g-S5oOiPjA,type_d3F5LW1pY3JvaGVp,color_FFFFFF,size_37,g_se,x_10,y_10,t_50,shadow_50"
+      ],
+      "createdAt": "2026-12-25T23:03:50",
+      "ipLocation": "上海市",
+      "likeNum": 1,
+      "parent": {
+        "id": 2743927,
+        "userName": "CoolGuy",
+        "content": "新米你好，我在查阅你的文档资料发现一些小问题。图二中2022-11-14｜微博「虽然我吐槽了两年消费，」实际发布时间是2022.10.31（ https://weibo.com/5687069307/McPdzd6hG ）。 另外2024-01-18｜微博「其实有一个问题我怎么也想不明白。」 我搜不到原文了，可能是E大隐藏了。",
+        "images": [],
+        "createdAt": "2026-12-25T22:02:29",
+        "ipLocation": "四川省",
+        "likeNum": 1
+      },
+      "replyTo": null
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "postId": "102571",
-  "fetchedAt": "2026-12-25T16:32:16+08:00",
+  "fetchedAt": "2026-12-26T16:06:35+08:00",
   "totalCommentNum": 15,
   "totalScanned": 10,
   "expandedTopLevel": 1,
@@ -16,7 +16,7 @@
       "images": [],
       "createdAt": "2026-12-25T08:54:24",
       "ipLocation": "上海市",
-      "likeNum": 1,
+      "likeNum": 2,
       "parent": {
         "id": 2743009,
         "userName": "胖菜",
